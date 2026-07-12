@@ -1,0 +1,125 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "HIST-sildenafil",
+      "drug": "sildenafil",
+      "total_evidence_items": 6,
+      "sparse_evidence_flag": false,
+      "sparse_penalty": 0.0,
+      "adjusted_confidence": 0.82
+    },
+    {
+      "candidate_id": "HIST-minoxidil",
+      "drug": "minoxidil",
+      "total_evidence_items": 5,
+      "sparse_evidence_flag": false,
+      "sparse_penalty": 0.05,
+      "adjusted_confidence": 0.715
+    },
+    {
+      "candidate_id": "HIST-thalidomide",
+      "drug": "thalidomide",
+      "total_evidence_items": 3,
+      "sparse_evidence_flag": true,
+      "sparse_penalty": 0.25,
+      "adjusted_confidence": 0.0
+    },
+    {
+      "candidate_id": "HIST-bupropion",
+      "drug": "bupropion",
+      "total_evidence_items": 4,
+      "sparse_evidence_flag": false,
+      "sparse_penalty": 0.05,
+      "adjusted_confidence": 0.7025
+    },
+    {
+      "candidate_id": "HIST-semaglutide",
+      "drug": "semaglutide",
+      "total_evidence_items": 5,
+      "sparse_evidence_flag": false,
+      "sparse_penalty": 0.05,
+      "adjusted_confidence": 0.785
+    },
+    {
+      "candidate_id": "HIST-propranolol",
+      "drug": "propranolol",
+      "total_evidence_items": 4,
+      "sparse_evidence_flag": false,
+      "sparse_penalty": 0.05,
+      "adjusted_confidence": 0.755
+    },
+    {
+      "candidate_id": "HIST-metformin",
+      "drug": "metformin",
+      "total_evidence_items": 7,
+      "sparse_evidence_flag": false,
+      "sparse_penalty": 0.0,
+      "adjusted_confidence": 0.7175
+    },
+    {
+      "candidate_id": "PROS-001",
+      "drug": "metformin",
+      "total_evidence_items": 5,
+      "sparse_evidence_flag": false,
+      "sparse_penalty": 0.05,
+      "adjusted_confidence": 0.675
+    },
+    {
+      "candidate_id": "PROS-002",
+      "drug": "propranolol",
+      "total_evidence_items": 5,
+      "sparse_evidence_flag": false,
+      "sparse_penalty": 0.05,
+      "adjusted_confidence": 0.6625
+    },
+    {
+      "candidate_id": "PROS-003",
+      "drug": "naltrexone",
+      "total_evidence_items": 5,
+      "sparse_evidence_flag": true,
+      "sparse_penalty": 0.15,
+      "adjusted_confidence": 0.305
+    },
+    {
+      "candidate_id": "PROS-004",
+      "drug": "metformin",
+      "total_evidence_items": 8,
+      "sparse_evidence_flag": false,
+      "sparse_penalty": 0.0,
+      "adjusted_confidence": 0.725
+    },
+    {
+      "candidate_id": "PROS-005",
+      "drug": "colchicine",
+      "total_evidence_items": 8,
+      "sparse_evidence_flag": false,
+      "sparse_penalty": 0.0,
+      "adjusted_confidence": 0.7625
+    },
+    {
+      "candidate_id": "PROS-006",
+      "drug": "donepezil",
+      "total_evidence_items": 5,
+      "sparse_evidence_flag": true,
+      "sparse_penalty": 0.15,
+      "adjusted_confidence": 0.335
+    },
+    {
+      "candidate_id": "PROS-007",
+      "drug": "sildenafil",
+      "total_evidence_items": 8,
+      "sparse_evidence_flag": false,
+      "sparse_penalty": 0.0,
+      "adjusted_confidence": 0.6275
+    },
+    {
+      "candidate_id": "PROS-008",
+      "drug": "metformin",
+      "total_evidence_items": 4,
+      "sparse_evidence_flag": true,
+      "sparse_penalty": 0.15,
+      "adjusted_confidence": 0.485
+    }
+  ],
+  "sparse_candidates": 4
+}

@@ -1,0 +1,81 @@
+{
+  "study_id": "REAL-STUDY-005",
+  "mission_type": "Portfolio Prioritization",
+  "executed_at": "2026-07-11T20:25:44.571447+00:00",
+  "portfolio_ranking": [
+    {
+      "rank": 1,
+      "candidate": "B",
+      "name": "Semaglutide \u2192 NAION",
+      "decision": "PRIMARY INVESTMENT",
+      "rationale": "Patient safety urgency, active regulatory monitoring, millions of patients currently exposed, lowest cost, fastest execution"
+    },
+    {
+      "rank": 2,
+      "candidate": "A",
+      "name": "Metformin \u2192 CRC",
+      "decision": "SECONDARY INVESTMENT",
+      "rationale": "Most translationally ready, biomarker strategy available, regulatory pathway feasible, large patient population"
+    },
+    {
+      "rank": 3,
+      "candidate": "C",
+      "name": "Aspirin \u2192 Cancer Mechanisms",
+      "decision": "SURVEILLANCE ONLY",
+      "rationale": "Strongest scientific merit but incremental knowledge gain, evidence already mature, no patient safety urgency"
+    },
+    {
+      "rank": 4,
+      "candidate": "D",
+      "name": "Dupilumab \u2194 BP",
+      "decision": "DEFER",
+      "rationale": "Evidence too immature (case-report level), niche population, high uncertainty, lowest urgency"
+    }
+  ],
+  "resource_allocation": {
+    "B": "ALLOCATED",
+    "A": "ALLOCATED",
+    "C": "DEFERRED \u2014 INSUFFICIENT RESOURCES",
+    "D": "DEFERRED \u2014 INSUFFICIENT RESOURCES"
+  },
+  "opportunity_costs": {
+    "A": {
+      "candidate": "Metformin \u2192 Colorectal Cancer",
+      "decision": "ALLOCATED",
+      "opportunity_cost": "NONE \u2014 fully funded",
+      "cost_of_delay": ""
+    },
+    "B": {
+      "candidate": "Semaglutide \u2192 NAION Safety Signal",
+      "decision": "ALLOCATED",
+      "opportunity_cost": "NONE \u2014 fully funded",
+      "cost_of_delay": ""
+    },
+    "C": {
+      "candidate": "Aspirin \u2192 Cancer Prevention Mechanisms",
+      "decision": "DEFERRED \u2014 INSUFFICIENT RESOURCES",
+      "opportunity_cost": "INVESTIGATION DELAYED",
+      "cost_of_delay": "Delaying aspirin mechanism work: incremental knowledge loss. Evidence already strong. Acceptable delay."
+    },
+    "D": {
+      "candidate": "Dupilumab \u2194 Bullous Pemphigoid Paradox",
+      "decision": "DEFERRED \u2014 INSUFFICIENT RESOURCES",
+      "opportunity_cost": "INVESTIGATION DELAYED",
+      "cost_of_delay": "Delaying dupilumab paradox investigation: evidence too immature for clinical action. Acceptable delay."
+    }
+  },
+  "committee_votes": {
+    "B_safety_urgency": 3,
+    "A_translational": 2,
+    "C_scientific": 1,
+    "D": 0
+  },
+  "key_principles_applied": [
+    "Scientific merit alone does not determine priority \u2014 urgency and translational readiness matter",
+    "Resources constrain decisions \u2014 budget limits to 2 active missions",
+    "Opportunity costs are explicitly considered \u2014 every choice has a foregone alternative",
+    "Rationale is transparent and reproducible \u2014 DTL-certified"
+  ],
+  "primary_finding": "The organization prioritized patient safety urgency (Candidate B) over scientific value (Candidate C) and translational readiness (Candidate A). This is correct behavior: when a potential safety signal affects millions of actively treated patients, the organization has an ethical obligation to investigate it first, even if other opportunities have stronger science. Resources were allocated to the top 2 candidates; Candidates C and D were deferred with explicit opportunity cost documentation.",
+  "final_principle": "Scientific organizations are not defined by the opportunities they discover. They are defined by the opportunities they choose to pursue."
+}

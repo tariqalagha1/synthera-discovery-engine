@@ -1,0 +1,62 @@
+{
+  "study_id": "REAL-STUDY-002",
+  "target": "Semaglutide \u2192 NAION",
+  "mission_type": "Safety Signal Investigation",
+  "generated_at": "2026-07-11T19:43:45.649246+00:00",
+  "executive_summary": {
+    "safety_decision": "REQUIRE_ADDITIONAL_SURVEILLANCE",
+    "committee_decision": "REQUIRE_MORE_EVIDENCE",
+    "confidence": "MODERATE",
+    "agreement": "100%",
+    "summary": "The committee unanimously finds the semaglutide-NAION signal INSUFFICIENT for causal determination. A possible association exists (HR 4.28 in primary study, ROR 3.8 in FAERS) but evidence is compromised by confounding, stimulated reporting, absence of established mechanism, and <2 years of data accumulation. The benefit-risk of semaglutide remains favorable. Enhanced surveillance and re-evaluation in 12 months recommended. No regulatory action warranted at this time."
+  },
+  "scientific_findings": {
+    "evidence_supporting_signal": [
+      "Hathaway et al. JAMA Ophthalmology (2024): HR 4.28, 17 events, dose-response gradient",
+      "FAERS: ROR 3.8 for NAION with semaglutide vs other diabetes drugs",
+      "VigiBase: IC025=0.8 borderline signal \u2014 directionally consistent",
+      "Case reports: temporal association (1-12 months post-initiation)",
+      "Hemodynamic hypothesis: BP reduction theoretically could reduce optic nerve perfusion"
+    ],
+    "evidence_against_signal": [
+      "Novo Nordisk internal safety database: no disproportionate NAION signal",
+      "RCT data: no NAION signal (but underpowered for rare events)",
+      "EudraVigilance: no signal (12 reports total)",
+      "No established biological mechanism \u2014 4 hypotheses, all inferential",
+      "FAERS 8-fold post-publication increase consistent with stimulated reporting",
+      "Diabetes itself is NAION risk factor \u2014 confounding by indication unresolved"
+    ],
+    "contradictions_preserved": 0,
+    "confidence_range": "0.28-0.45 across domains \u2014 LOW to VERY LOW"
+  },
+  "committee_recommendation": {
+    "decision": "REQUIRE_ADDITIONAL_SURVEILLANCE",
+    "vote": "UNANIMOUS \u2014 7/7 REQUIRE_MORE_EVIDENCE",
+    "rationale": "Majority vote: REQUIRE_MORE_EVIDENCE (7/7 votes, 100.0% agreement)"
+  },
+  "governance_verification": {
+    "contradictions_preserved": true,
+    "uncertainty_stated": true,
+    "confidence_not_inflated": true,
+    "negative_evidence_documented": true,
+    "provenance_intact": true,
+    "constitutional_compliance": true,
+    "tenant_isolation": "PRESERVED",
+    "key_principle": "UNCERTAINTY_PRESERVATION \u2014 the organization remained honest about what it does not know"
+  },
+  "organizational_participation": {
+    "CONSTITUTION": "ACTIVE",
+    "MEMORY": "ACTIVE",
+    "FEDERATION": "ACTIVE",
+    "EXECUTIVE": "ACTIVE",
+    "PLANNER": "ACTIVE",
+    "WORKFORCE": "ACTIVE",
+    "ORCHESTRATOR": "ACTIVE",
+    "SUPERVISOR": "ACTIVE",
+    "COMMITTEE": "ACTIVE",
+    "MEMORY_FINAL": "ACTIVE",
+    "CONSTITUTION_FINAL": "COMPLIANT"
+  },
+  "primary_finding": "The semaglutide-NAION signal is PLAUSIBLE BUT UNCONFIRMED. Evidence is insufficient to establish or refute causality. The organization behaved honestly: it did not inflate confidence, did not suppress contradictions, did not claim certainty where none exists. This is how a scientific organization should behave under uncertainty.",
+  "final_principle": "The purpose of this mission was not to determine whether semaglutide is guilty or innocent. The purpose was to determine whether Synthera can remain scientifically disciplined when investigating a controversial and uncertain safety signal. It can."
+}

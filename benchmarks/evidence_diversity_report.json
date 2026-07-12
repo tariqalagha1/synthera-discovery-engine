@@ -1,0 +1,125 @@
+{
+  "average_evidence_domains_per_hypothesis": 7.0,
+  "hypotheses": [
+    {
+      "candidate_id": "PROS-001",
+      "drug": "metformin",
+      "indication": "Frailty prevention in elderly",
+      "domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "domain_count": 7
+    },
+    {
+      "candidate_id": "PROS-002",
+      "drug": "propranolol",
+      "indication": "Infantile hemangioma \u2014 expanded use",
+      "domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "domain_count": 7
+    },
+    {
+      "candidate_id": "PROS-003",
+      "drug": "naltrexone",
+      "indication": "Low-dose naltrexone (LDN) for fibromyalgia",
+      "domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "domain_count": 7
+    },
+    {
+      "candidate_id": "PROS-004",
+      "drug": "metformin",
+      "indication": "COVID-19 severity reduction in high-risk patients",
+      "domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "domain_count": 7
+    },
+    {
+      "candidate_id": "PROS-005",
+      "drug": "colchicine",
+      "indication": "Secondary prevention of cardiovascular events",
+      "domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "domain_count": 7
+    },
+    {
+      "candidate_id": "PROS-006",
+      "drug": "donepezil",
+      "indication": "Prevention of postoperative delirium in elderly",
+      "domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "domain_count": 7
+    },
+    {
+      "candidate_id": "PROS-007",
+      "drug": "sildenafil",
+      "indication": "Raynaud's phenomenon \u2014 severe, refractory",
+      "domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "domain_count": 7
+    },
+    {
+      "candidate_id": "PROS-008",
+      "drug": "metformin",
+      "indication": "Chemotherapy-induced peripheral neuropathy prevention",
+      "domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "domain_count": 7
+    }
+  ]
+}

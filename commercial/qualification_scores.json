@@ -1,0 +1,40 @@
+{
+  "analysis_id": "QUAL-0300-001",
+  "generated": "2026-07-10",
+  "methodology": "Each account scored 0-100 on 7 dimensions weighted by conversion probability. Score = (pain * 0.25) + (budget * 0.20) + (speed * 0.15) + (fit * 0.15) + (data * 0.10) + (conversion * 0.10) + (reference * 0.05).",
+  "scoring_scale": "0-25: Low, 26-50: Below Average, 51-70: Average, 71-85: Strong, 86-100: Exceptional",
+
+  "accounts": [
+    {"id": "TGT-001", "company": "Blueprint Medicines", "pain": 85, "budget": 92, "speed": 78, "fit": 88, "data": 85, "conversion": 82, "reference": 80, "total": 84.9, "tier": 1},
+    {"id": "TGT-002", "company": "Apellis Pharmaceuticals", "pain": 92, "budget": 90, "speed": 80, "fit": 95, "data": 88, "conversion": 88, "reference": 85, "total": 88.2, "tier": 1},
+    {"id": "TGT-003", "company": "Arvinas", "pain": 78, "budget": 85, "speed": 75, "fit": 82, "data": 80, "conversion": 75, "reference": 78, "total": 79.0, "tier": 1},
+    {"id": "TGT-004", "company": "Kymera Therapeutics", "pain": 75, "budget": 82, "speed": 72, "fit": 80, "data": 78, "conversion": 72, "reference": 75, "total": 76.1, "tier": 2},
+    {"id": "TGT-005", "company": "Intra-Cellular Therapies", "pain": 88, "budget": 90, "speed": 80, "fit": 92, "data": 85, "conversion": 85, "reference": 82, "total": 86.1, "tier": 1},
+    {"id": "TGT-006", "company": "Recursion Pharmaceuticals", "pain": 50, "budget": 75, "speed": 60, "fit": 45, "data": 65, "conversion": 40, "reference": 55, "total": 54.8, "tier": 3},
+    {"id": "TGT-007", "company": "Ascendis Pharma", "pain": 72, "budget": 88, "speed": 65, "fit": 78, "data": 75, "conversion": 70, "reference": 72, "total": 74.1, "tier": 2},
+    {"id": "TGT-008", "company": "Krystal Biotech", "pain": 70, "budget": 80, "speed": 78, "fit": 82, "data": 75, "conversion": 75, "reference": 68, "total": 75.2, "tier": 2},
+    {"id": "TGT-009", "company": "Amylyx Pharmaceuticals", "pain": 95, "budget": 55, "speed": 90, "fit": 88, "data": 70, "conversion": 85, "reference": 60, "total": 78.1, "tier": 1},
+    {"id": "TGT-010", "company": "Nurix Therapeutics", "pain": 72, "budget": 78, "speed": 70, "fit": 78, "data": 75, "conversion": 72, "reference": 72, "total": 73.8, "tier": 2},
+    {"id": "TGT-011", "company": "Ultragenyx Pharmaceutical", "pain": 65, "budget": 88, "speed": 60, "fit": 72, "data": 80, "conversion": 65, "reference": 78, "total": 69.9, "tier": 2},
+    {"id": "TGT-012", "company": "SpringWorks Therapeutics", "pain": 78, "budget": 78, "speed": 82, "fit": 85, "data": 78, "conversion": 80, "reference": 72, "total": 79.0, "tier": 1},
+    {"id": "TGT-013", "company": "Relay Therapeutics", "pain": 45, "budget": 72, "speed": 58, "fit": 42, "data": 60, "conversion": 35, "reference": 52, "total": 50.9, "tier": 3},
+    {"id": "TGT-014", "company": "Crinetics Pharmaceuticals", "pain": 70, "budget": 82, "speed": 78, "fit": 80, "data": 75, "conversion": 75, "reference": 68, "total": 75.0, "tier": 2},
+    {"id": "TGT-015", "company": "Pliant Therapeutics", "pain": 85, "budget": 72, "speed": 85, "fit": 92, "data": 75, "conversion": 85, "reference": 72, "total": 81.0, "tier": 1},
+    {"id": "TGT-016", "company": "Day One Biopharmaceuticals", "pain": 80, "budget": 72, "speed": 85, "fit": 85, "data": 75, "conversion": 82, "reference": 68, "total": 78.6, "tier": 1},
+    {"id": "TGT-017", "company": "Insmed", "pain": 72, "budget": 90, "speed": 62, "fit": 78, "data": 82, "conversion": 68, "reference": 78, "total": 74.3, "tier": 2},
+    {"id": "TGT-018", "company": "Akero Therapeutics", "pain": 65, "budget": 72, "speed": 80, "fit": 72, "data": 68, "conversion": 72, "reference": 62, "total": 69.9, "tier": 2},
+    {"id": "TGT-019", "company": "Madrigal Pharmaceuticals", "pain": 72, "budget": 82, "speed": 78, "fit": 80, "data": 75, "conversion": 78, "reference": 72, "total": 76.3, "tier": 2},
+    {"id": "TGT-020", "company": "Ventyx Biosciences", "pain": 90, "budget": 55, "speed": 88, "fit": 88, "data": 72, "conversion": 85, "reference": 60, "total": 77.6, "tier": 1},
+    {"id": "TGT-021", "company": "Arcutis Biotherapeutics", "pain": 72, "budget": 78, "speed": 78, "fit": 80, "data": 75, "conversion": 75, "reference": 65, "total": 74.9, "tier": 2},
+    {"id": "TGT-022", "company": "Prothena Corporation", "pain": 68, "budget": 72, "speed": 68, "fit": 75, "data": 70, "conversion": 68, "reference": 68, "total": 69.6, "tier": 2},
+    {"id": "TGT-023", "company": "Xenon Pharmaceuticals", "pain": 82, "budget": 78, "speed": 82, "fit": 90, "data": 78, "conversion": 82, "reference": 72, "total": 80.7, "tier": 1},
+    {"id": "TGT-024", "company": "TG Therapeutics", "pain": 72, "budget": 82, "speed": 78, "fit": 80, "data": 75, "conversion": 78, "reference": 68, "total": 76.0, "tier": 2},
+    {"id": "TGT-025", "company": "Reata Pharmaceuticals (Biogen)", "pain": 45, "budget": 80, "speed": 35, "fit": 50, "data": 65, "conversion": 30, "reference": 55, "total": 49.6, "tier": 3}
+  ],
+
+  "tier_summary": {
+    "tier_1_immediate": {"count": 10, "score_range": "77.6 - 88.2", "description": "Outreach immediately. Highest probability of pilot conversion within 90 days."},
+    "tier_2_nurture": {"count": 12, "score_range": "69.6 - 76.3", "description": "Nurture with content and relationship building. Target pilot within 6 months."},
+    "tier_3_monitor": {"count": 3, "score_range": "49.6 - 54.8", "description": "Monitor for trigger events. Not suitable for immediate outreach without strategy adjustment."}
+  }
+}

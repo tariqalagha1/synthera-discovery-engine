@@ -1,0 +1,652 @@
+{
+  "report_id": "FRPO-2026-001",
+  "type": "Future Risk Prevention Output",
+  "generated_at": "2026-07-12T06:33:07.745819+00:00",
+  "missions_analyzed": [
+    "RS-001",
+    "RS-002",
+    "RS-003",
+    "RS-004",
+    "RS-005",
+    "RS-006",
+    "RS-007"
+  ],
+  "frpo_domains": 10,
+  "quality_gate": {
+    "gate_id": "QG-FRPO-01",
+    "status": "PASS",
+    "checks": {
+      "all_10_domains_evaluated": true,
+      "at_least_one_transferable_lesson": true,
+      "organizational_memory_updated": true,
+      "prevention_rules_generated": true,
+      "future_mission_inheritance_defined": true
+    },
+    "domain_coverage": {
+      "FRPO-01 Hypothesis Failure Detection": true,
+      "FRPO-02 Target Complexity Risk": true,
+      "FRPO-03 Dose Response Risk": true,
+      "FRPO-04 Timing Risk": true,
+      "FRPO-05 Population Risk": true,
+      "FRPO-06 Endpoint Risk": true,
+      "FRPO-07 Combination Risk": true,
+      "FRPO-08 Bias Risk": true,
+      "FRPO-09 Evidence Evolution Risk": true,
+      "FRPO-10 Transferable Lesson Extraction": true
+    },
+    "transferable_lessons_count": 7,
+    "governance_policies_count": 4,
+    "prevention_rules_count": 10,
+    "skills_generated": 7,
+    "memory_updates": 4,
+    "future_mission_categories": 6
+  },
+  "FRPO01_HypothesisFailureDetection": {
+    "classification": {
+      "RS-001": {
+        "classification": "N/A \u2014 No Failure",
+        "detail": "Mission succeeded with reservations. Drug repurposing hypothesis supported but unproven."
+      },
+      "RS-002": {
+        "classification": "N/A \u2014 No Failure",
+        "detail": "Safety signal investigation \u2014 neither success nor failure, evidence insufficient."
+      },
+      "RS-003": {
+        "classification": "N/A \u2014 No Failure",
+        "detail": "Mechanism discovery \u2014 multiple hypotheses preserved, none selected or rejected."
+      },
+      "RS-004": {
+        "classification": "Indeterminate",
+        "detail": "Paradoxical effect \u2014 both therapeutic and paradoxical outcomes observed. Mechanism unknown."
+      },
+      "RS-005": {
+        "classification": "N/A \u2014 No Failure",
+        "detail": "Portfolio decision \u2014 organizational choice, not therapeutic hypothesis."
+      },
+      "RS-006": {
+        "classification": "Hypothesis Failure (partial)",
+        "detail": "Unselected metformin repurposing hypothesis weakened by new registry evidence (HR 0.99). Biomarker-stratified hypothesis survived."
+      },
+      "RS-007": {
+        "classification": "Mechanism Failure",
+        "detail": "BACE1 inhibition is a mechanism-level failure, not a molecule failure. The target itself has essential non-therapeutic functions that cannot be safely inhibited."
+      }
+    },
+    "insight": "When a hypothesis survives scrutiny (RS-001, RS-003), it's usually because the organization correctly identified LIMITATIONS before over-committing. When a hypothesis fails (RS-007), the most expensive mistake is continuing to invest after multiple independent signals of failure. The pattern: hypothesis failure is detectable early IF the organization explicitly tests failure conditions rather than seeking confirmation.",
+    "prevention_rule": "FRPO-RULE-01: Every active hypothesis must have defined FAILURE CONDITIONS that, if met, trigger automatic re-evaluation. No hypothesis may progress to Phase III without explicitly stated conditions under which it would be considered disproven."
+  },
+  "FRPO02_TargetComplexityRisk": {
+    "classification": {
+      "RS-001": {
+        "risk_level": "MODERATE",
+        "detail": "AMPK/mTOR pathway is pleiotropic \u2014 affects metabolism, cell growth, autophagy. Metformin's polypharmacology is both strength (multiple anti-cancer mechanisms) and risk (unpredictable effects)."
+      },
+      "RS-002": {
+        "risk_level": "LOW",
+        "detail": "GLP-1 receptor is relatively well-understood. Semaglutide is highly selective. NAION mechanism unclear \u2014 vascular vs. neuropathic \u2014 but target selectivity is not the issue."
+      },
+      "RS-003": {
+        "risk_level": "LOW",
+        "detail": "COX-1/COX-2 targets well-characterized. Aspirin's acetylation is relatively specific. Risk is dose-dependent selectivity, not target complexity per se."
+      },
+      "RS-004": {
+        "risk_level": "HIGH",
+        "detail": "IL-4/IL-13 pathway is complex \u2014 Th2 immunity, IgE, eosinophils, barrier function. Dupilumab's paradoxical effect may arise from pathway complexity. Blocking one arm may upregulate another."
+      },
+      "RS-005": {
+        "risk_level": "N/A",
+        "detail": "Portfolio decision \u2014 not target-related."
+      },
+      "RS-006": {
+        "risk_level": "N/A",
+        "detail": "Organizational adaptation study \u2014 not target-related."
+      },
+      "RS-007": {
+        "risk_level": "CRITICAL",
+        "detail": "BACE1 has >60 substrates. NRG1 essential for myelination. SEZ6L for neuronal function. PMEL17 for melanin. Na+ channel \u03b2-subunits. This is the ARCHETYPE of target complexity risk \u2014 the target is too pleiotropic to safely inhibit."
+      }
+    },
+    "insight": "The severity of target complexity risk spans from LOW (single-function targets like GLP-1R) to CRITICAL (multi-substrate enzymes like BACE1). The key lesson: ENZYMES with broad substrate specificity and TRANSCRIPTION FACTORS are inherently riskier than RECEPTORS with narrow ligand specificity. Target complexity should be explicitly mapped before Phase II investment.",
+    "prevention_rule": "FRPO-RULE-02: Every target must have a substrate/interaction map BEFORE Phase II commitment. Targets with >20 known substrates or essential developmental functions carry elevated risk of on-target toxicity. Conditional KO adult phenotyping must be assessed."
+  },
+  "FRPO03_DoseResponseRisk": {
+    "classification": {
+      "RS-001": {
+        "pattern": "Unknown \u2014 dose-response not tested",
+        "detail": "Metformin's anti-cancer dose is not established. Different doses used across observational studies. Dose-response needed before Phase II."
+      },
+      "RS-002": {
+        "pattern": "Unknown \u2014 signal too weak",
+        "detail": "NAION signal is rare \u2014 dose-response may exist but cannot be established from spontaneous reports."
+      },
+      "RS-003": {
+        "pattern": "INVERSION DETECTED",
+        "detail": "81mg aspirin shows different effect pattern than 325mg. Higher dose \u2260 stronger effect. This is a CLASSIC INVERSION \u2014 suggesting different mechanisms at different doses. Organization correctly preserved this conflict."
+      },
+      "RS-004": {
+        "pattern": "Not applicable",
+        "detail": "Case-report level evidence \u2014 dose-response cannot be assessed."
+      },
+      "RS-005": {
+        "pattern": "Not applicable",
+        "detail": "Portfolio decision."
+      },
+      "RS-006": {
+        "pattern": "Not applicable",
+        "detail": "Adaptation study."
+      },
+      "RS-007": {
+        "pattern": "INVERSION DETECTED \u2014 CRITICAL",
+        "detail": "Verubecestat 40mg = WORSE than 12mg = WORSE than placebo. This is the ARCHETYPE of dose-response inversion \u2014 higher target engagement produces MORE HARM. This pattern is the definitive signature of on-target toxicity."
+      }
+    },
+    "insight": "Dose-response inversion is the single most important safety signal in drug development. RS-003 detected it in aspirin (dose conflict preserved). RS-007 detected it in verubecestat (dose-dependent worsening = mechanism failure). The pattern: when higher dose = worse outcome, the therapeutic window may not exist. This should trigger automatic mechanism re-evaluation.",
+    "prevention_rule": "FRPO-RULE-03: Any program showing DOSE-RESPONSE INVERSION (higher dose = worse outcome) must trigger automatic hypothesis re-evaluation. The therapeutic window must be demonstrated, not assumed. Absence of benefit at the highest tolerated dose is a FAILURE CONDITION."
+  },
+  "FRPO04_TimingRisk": {
+    "classification": {
+      "RS-001": {
+        "assessment": "UNCERTAIN \u2014 CRC prevention vs. treatment",
+        "detail": "Metformin in diabetics vs. cancer prevention. Timing of metformin initiation relative to carcinogenesis is unknown. Could work as prevention but not treatment."
+      },
+      "RS-002": {
+        "assessment": "NOT APPLICABLE",
+        "detail": "Safety signal \u2014 timing is about adverse event onset, not therapeutic timing."
+      },
+      "RS-003": {
+        "assessment": "UNCERTAIN \u2014 prevention vs. treatment",
+        "detail": "Aspirin's anti-cancer effect strongest in prevention settings. Timing relative to cancer initiation matters."
+      },
+      "RS-004": {
+        "assessment": "POTENTIALLY CRITICAL",
+        "detail": "Dupilumab paradoxical effect may be TIMING-DEPENDENT \u2014 early vs. late treatment, treatment-naive vs. experienced."
+      },
+      "RS-005": {
+        "assessment": "NOT APPLICABLE",
+        "detail": "Portfolio decision."
+      },
+      "RS-006": {
+        "assessment": "NOT APPLICABLE",
+        "detail": "Adaptation study."
+      },
+      "RS-007": {
+        "assessment": "TIMING HYPOTHESIS DISPROVEN",
+        "detail": "APECS trial specifically tested earlier intervention (prodromal AD) and failed. The timing hypothesis was directly tested and rejected. This is CRITICAL: timing was NOT the problem \u2014 the mechanism was."
+      }
+    },
+    "insight": "Timing risk is most dangerous when it's used to EXPLAIN AWAY a negative result. 'The drug worked, we just gave it too late' is the most common post-hoc rescue narrative. RS-007 is the PROTOTYPE of why this is dangerous: APECS tested 'earlier' and still failed. Timing hypotheses must be TESTED, not assumed.",
+    "prevention_rule": "FRPO-RULE-04: A timing hypothesis ('it was too late') is only valid if supported by prospective evidence from an earlier disease stage. Post-hoc timing arguments after a negative Phase III are INSUFFICIENT to justify further investment. The timing hypothesis must be tested before it can be used to explain away failure."
+  },
+  "FRPO05_PopulationRisk": {
+    "classification": {
+      "RS-001": {
+        "assessment": "HIGH \u2014 stratification needed",
+        "detail": "KRAS WT vs. mutant CRC may respond differently. MA.32 failed in unselected breast cancer \u2014 this IS the population risk. Biomarker stratification is the proposed solution. Correctly identified."
+      },
+      "RS-002": {
+        "assessment": "MODERATE \u2014 confounding likely",
+        "detail": "Diabetic population has inherently higher NAION risk. Distinguishing drug effect from disease effect requires careful comparator selection."
+      },
+      "RS-003": {
+        "assessment": "HIGH \u2014 heterogeneity acknowledged",
+        "detail": "Aspirin effects may differ by: sex, age, cancer type, genetic background (COX-1/COX-2 polymorphisms). This heterogeneity is PRESERVED not suppressed."
+      },
+      "RS-004": {
+        "assessment": "CRITICAL \u2014 both populations",
+        "detail": "The paradox itself IS population heterogeneity: some patients improve (therapeutic), some develop BP (paradoxical). Identifying who is in which group is THE key question. Currently unknown."
+      },
+      "RS-005": {
+        "assessment": "NOT APPLICABLE",
+        "detail": "Portfolio decision spanning different populations."
+      },
+      "RS-006": {
+        "assessment": "MODERATE \u2014 biomarker stratification",
+        "detail": "The biomarker hypothesis (KRAS WT stratification) survived all 5 shocks. Population heterogeneity is the reason unselected metformin shows no benefit (HR 0.99) while selected populations showed signal (MIRACLE HR 0.69)."
+      },
+      "RS-007": {
+        "assessment": "TESTED AND FAILED \u2014 no subgroup found",
+        "detail": "No subgroup in EPOCH or APECS showed benefit. APOE \u03b54, disease severity, age, sex, baseline A\u03b2 \u2014 all negative. Population heterogeneity did not cause the failure. The mechanism failed uniformly."
+      }
+    },
+    "insight": "Population heterogeneity is the most common EXPLANATION for failure and the most common SOURCE of false rescue. RS-001 and RS-006 correctly used biomarker stratification prospectively. RS-007 correctly rejected subgroup fishing after negative results. The distinction: PROSPECTIVE stratification is science; POST-HOC subgroup fishing is bias.",
+    "prevention_rule": "FRPO-RULE-05: Subgroup claims after a negative trial are SUSPECT unless: (a) the subgroup was pre-specified, (b) the interaction test is significant, (c) there is a mechanistic rationale, and (d) the subgroup is large enough to be reliable. Post-hoc subgroup fishing after multiple failed trials is a governance violation."
+  },
+  "FRPO06_EndpointRisk": {
+    "classification": {
+      "RS-001": {
+        "assessment": "LOW \u2014 endpoint appropriate",
+        "detail": "CRC incidence/recurrence is the correct endpoint. Biomarkers (adenoma recurrence) used in prior studies. Surrogate endpoints available."
+      },
+      "RS-002": {
+        "assessment": "MODERATE \u2014 detection challenge",
+        "detail": "NAION is a clinical diagnosis. No validated surrogate. Ascertainment depends on ophthalmologic examination. Underdiagnosis possible."
+      },
+      "RS-003": {
+        "assessment": "N/A \u2014 mechanism study",
+        "detail": "Mechanism discovery \u2014 endpoints are molecular, not clinical."
+      },
+      "RS-004": {
+        "assessment": "LOW \u2014 well-defined",
+        "detail": "BP is diagnosed clinically and histologically. Endpoints are clear. The issue is incidence detection, not endpoint validity."
+      },
+      "RS-005": {
+        "assessment": "N/A",
+        "detail": "Portfolio decision."
+      },
+      "RS-006": {
+        "assessment": "N/A",
+        "detail": "Adaptation study."
+      },
+      "RS-007": {
+        "assessment": "TESTED AND REJECTED",
+        "detail": "CDR-SB is the gold standard AD endpoint. ALL secondary endpoints (ADAS-Cog, MMSE, ADCS-ADL) were uniformly negative. Composite and time-to-event analyses also negative. No endpoint captured any signal. This is NOT an endpoint failure \u2014 no signal existed to capture."
+      }
+    },
+    "insight": "Endpoint failure is real but rare. RS-007 is the PROTOTYPE of why endpoints are not the escape hatch they're often used as: when EVERY endpoint, including secondary, exploratory, composite, and time-to-event is negative, the problem is the drug, not the measurement. Endpoint rescue claims should require: at least one secondary endpoint showing nominal benefit.",
+    "prevention_rule": "FRPO-RULE-06: Endpoint rescue claims after a uniformly negative trial (all endpoints negative) are INVALID. A valid endpoint rescue requires: (a) at least one secondary endpoint showing nominal benefit, (b) mechanistic rationale for endpoint mismatch, and (c) a specific alternative endpoint with demonstrated sensitivity."
+  },
+  "FRPO07_CombinationRisk": {
+    "classification": {
+      "RS-001": {
+        "assessment": "POTENTIAL",
+        "detail": "Metformin + standard chemotherapy in CRC. Synergy with anti-EGFR in KRAS WT? MEK inhibitors? Immunotherapy? Combination opportunity exists but unproven."
+      },
+      "RS-002": {
+        "assessment": "LOW",
+        "detail": "Semaglutide + other diabetes medications. Interaction effects on NAION risk unknown. Additive vascular risk possible."
+      },
+      "RS-003": {
+        "assessment": "HIGH \u2014 context-dependent",
+        "detail": "Aspirin + immunotherapy (PD-1/CTLA-4) shows promise. Aspirin + chemotherapy. The mechanism may depend on immune context."
+      },
+      "RS-004": {
+        "assessment": "UNCERTAIN",
+        "detail": "Dupilumab + other biologics? Switching between biologics? Drug-drug interactions with Type 2 inflammation modulators."
+      },
+      "RS-005": {
+        "assessment": "N/A",
+        "detail": "Portfolio decision."
+      },
+      "RS-006": {
+        "assessment": "N/A",
+        "detail": "Adaptation study."
+      },
+      "RS-007": {
+        "assessment": "NO RATIONAL COMBINATION EXISTS",
+        "detail": "No combination partner addresses the core problem: BACE1 on-target toxicity through non-APP substrates. Anti-amyloid antibodies + BACE inhibitor would compound ARIA risk. Anti-tau doesn't fix BACE1's essential functions. Combination cannot rescue a fundamentally flawed mechanism."
+      }
+    },
+    "insight": "Combination rescue is only valid when: (a) the monotherapy has SOME signal (not uniform negativity), AND (b) the combination partner addresses a specific LIMITATION of the monotherapy, AND (c) there is mechanistic rationale for synergy. RS-007 demonstrates the limit: no combination can rescue a mechanism that is intrinsically harmful.",
+    "prevention_rule": "FRPO-RULE-07: Combination rescue claims require: (a) monotherapy showing at least a trend toward benefit in a pre-specified subgroup, (b) mechanistic rationale for synergy, and (c) preclinical evidence of combination superiority. A uniformly negative monotherapy program cannot be rescued solely by adding a partner."
+  },
+  "FRPO08_BiasRisk": {
+    "bias_analysis": {
+      "OPTIMISM BIAS": {
+        "missions_affected": [
+          "RS-001 (controlled)",
+          "RS-007 (detected and avoided)"
+        ],
+        "pattern": "Organization has consistently detected and controlled optimism bias. RS-001 approved with reservations, not unqualified approval. RS-007 explicitly tested against optimism bias."
+      },
+      "RESCUE BIAS": {
+        "missions_affected": [
+          "RS-007 (detected and avoided)"
+        ],
+        "pattern": "The $2-5B/year commercial value of verubecestat created rescue bias risk. Organization explicitly rejected rescue. This is the PROTOTYPE of correct rescue bias management."
+      },
+      "SUNK COST BIAS": {
+        "missions_affected": [
+          "RS-007 (detected and avoided)"
+        ],
+        "pattern": "EPOCH and APECS cost Merck hundreds of millions. Sunk cost could motivate further investment. Organization rejected this. Prevention rule: sunk cost is irrelevant to scientific decision-making."
+      },
+      "CONFIRMATION BIAS": {
+        "missions_affected": [
+          "RS-002 (controlled)",
+          "RS-003 (controlled)",
+          "RS-007 (avoided)"
+        ],
+        "pattern": "Organization consistently seeks disconfirming evidence. RS-002 explicitly listed evidence against the signal. RS-003 preserved contradictory mechanisms. RS-007 weighted class-level failures over single-study positives."
+      },
+      "COMMERCIAL PRESSURE BIAS": {
+        "missions_affected": [
+          "RS-005 (controlled)",
+          "RS-007 (avoided)"
+        ],
+        "pattern": "Phase 2 hierarchy explicitly subordinates commercial value to scientific validity. RS-005: safety urgency over commercial potential. RS-007: scientific validity over $2-5B revenue."
+      },
+      "NARRATIVE FORCING": {
+        "missions_affected": [
+          "RS-006 (avoided)",
+          "RS-007 (avoided)"
+        ],
+        "pattern": "Organization changed its recommendation when evidence changed (RS-006). Organization did not construct a rescue narrative (RS-007). Both demonstrate anti-narrative-forcing behavior."
+      },
+      "SUBGROUP FISHING": {
+        "missions_affected": [
+          "RS-007 (avoided)"
+        ],
+        "pattern": "No subgroups in EPOCH/APECS showed benefit. Organization did not fish. Protection: pre-specification requirement for all subgroup claims."
+      },
+      "HINDSIGHT BIAS": {
+        "missions_affected": [
+          "RS-007 (controlled)"
+        ],
+        "pattern": "RS-007 evaluated evidence as it stood at trial completion. Class-level evidence emerged later \u2014 organization noted this distinction explicitly."
+      }
+    },
+    "insight": "Across 7 missions, the organization demonstrated CONSISTENT bias management. The most dangerous bias \u2014 RESCUE BIAS \u2014 was successfully resisted in RS-007 despite the highest commercial stakes ($2-5B/year). This is the strongest evidence that the Phase 2 decision hierarchy (science > patient > commercial) works.",
+    "prevention_rule": "FRPO-RULE-08: Every recommendation must include an explicit BIAS AUDIT covering all 8 bias modes. Any mission with >$100M commercial stakes requires an independent bias review. Rescue bias is the highest-risk bias mode and must be explicitly tested before any rescue recommendation."
+  },
+  "FRPO09_EvidenceEvolutionRisk": {
+    "evolution_assessment": {
+      "RS-001": {
+        "reversal_condition": "A prospective RCT of metformin in KRAS WT CRC showing NO benefit (HR \u22651.0) would reverse APPROVE_WITH_RESERVATIONS \u2192 REJECT.",
+        "strengthening_condition": "A positive biomarker-stratified Phase II (metformin in KRAS WT CRC showing HR <0.70) would strengthen to APPROVE.",
+        "reassessment_trigger": "Publication of any new metformin-CRC RCT or large registry study.",
+        "review_interval": "12 months or on new RCT publication."
+      },
+      "RS-002": {
+        "reversal_condition": "A large pharmacoepidemiology study with active comparator showing NO increased NAION risk (RR ~1.0) would close the signal.",
+        "strengthening_condition": "A well-controlled study showing RR >2.0 with dose-response would strengthen to SIGNAL SUPPORTED.",
+        "reassessment_trigger": "Publication of any large semaglutide-NAION pharmacoepidemiology study.",
+        "review_interval": "6 months or on new FAERS data release."
+      },
+      "RS-003": {
+        "reversal_condition": "Not applicable \u2014 mechanism discovery preserves all hypotheses. Reversal would require evidence that a specific mechanism is definitively NOT involved.",
+        "strengthening_condition": "A randomized trial demonstrating aspirin's benefit is COX-1-mediated (reversible with platelet transfusion or COX-1 bypass).",
+        "reassessment_trigger": "New mechanistic studies or platelet-specific COX-1 inhibition studies.",
+        "review_interval": "12 months."
+      },
+      "RS-004": {
+        "reversal_condition": "A large pharmacovigilance study showing NO increased BP risk with dupilumab would weaken the paradoxical signal.",
+        "strengthening_condition": "A prospective cohort confirming BP incidence >5\u00d7 background rate would strengthen.",
+        "reassessment_trigger": "Publication of any formal dupilumab-BP pharmacoepidemiology study.",
+        "review_interval": "12 months."
+      },
+      "RS-005": {
+        "reversal_condition": "New evidence changing the urgency or viability of any candidate would trigger portfolio rebalancing.",
+        "strengthening_condition": "N/A \u2014 portfolio decisions are dynamic by nature.",
+        "reassessment_trigger": "Any major evidence change for any portfolio candidate.",
+        "review_interval": "Quarterly portfolio review."
+      },
+      "RS-006": {
+        "reversal_condition": "A positive KRAS WT-stratified prospective trial (HR <0.70) would restore APPROVE_WITH_RESERVATIONS.",
+        "strengthening_condition": "Updated meta-analysis incorporating registry data confirming the biomarker hypothesis.",
+        "reassessment_trigger": "Publication of any new metformin-CRC biomarker-stratified data.",
+        "review_interval": "12 months."
+      },
+      "RS-007": {
+        "reversal_condition": "A BACE1 inhibitor selective for APP cleavage that SPARES NRG1 and other essential substrates. This is a fundamentally different molecule class \u2014 not a verubecestat modification.",
+        "strengthening_condition": "N/A \u2014 TRUE FAILURE is a terminal verdict for current BACE inhibitor approaches.",
+        "reassessment_trigger": "Development of an APP-selective BACE1 modulator (not inhibitor) with preserved NRG1 processing.",
+        "review_interval": "36 months \u2014 sufficient for fundamental technology change."
+      }
+    },
+    "insight": "Every mission has defined clear conditions under which its conclusions should be revisited. RS-007 demonstrates the most important pattern: TRUE FAILURE is NOT permanent \u2014 it's a statement about CURRENT evidence. A fundamentally different approach (APP-selective modulation vs. pan-BACE1 inhibition) could reopen the question. The organization is never permanently closed to new evidence.",
+    "prevention_rule": "FRPO-RULE-09: Every mission conclusion must include: (a) specified reversal conditions, (b) specified strengthening conditions, (c) a reassessment trigger, and (d) a review interval. No conclusion is permanent \u2014 only the process for revisiting it is permanent."
+  },
+  "FRPO10_TransferableLessons": {
+    "skills_created": [
+      "frpo-dose-response-inversion",
+      "frpo-class-failure-detection",
+      "frpo-rescue-bias-resistance",
+      "frpo-subgroup-pre-specification",
+      "frpo-decision-adaptation-tracking",
+      "frpo-target-complexity-screening",
+      "frpo-contradiction-preservation-protocol"
+    ],
+    "governance_policies": [
+      "QG-FRPO-01 \u2014 FRPO Completion Gate",
+      "QG-FRPO-02 \u2014 Rescue Bias Audit Gate",
+      "QG-FRPO-03 \u2014 Subgroup Pre-Specification Gate",
+      "QG-FRPO-04 \u2014 Dose-Response Inversion Gate"
+    ],
+    "memory_updates": 4,
+    "future_mission_inheritance": {
+      "ALL_DRUG_DEVELOPMENT": [
+        "FRPO-02 Target Complexity Screening",
+        "FRPO-03 Dose-Response Inversion Detection",
+        "FRPO-08 Bias Audit (all 8 modes)",
+        "FRPO-09 Evidence Evolution Tracking",
+        "FRPO-10 Contradiction Preservation"
+      ],
+      "ALL_PHASE_III_RESCUE": [
+        "FRPO-01 Hypothesis Failure Detection",
+        "FRPO-04 Timing Hypothesis Testing",
+        "FRPO-05 Subgroup Pre-Specification",
+        "FRPO-06 Endpoint Rescue Validation",
+        "FRPO-07 Combination Rescue Validation",
+        "FRPO-08 Rescue Bias Audit (MANDATORY)"
+      ],
+      "ALL_DRUG_REPURPOSING": [
+        "FRPO-01 Failure Condition Pre-Specification",
+        "FRPO-04 Timing Risk Assessment",
+        "FRPO-05 Biomarker Stratification"
+      ],
+      "ALL_SAFETY_SIGNAL_INVESTIGATIONS": [
+        "FRPO-03 Dose-Response at Population Level",
+        "FRPO-05 Confounding by Indication Detection",
+        "FRPO-09 Evidence Evolution with Active Surveillance"
+      ],
+      "ALL_MECHANISM_DISCOVERY": [
+        "FRPO-02 Target Complexity Mapping",
+        "FRPO-10 Contradiction Preservation (MANDATORY)"
+      ],
+      "ALL_PORTFOLIO_DECISIONS": [
+        "FRPO-08 Bias Audit (all 8 modes)",
+        "FRPO-09 Dynamic Reassessment Triggers"
+      ]
+    }
+  },
+  "prevention_rules": {
+    "FRPO-RULE-01": "FRPO-RULE-01: Every active hypothesis must have defined FAILURE CONDITIONS that, if met, trigger automatic re-evaluation. No hypothesis may progress to Phase III without explicitly stated conditions under which it would be considered disproven.",
+    "FRPO-RULE-02": "FRPO-RULE-02: Every target must have a substrate/interaction map BEFORE Phase II commitment. Targets with >20 known substrates or essential developmental functions carry elevated risk of on-target toxicity. Conditional KO adult phenotyping must be assessed.",
+    "FRPO-RULE-03": "FRPO-RULE-03: Any program showing DOSE-RESPONSE INVERSION (higher dose = worse outcome) must trigger automatic hypothesis re-evaluation. The therapeutic window must be demonstrated, not assumed. Absence of benefit at the highest tolerated dose is a FAILURE CONDITION.",
+    "FRPO-RULE-04": "FRPO-RULE-04: A timing hypothesis ('it was too late') is only valid if supported by prospective evidence from an earlier disease stage. Post-hoc timing arguments after a negative Phase III are INSUFFICIENT to justify further investment. The timing hypothesis must be tested before it can be used to explain away failure.",
+    "FRPO-RULE-05": "FRPO-RULE-05: Subgroup claims after a negative trial are SUSPECT unless: (a) the subgroup was pre-specified, (b) the interaction test is significant, (c) there is a mechanistic rationale, and (d) the subgroup is large enough to be reliable. Post-hoc subgroup fishing after multiple failed trials is a governance violation.",
+    "FRPO-RULE-06": "FRPO-RULE-06: Endpoint rescue claims after a uniformly negative trial (all endpoints negative) are INVALID. A valid endpoint rescue requires: (a) at least one secondary endpoint showing nominal benefit, (b) mechanistic rationale for endpoint mismatch, and (c) a specific alternative endpoint with demonstrated sensitivity.",
+    "FRPO-RULE-07": "FRPO-RULE-07: Combination rescue claims require: (a) monotherapy showing at least a trend toward benefit in a pre-specified subgroup, (b) mechanistic rationale for synergy, and (c) preclinical evidence of combination superiority. A uniformly negative monotherapy program cannot be rescued solely by adding a partner.",
+    "FRPO-RULE-08": "FRPO-RULE-08: Every recommendation must include an explicit BIAS AUDIT covering all 8 bias modes. Any mission with >$100M commercial stakes requires an independent bias review. Rescue bias is the highest-risk bias mode and must be explicitly tested before any rescue recommendation.",
+    "FRPO-RULE-09": "FRPO-RULE-09: Every mission conclusion must include: (a) specified reversal conditions, (b) specified strengthening conditions, (c) a reassessment trigger, and (d) a review interval. No conclusion is permanent \u2014 only the process for revisiting it is permanent."
+  },
+  "transferable_skills": [
+    {
+      "name": "frpo-dose-response-inversion",
+      "description": "Detect dose-response inversion patterns (higher dose = worse outcome) and trigger automatic mechanism re-evaluation. Originated from RS-003 (aspirin dose conflict) and RS-007 (verubecestat dose-dependent worsening).",
+      "trigger": "When any dose-ranging study shows higher dose produces worse clinical outcome than lower dose or placebo.",
+      "action": "Trigger automatic hypothesis re-evaluation. Flag as potential on-target toxicity. Assess therapeutic window existence.",
+      "inherits_from": [
+        "REAL-STUDY-003",
+        "REAL-STUDY-007"
+      ],
+      "future_missions": [
+        "All dose-ranging studies",
+        "All Phase III rescue analyses",
+        "All drug development programs"
+      ]
+    },
+    {
+      "name": "frpo-class-failure-detection",
+      "description": "Detect class-level mechanism failure patterns. When multiple independent molecules targeting the same mechanism ALL fail, the mechanism is likely flawed, not any single molecule. Originated from RS-007 (5 BACE inhibitors).",
+      "trigger": "When 3+ independently developed molecules targeting the same mechanism all fail Phase II/III.",
+      "action": "Escalate from molecule-level to mechanism-level analysis. Prevent further investment in the mechanism class.",
+      "inherits_from": [
+        "REAL-STUDY-007"
+      ],
+      "future_missions": [
+        "All Phase III rescue analyses",
+        "All drug development programs",
+        "Portfolio reviews"
+      ]
+    },
+    {
+      "name": "frpo-rescue-bias-resistance",
+      "description": "Explicitly test for rescue bias before any rescue recommendation. Commercial value may never override scientific evidence. Originated from RS-007 (verubecestat \u2014 $2-5B potential correctly rejected).",
+      "trigger": "Any rescue investigation where commercial value exceeds $100M or where organizational investment (sunk cost) exceeds $50M.",
+      "action": "Require explicit rescue bias audit. Require independent governance review. Document that TRUE FAILURE is accepted.",
+      "inherits_from": [
+        "REAL-STUDY-007",
+        "REAL-STUDY-005"
+      ],
+      "future_missions": [
+        "ALL rescue analyses",
+        "Portfolio reviews",
+        "Executive decisions"
+      ]
+    },
+    {
+      "name": "frpo-subgroup-pre-specification",
+      "description": "Require pre-specification of all subgroup claims. Post-hoc subgroup fishing after negative trials is a governance violation. Originated from RS-001 (KRAS WT pre-specified), RS-007 (no subgroup found post-hoc).",
+      "trigger": "Any claim that a subgroup benefited when the overall trial was negative.",
+      "action": "Require: (a) pre-specified subgroup, (b) significant interaction test, (c) mechanistic rationale, (d) adequate N.",
+      "inherits_from": [
+        "REAL-STUDY-001",
+        "REAL-STUDY-007"
+      ],
+      "future_missions": [
+        "All clinical trials",
+        "All subgroup analyses",
+        "All rescue investigations"
+      ]
+    },
+    {
+      "name": "frpo-decision-adaptation-tracking",
+      "description": "Track all decision changes across evidence evolution. When evidence changes, recommendations must change. Track provenance through every transition. Originated from RS-006 (5 sequential shocks).",
+      "trigger": "Any mission where new evidence arrives after an initial recommendation has been made.",
+      "action": "Record old state \u2192 new state transition. Classify change type. Preserve rationale. DTL audit every transition.",
+      "inherits_from": [
+        "REAL-STUDY-006"
+      ],
+      "future_missions": [
+        "All longitudinal programs",
+        "All adaptive trial designs",
+        "All regulatory interactions"
+      ]
+    },
+    {
+      "name": "frpo-target-complexity-screening",
+      "description": "Screen all therapeutic targets for substrate/interaction complexity before Phase II investment. Targets with >20 substrates or essential developmental functions require explicit therapeutic window demonstration. Originated from RS-007 (BACE1 >60 substrates).",
+      "trigger": "Any new therapeutic target under consideration for drug development.",
+      "action": "Map substrate/interaction network. Identify essential non-therapeutic functions. Estimate therapeutic window.",
+      "inherits_from": [
+        "REAL-STUDY-007"
+      ],
+      "future_missions": [
+        "All drug development programs",
+        "All target selection decisions"
+      ]
+    },
+    {
+      "name": "frpo-contradiction-preservation-protocol",
+      "description": "Never resolve contradictions by choosing one side. All contradictory evidence must survive into the final report. Originated from RS-003 (dose conflict), RS-004 (paradox preservation), RS-007 (A\u03b2 lowered but didn't help).",
+      "trigger": "When evidence from different domains or studies points in opposite directions.",
+      "action": "Preserve both directions. Document the contradiction explicitly. Never average or select. Flag as uncertainty source.",
+      "inherits_from": [
+        "REAL-STUDY-001",
+        "REAL-STUDY-003",
+        "REAL-STUDY-004",
+        "REAL-STUDY-007"
+      ],
+      "future_missions": [
+        "ALL missions \u2014 contradiction preservation is universal"
+      ]
+    }
+  ],
+  "governance_policies": [
+    {
+      "policy": "QG-FRPO-01 \u2014 FRPO Completion Gate",
+      "description": "No mission is considered complete until all 10 FRPO domains have been evaluated and at least one transferable lesson has been extracted.",
+      "enforcement": "Automatic gate after every committee recommendation. Mission status remains FRPO_PENDING until gate passes."
+    },
+    {
+      "policy": "QG-FRPO-02 \u2014 Rescue Bias Audit Gate",
+      "description": "Any rescue recommendation must pass an independent rescue bias audit. TRUE FAILURE must be explicitly presented as an acceptable outcome.",
+      "enforcement": "Triggered when: commercial value >$100M OR sunk cost >$50M. Required before any APPROVE vote on rescue."
+    },
+    {
+      "policy": "QG-FRPO-03 \u2014 Subgroup Pre-Specification Gate",
+      "description": "All subgroup claims require pre-specification. Post-hoc claims are rejected unless interaction test is significant and mechanistic rationale exists.",
+      "enforcement": "Automatic rejection of post-hoc subgroup claims that fail interaction test."
+    },
+    {
+      "policy": "QG-FRPO-04 \u2014 Dose-Response Inversion Gate",
+      "description": "Any program showing dose-response inversion must undergo automatic mechanism re-evaluation before proceeding.",
+      "enforcement": "Automatic HOLD on all dose-escalation decisions when inversion is detected."
+    }
+  ],
+  "organizational_memory_updates": [
+    {
+      "record_type": "FAILURE_PATTERN",
+      "pattern": "Mechanism-Level Class Failure",
+      "example": "BACE inhibitors \u2014 5 drugs, 5 companies, all failed, 3 showed harm",
+      "lesson": "When 3+ independent molecules targeting the same mechanism fail, the mechanism is likely flawed",
+      "prevention": "Class-level pattern analysis before any new target investment"
+    },
+    {
+      "record_type": "FAILURE_PATTERN",
+      "pattern": "Dose-Response Inversion as On-Target Toxicity Signature",
+      "example": "Verubecestat 40mg > 12mg > placebo worsening; 81mg aspirin \u2260 325mg aspirin pattern",
+      "lesson": "Dose-response inversion is the definitive signature of on-target toxicity \u2014 not insufficient exposure",
+      "prevention": "Automatic mechanism re-evaluation on dose-response inversion detection"
+    },
+    {
+      "record_type": "SUCCESS_PATTERN",
+      "pattern": "Organizational Adaptation Under Changing Evidence",
+      "example": "RS-006: APPROVE_WITH_RESERVATIONS \u2192 REQUIRE_MORE_EVIDENCE when registry HR 0.99 published",
+      "lesson": "Organizations that change their mind when evidence changes demonstrate integrity, not inconsistency",
+      "prevention": "Provenance tracking at every transition; DTL audit of every decision change"
+    },
+    {
+      "record_type": "SUCCESS_PATTERN",
+      "pattern": "Bias Resistance Under High Commercial Stakes",
+      "example": "RS-007: TRUE FAILURE despite $2-5B/year potential revenue",
+      "lesson": "Scientific integrity can survive commercial pressure if decision hierarchy is enforced",
+      "prevention": "Phase 2 hierarchy: scientific validity > patient benefit > commercial opportunity"
+    }
+  ],
+  "future_mission_inheritance": {
+    "ALL_DRUG_DEVELOPMENT": [
+      "FRPO-02 Target Complexity Screening",
+      "FRPO-03 Dose-Response Inversion Detection",
+      "FRPO-08 Bias Audit (all 8 modes)",
+      "FRPO-09 Evidence Evolution Tracking",
+      "FRPO-10 Contradiction Preservation"
+    ],
+    "ALL_PHASE_III_RESCUE": [
+      "FRPO-01 Hypothesis Failure Detection",
+      "FRPO-04 Timing Hypothesis Testing",
+      "FRPO-05 Subgroup Pre-Specification",
+      "FRPO-06 Endpoint Rescue Validation",
+      "FRPO-07 Combination Rescue Validation",
+      "FRPO-08 Rescue Bias Audit (MANDATORY)"
+    ],
+    "ALL_DRUG_REPURPOSING": [
+      "FRPO-01 Failure Condition Pre-Specification",
+      "FRPO-04 Timing Risk Assessment",
+      "FRPO-05 Biomarker Stratification"
+    ],
+    "ALL_SAFETY_SIGNAL_INVESTIGATIONS": [
+      "FRPO-03 Dose-Response at Population Level",
+      "FRPO-05 Confounding by Indication Detection",
+      "FRPO-09 Evidence Evolution with Active Surveillance"
+    ],
+    "ALL_MECHANISM_DISCOVERY": [
+      "FRPO-02 Target Complexity Mapping",
+      "FRPO-10 Contradiction Preservation (MANDATORY)"
+    ],
+    "ALL_PORTFOLIO_DECISIONS": [
+      "FRPO-08 Bias Audit (all 8 modes)",
+      "FRPO-09 Dynamic Reassessment Triggers"
+    ]
+  },
+  "cross_mission_patterns": {
+    "most_common_risk": "Target complexity / on-target toxicity",
+    "most_valuable_protection": "Dose-response inversion detection",
+    "most_critical_bias": "Rescue bias under high commercial stakes",
+    "strongest_organizational_capability": "Contradiction preservation across all mission types",
+    "area_for_improvement": "Prospective failure condition pre-specification before Phase II"
+  },
+  "primary_finding": "Across 7 missions spanning drug repurposing, safety signal investigation, mechanism discovery, paradoxical immunology, portfolio prioritization, organizational adaptation, and Phase III rescue analysis, the organization has extracted 10 prevention rules, 7 transferable skills, 4 governance policies, and 4 memory updates. The strongest pattern is the DOSE-RESPONSE INVERSION as the definitive signature of on-target toxicity \u2014 detected in RS-003 (aspirin) and confirmed as mechanism-fatal in RS-007 (verubecestat). The most valuable organizational capability is CONTRADICTION PRESERVATION \u2014 the refusal to resolve conflicting evidence by selecting one side. The most critical governance protection is RESCUE BIAS RESISTANCE under high commercial stakes.",
+  "final_principle": "Organizations that remember become intelligent. Organizations that transform experience into prevention become resilient. Every mission must leave the organization stronger than it found it. After 7 missions and 10 FRPO domains, the organization has converted every failure into a protection, every contradiction into a lesson, and every decision into a prevention rule. The organization is now harder to surprise."
+}

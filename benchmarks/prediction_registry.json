@@ -1,0 +1,155 @@
+{
+  "registry_id": "REG-20260710",
+  "frozen_predictions": [
+    {
+      "prediction_id": "e023b74e-5cf6-46b4-97f3-bb5d9f4cffc6",
+      "candidate_id": "HIST-sildenafil",
+      "drug_name": "sildenafil",
+      "proposed_indication": "Erectile dysfunction",
+      "synthera_confidence": 0.82,
+      "synthera_tier": "HIGH",
+      "frozen_at": "2026-07-10T18:28:31.911346",
+      "freeze_hash": "a6037a7ad3fb4c9c2b534ee547b5c935762939bd953b44b303183a361700df65"
+    },
+    {
+      "prediction_id": "8702bc78-c06f-4784-aa6b-83242d3858b3",
+      "candidate_id": "HIST-semaglutide",
+      "drug_name": "semaglutide",
+      "proposed_indication": "Obesity / weight management",
+      "synthera_confidence": 0.785,
+      "synthera_tier": "HIGH",
+      "frozen_at": "2026-07-10T18:28:31.911391",
+      "freeze_hash": "ccab87abcec58f1c78c7205bbd7b0bebd02835ff429044fb682e9a733b604e37"
+    },
+    {
+      "prediction_id": "52fff758-3920-488f-8460-bf6c3c68017c",
+      "candidate_id": "PROS-005",
+      "drug_name": "colchicine",
+      "proposed_indication": "CV event prevention",
+      "synthera_confidence": 0.763,
+      "synthera_tier": "HIGH",
+      "frozen_at": "2026-07-10T18:28:31.911411",
+      "freeze_hash": "32ea885f3d186685ac6d29aba026ad8cecb11bd7c1aacc6dac2e9cdf1de518b6"
+    },
+    {
+      "prediction_id": "c05fe427-bc97-4b47-b054-49188b39f1bc",
+      "candidate_id": "HIST-propranolol",
+      "drug_name": "propranolol",
+      "proposed_indication": "Performance anxiety",
+      "synthera_confidence": 0.755,
+      "synthera_tier": "HIGH",
+      "frozen_at": "2026-07-10T18:28:31.911427",
+      "freeze_hash": "fcd29718fc40accae2dfb37f61a5b89617bb0176d1aa6a4ba44da405c266a45a"
+    },
+    {
+      "prediction_id": "472a4794-67f8-4c2e-94b2-9f9874c4e3f9",
+      "candidate_id": "PROS-004",
+      "drug_name": "metformin",
+      "proposed_indication": "COVID-19 severity reduction",
+      "synthera_confidence": 0.725,
+      "synthera_tier": "HIGH",
+      "frozen_at": "2026-07-10T18:28:31.911442",
+      "freeze_hash": "a883cc8f22bc4389086b65d6b7233fa5a06e66ef2516006c0043f63c73f6e087"
+    },
+    {
+      "prediction_id": "ad169103-242b-4ae0-9b79-ee9babb06833",
+      "candidate_id": "HIST-metformin",
+      "drug_name": "metformin",
+      "proposed_indication": "Cancer adjuvant therapy",
+      "synthera_confidence": 0.718,
+      "synthera_tier": "HIGH",
+      "frozen_at": "2026-07-10T18:28:31.911455",
+      "freeze_hash": "bb97c2034a6f264231551edf2c8414f234e01131ac989d4713ad53e285e18b56"
+    },
+    {
+      "prediction_id": "d551d6c5-1aac-481f-a23a-e4d791543543",
+      "candidate_id": "HIST-minoxidil",
+      "drug_name": "minoxidil",
+      "proposed_indication": "Androgenetic alopecia",
+      "synthera_confidence": 0.715,
+      "synthera_tier": "HIGH",
+      "frozen_at": "2026-07-10T18:28:31.911468",
+      "freeze_hash": "bcde836e5412a8e973ee9b379cf24ff41efea158e0c649af1300e7bc370aa9c5"
+    },
+    {
+      "prediction_id": "b5791688-d621-4f85-9087-49e03b96750e",
+      "candidate_id": "HIST-bupropion",
+      "drug_name": "bupropion",
+      "proposed_indication": "Smoking cessation",
+      "synthera_confidence": 0.703,
+      "synthera_tier": "HIGH",
+      "frozen_at": "2026-07-10T18:28:31.911482",
+      "freeze_hash": "c2f581de5c6078da09b4430ec6446bca0012df095f4ae5f6fa215f25cdada2ae"
+    },
+    {
+      "prediction_id": "b26354a1-4df5-42f9-b051-2f10b96e1ca1",
+      "candidate_id": "PROS-001",
+      "drug_name": "metformin",
+      "proposed_indication": "Frailty prevention in elderly",
+      "synthera_confidence": 0.675,
+      "synthera_tier": "MODERATE",
+      "frozen_at": "2026-07-10T18:28:31.911496",
+      "freeze_hash": "1437f0400a65717b928f3bd76890faa2a1afd23b252d941469bf66ffac1da068"
+    },
+    {
+      "prediction_id": "16a181fa-a6af-426f-843a-d93015668a87",
+      "candidate_id": "PROS-002",
+      "drug_name": "propranolol",
+      "proposed_indication": "Infantile hemangioma",
+      "synthera_confidence": 0.663,
+      "synthera_tier": "MODERATE",
+      "frozen_at": "2026-07-10T18:28:31.911510",
+      "freeze_hash": "e6a8e948497f05f6d883ba6de119f134c38da272608ad723c56efac6be96c619"
+    },
+    {
+      "prediction_id": "210ac888-306a-4719-a024-50fa8a07b0f8",
+      "candidate_id": "PROS-007",
+      "drug_name": "sildenafil",
+      "proposed_indication": "Raynaud's phenomenon",
+      "synthera_confidence": 0.628,
+      "synthera_tier": "MODERATE",
+      "frozen_at": "2026-07-10T18:28:31.911524",
+      "freeze_hash": "b248d3e219dbf9e80b78752e7a04e72f20d6d1db26876458bc5617631a155212"
+    },
+    {
+      "prediction_id": "13781a06-d8c8-45c2-8cc1-0e95c0cd3630",
+      "candidate_id": "PROS-008",
+      "drug_name": "metformin",
+      "proposed_indication": "Chemotherapy-induced CIPN",
+      "synthera_confidence": 0.485,
+      "synthera_tier": "LOW",
+      "frozen_at": "2026-07-10T18:28:31.911571",
+      "freeze_hash": "a640992f9c59a39de37dffdf63cd4a58fa9280df505ff1239ffa4b24018d5d9b"
+    },
+    {
+      "prediction_id": "ccf810ee-860e-4bec-ac72-e3f7a13ba392",
+      "candidate_id": "PROS-006",
+      "drug_name": "donepezil",
+      "proposed_indication": "Postoperative delirium prevention",
+      "synthera_confidence": 0.335,
+      "synthera_tier": "LOW",
+      "frozen_at": "2026-07-10T18:28:31.911587",
+      "freeze_hash": "1b0d285981ffe81ecb08e2184cc6b4ae2f7dd7dd210ab6615f5693bc2a608a77"
+    },
+    {
+      "prediction_id": "e4d1b201-bbb7-4cfd-ae1a-5ef62e636b6c",
+      "candidate_id": "PROS-003",
+      "drug_name": "naltrexone",
+      "proposed_indication": "Fibromyalgia (LDN)",
+      "synthera_confidence": 0.305,
+      "synthera_tier": "LOW",
+      "frozen_at": "2026-07-10T18:28:31.911601",
+      "freeze_hash": "061ad93fe44ca945e2bb860855a7c34feb4f848025cb5ffb52a198cfe4a4fc62"
+    },
+    {
+      "prediction_id": "2b60011b-7e9e-49a7-b994-1db47a2faa9a",
+      "candidate_id": "HIST-thalidomide",
+      "drug_name": "thalidomide",
+      "proposed_indication": "Erythema nodosum leprosum",
+      "synthera_confidence": 0.0,
+      "synthera_tier": "SPECULATIVE",
+      "frozen_at": "2026-07-10T18:28:31.911615",
+      "freeze_hash": "ee3854233ace8813a1e79d1bd9b7f647bb8be025d158910012e0d6e55186112a"
+    }
+  ]
+}

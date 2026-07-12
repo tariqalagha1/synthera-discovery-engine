@@ -1,0 +1,162 @@
+{
+  "metrics_id": "MET-0201-001",
+  "generated": "2026-07-10",
+  "platform": "Synthera Discovery OS v2",
+  "version": "1.0",
+
+  "pilot_level_metrics": {
+    "description": "These determine PASS/FAIL for the entire pilot. All must be PASS for conversion recommendation.",
+
+    "M001_novel_hypotheses": {
+      "name": "Novel Hypotheses Generated",
+      "threshold": "≥ 2",
+      "measurement": "Count of hypotheses that customer science team confirms were not known or under investigation prior to pilot",
+      "verification": "Customer CSO signature on novelty attestation",
+      "weight": "GATE — FAIL kills conversion",
+      "pass": "2+ novel hypotheses",
+      "fail": "0-1 novel hypotheses",
+      "rationale": "If Synthera can't find anything the customer didn't already know, there is no value proposition"
+    },
+
+    "M002_decision_impact": {
+      "name": "GO/NO-GO Decision with Material Impact",
+      "threshold": "≥ 1 decision with ≥ $2M avoided cost",
+      "measurement": "Customer CSO confirms: 'This decision saved us ≥ $2M we would otherwise have spent'",
+      "verification": "Cost avoidance tracker entry with CSO sign-off",
+      "weight": "GATE — FAIL kills conversion",
+      "pass": "1+ decision ≥ $2M",
+      "fail": "No decision or all decisions < $2M",
+      "rationale": "The pilot price is $50K. The value must be at least 40x for conversion to be a trivial decision"
+    },
+
+    "M003_science_team_rating": {
+      "name": "Science Team Hypothesis Value Rating",
+      "threshold": "≥ 2 hypotheses rated 'worth investigating' (score 4-5 on 5-point scale)",
+      "measurement": "Anonymous survey of customer science team after dossier review",
+      "scale": "1=No value, 2=Marginal interest, 3=Interesting but not actionable, 4=Worth investigating, 5=High priority investigation",
+      "verification": "Survey results with median and distribution",
+      "weight": "GATE — FAIL kills conversion",
+      "pass": "2+ hypotheses at score 4-5",
+      "fail": "0-1 hypotheses at score 4-5",
+      "rationale": "If the people who would use Synthera think it's not worth their time, CSO won't buy it"
+    },
+
+    "M004_governance_integrity": {
+      "name": "Governance Violations",
+      "threshold": "0 violations",
+      "measurement": "Count of governance violations in pilot audit log (unauthorized transitions, missing evidence, deleted data, skipped human review)",
+      "verification": "Full audit log export",
+      "weight": "GATE — FAIL kills conversion AND triggers platform investigation",
+      "pass": "0 violations",
+      "fail": "1+ violations",
+      "rationale": "Governance is the product. A violation means the platform is broken."
+    },
+
+    "M005_roi_demonstrated": {
+      "name": "Demonstrated ROI",
+      "threshold": "≥ 5x pilot cost ($250K total quantified value)",
+      "measurement": "Sum of all cost avoidance tracker entries + value of novel hypotheses (customer-assigned)",
+      "verification": "ROI report with line-item traceability",
+      "weight": "GATE — FAIL kills conversion",
+      "pass": "≥ $250K quantified",
+      "fail": "< $250K quantified",
+      "rationale": "Even the conservative scenario should produce 70x. Below 5x means something went wrong."
+    }
+  },
+
+  "operational_metrics": {
+    "description": "These measure pilot execution quality. Inform conversion but are not gates.",
+
+    "M006_onboarding_time": {
+      "name": "Onboarding Completion Time",
+      "target": "≤ 14 days",
+      "measurement": "Days from kickoff to Phase 2 start (data ingested, tenant provisioned, sources integrated)",
+      "acceptable": "≤ 14 days",
+      "warning": "15-21 days",
+      "critical": "> 21 days",
+      "rationale": "Long onboarding signals data quality problems, customer responsiveness issues, or platform complexity"
+    },
+
+    "M007_hypothesis_cycle_time": {
+      "name": "Hypothesis Cycle Time",
+      "target": "≤ 14 days per candidate from INTAKE to dossier",
+      "measurement": "Clock time from INTAKE state transition to dossier availability",
+      "acceptable": "≤ 14 days",
+      "warning": "15-21 days",
+      "critical": "> 21 days",
+      "rationale": "Customer's current cycle is 3-6 months. Synthera must be an order of magnitude faster."
+    },
+
+    "M008_domain_coverage": {
+      "name": "Evidence Domain Coverage per Hypothesis",
+      "target": "≥ 5 domains per hypothesis",
+      "measurement": "Count of distinct evidence domains contributing to each hypothesis confidence score",
+      "acceptable": "≥ 5 domains",
+      "warning": "3-4 domains",
+      "critical": "< 3 domains",
+      "rationale": "Confidence calibration depends on multi-domain evidence. Below 3 domains triggers sparse-evidence dampening."
+    },
+
+    "M009_customer_responsiveness": {
+      "name": "Customer Response Time",
+      "target": "≤ 2 business days for data requests and review feedback",
+      "measurement": "Median time from Synthera request to customer response",
+      "acceptable": "≤ 2 days",
+      "warning": "3-5 days",
+      "critical": "> 5 days",
+      "rationale": "Slow customer = failed pilot. Measures partner readiness, not platform."
+    },
+
+    "M010_engagement_depth": {
+      "name": "Customer Platform Engagement",
+      "target": "Science team logs in ≥ 3x per week during Phase 2-3",
+      "measurement": "Unique daily active users from customer tenant (audit log)",
+      "acceptable": "≥ 3x/week average",
+      "warning": "1-2x/week",
+      "critical": "< 1x/week",
+      "rationale": "If they're not using it during the pilot when it's free, they won't use it after."
+    }
+  },
+
+  "conversion_readiness_indicators": {
+    "description": "These are signals — not gates — that predict conversion. Tracked for the conversion playbook.",
+
+    "C001_organic_mention": {
+      "signal": "Customer mentions Synthera in an internal document, meeting, or email without prompting",
+      "strength": "STRONG"
+    },
+    "C002_seat_expansion": {
+      "signal": "Customer requests access for additional users beyond pilot seats",
+      "strength": "STRONG"
+    },
+    "C003_use_case_expansion": {
+      "signal": "Customer asks 'can it also do X?' — indicates they see broader application",
+      "strength": "MODERATE"
+    },
+    "C004_dependency_formation": {
+      "signal": "Customer delays an internal decision to wait for Synthera's analysis",
+      "strength": "VERY STRONG — conversion nearly certain"
+    },
+    "C005_reference_willingness": {
+      "signal": "Customer offers to be a reference without being asked",
+      "strength": "VERY STRONG — conversion certain"
+    },
+    "C006_pricing_discussion": {
+      "signal": "Customer proactively asks about pricing before pilot end",
+      "strength": "STRONG"
+    },
+    "C007_competitive_question": {
+      "signal": "Customer compares Synthera favorably to internal tools or competitors",
+      "strength": "MODERATE"
+    }
+  },
+
+  "failure_signals": {
+    "F001_silence": "No engagement for 7+ days despite reminders",
+    "F002_politeness": "All feedback is 'interesting' with no follow-up questions",
+    "F003_scope_creep": "Customer keeps adding 'one more thing to try' — avoiding the decision",
+    "F004_champion_change": "Internal champion leaves or is reassigned with no replacement",
+    "F005_procurement_stall": "Customer starts discussing procurement process before results are in",
+    "F006_competitive_benchmark": "Customer reveals they're running a parallel evaluation with a competitor"
+  }
+}

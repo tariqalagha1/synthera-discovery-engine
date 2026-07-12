@@ -1,0 +1,66 @@
+{
+  "snapshot_id": "SNAP-semaglutide-2020",
+  "drug_name": "semaglutide",
+  "rediscovered_indication": "Obesity / weight management",
+  "cutoff_year": 2020,
+  "total_pre_cutoff": 3,
+  "total_post_cutoff": 1,
+  "records": [
+    {
+      "record_id": "SEM-001",
+      "evidence_type": "PUBLICATION",
+      "source": "NEJM",
+      "title": "Semaglutide and cardiovascular outcomes in type 2 diabetes (SUSTAIN-6)",
+      "summary": "CVOT showing non-inferiority for MACE. Weight loss of 4.3-6.5 kg noted as secondary endpoint.",
+      "publication_year": 2016,
+      "authors": "Marso SP",
+      "journal": "NEJM",
+      "doi": "",
+      "pmid": "1700001",
+      "relevance_score": 0.95
+    },
+    {
+      "record_id": "SEM-002",
+      "evidence_type": "MECHANISM",
+      "source": "Cell Metabolism",
+      "title": "GLP-1 receptor agonists act in hypothalamic appetite centers",
+      "summary": "CNS imaging confirms GLP-1R binding in arcuate nucleus and area postrema \u2014 appetite regulation independent of glycemic control.",
+      "publication_year": 2018,
+      "authors": "Secher A",
+      "journal": "Cell Metabolism",
+      "doi": "",
+      "pmid": "1700002",
+      "relevance_score": 0.9
+    },
+    {
+      "record_id": "SEM-003",
+      "evidence_type": "MECHANISM",
+      "source": "Diabetes Care",
+      "title": "Delayed gastric emptying contributes to GLP-1 weight loss effect",
+      "summary": "Scintigraphy studies confirm semaglutide slows gastric emptying, contributing to satiety.",
+      "publication_year": 2019,
+      "authors": "Hjerpsted JB",
+      "journal": "Diabetes Care",
+      "doi": "",
+      "pmid": "1700003",
+      "relevance_score": 0.85
+    }
+  ],
+  "filtered_out": [
+    {
+      "record_id": "SEM-004",
+      "evidence_type": "PUBLICATION",
+      "source": "NEJM",
+      "title": "Once-weekly semaglutide in adults with overweight or obesity (STEP 1)",
+      "summary": "Pivotal Phase III \u2014 14.9% weight loss. This IS the discovery publication itself \u2014 borderline cutoff.",
+      "publication_year": 2021,
+      "authors": "Wilding JPH",
+      "journal": "NEJM",
+      "doi": "",
+      "pmid": "9900005",
+      "relevance_score": 0.99
+    }
+  ],
+  "frozen_at": "2026-07-10T18:01:03.226150",
+  "snapshot_hash": "7dd32eba95a42d5d"
+}

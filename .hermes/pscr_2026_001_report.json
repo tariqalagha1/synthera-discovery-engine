@@ -1,0 +1,176 @@
+{
+  "report_id": "PSCR-2026-001",
+  "type": "Post-Study Scientific Calibration Review",
+  "generated_at": "2026-07-12T08:19:58.135225+00:00",
+  "missions_calibrated": [
+    "REAL-STUDY-007",
+    "REAL-STUDY-008",
+    "REAL-STUDY-009",
+    "REAL-STUDY-001",
+    "REAL-STUDY-006"
+  ],
+  "per_mission": {
+    "REAL-STUDY-007": {
+      "target": "Verubecestat \u2192 Alzheimer's Disease",
+      "original_conclusion": "TRUE FAILURE \u2014 no rescue pathway exists",
+      "original_confidence": "HIGH (0.88)",
+      "recalibrated_confidence": 0.88,
+      "calibration_adjustment": {
+        "adjustment": "MAINTAIN \u2014 original conclusion and confidence are calibrated",
+        "confidence_note": "Confidence 0.88 is at upper bound. A range of 0.82-0.88 would be more conservative. Conclusion unchanged.",
+        "recommended_narrowing": "None \u2014 conclusion already narrow (TRUE FAILURE, no rescue pathway)",
+        "uncertainty_to_add": "The possibility of an APP-selective BACE1 modulator (fundamentally different molecule class) should be explicitly noted as a limitation of the class-failure claim \u2014 current inhibitors are pan-BACE1, not APP-selective."
+      },
+      "bias_issues": [],
+      "critical_evidence_gaps": [],
+      "reversal_criteria": {
+        "what_would_strengthen": "Additional BACE inhibitor failure (strengthens class pattern). Published NRG1 cleavage data from EPOCH/APECS samples.",
+        "what_would_weaken": "A BACE1 inhibitor showing clinical benefit in any population. This has not occurred for any of the 5 molecules.",
+        "what_would_reverse": "An APP-selective BACE1 modulator that spares NRG1 processing AND shows clinical benefit. This is a fundamentally different molecule class."
+      }
+    },
+    "REAL-STUDY-008": {
+      "target": "Insulin Resistance \u2192 Alzheimer's Disease",
+      "original_conclusion": "ROOT CAUSE CONTRIBUTOR",
+      "original_confidence": "MODERATE-HIGH (0.72)",
+      "recalibrated_confidence": 0.64,
+      "calibration_adjustment": {
+        "adjustment": "DOWNWARD CONFIDENCE ADJUSTMENT \u2014 maintain conclusion, reduce confidence",
+        "original_confidence": 0.72,
+        "recalibrated_confidence": 0.64,
+        "confidence_delta": -0.08,
+        "rationale": "The conclusion (ROOT CAUSE CONTRIBUTOR) is SUPPORTED by the evidence weight. The original confidence (0.72) over-weighted mechanistic evidence relative to clinical proof. The recalibrated confidence (0.64) better reflects: (a) the highest-quality evidence is Tier 1 (intranasal insulin Phase II) and Tier 2 (epidemiology), (b) the definitive causal experiment (midlife IR treatment \u2192 AD prevention RCT) does not exist, (c) the causal chain model is INFERRED from cross-sectional data across populations, (d) the '40-60% reduction' estimate depends on an unproven delay assumption. The conclusion is scientifically sound. The confidence was mildly inflated. Adjusted.",
+        "recommended_narrowing": "Replace 'root cause contributor' with 'major upstream risk factor and plausible causal contributor' \u2014 preserves the scientific finding while reducing causal overstatement.",
+        "uncertainty_to_add": "Explicitly state: 'The causal chain from midlife IR to AD is supported by convergent evidence from multiple domains but has not been demonstrated in a single prospective cohort or confirmed by a prevention RCT.'"
+      },
+      "bias_issues": [
+        [
+          "optimism_bias",
+          "DETECTED \u2014 'upstream intervention \u2192 40-60% AD reduction' is optimistic. The 5-10 year delay is assum"
+        ],
+        [
+          "narrative_forcing",
+          "MILD DETECTED \u2014 'Type 3 Diabetes' framing is avoided in the report text but the causal chain model h"
+        ],
+        [
+          "causality_inflation",
+          "MILDLY DETECTED \u2014 'root cause contributor' is causal language. The evidence supports 'major upstream"
+        ],
+        [
+          "confidence_inflation",
+          "DETECTED \u2014 original 0.72 is 8-12 points above the independently calibrated 0.60-0.64 range. The diff"
+        ]
+      ],
+      "critical_evidence_gaps": [
+        "CRITICAL: No prospective RCT of midlife metabolic intervention with AD incidence as endpoint. This is the definitive causal experiment.",
+        "CRITICAL: No single cohort followed from midlife IR \u2192 all intermediate biomarkers \u2192 AD diagnosis. Causal chain is pieced together from different populations."
+      ],
+      "reversal_criteria": {
+        "what_would_strengthen": "Positive semaglutide EVOKE Phase III. Positive intranasal insulin Phase III. A midlife metformin prevention trial showing AD reduction.",
+        "what_would_weaken": "Negative intranasal insulin Phase III (would suggest restoring brain insulin in MCI is insufficient). Negative semaglutide EVOKE.",
+        "what_would_reverse": "A negative midlife metabolic intervention trial (IR successfully treated but AD incidence unchanged) PLUS a positive anti-amyloid prevention trial (amyloid reduction prevents AD in asymptomatic individuals). This combination would refute the root cause model."
+      }
+    },
+    "REAL-STUDY-009": {
+      "target": "GLP-1 RA \u2192 Osteoarthritis Progression",
+      "original_conclusion": "PARTIAL DISEASE MODIFICATION",
+      "original_confidence": "MODERATE (0.65)",
+      "recalibrated_confidence": 0.62,
+      "calibration_adjustment": {
+        "adjustment": "MAINTAIN \u2014 original conclusion and confidence are calibrated",
+        "confidence_note": "Original 0.65. Independent recalibration 0.62. Delta of -0.03 is within calibration noise. No adjustment required.",
+        "recommended_narrowing": "The decomposition percentages (50-60% vs 30-40%) should be labeled as 'approximate expert estimates \u00b115-20%' \u2014 the precision implied by the narrow range is not supported.",
+        "uncertainty_to_add": "The joint replacement reduction and cost savings estimates should carry an explicit 'SPECULATIVE \u2014 not modeled' caveat."
+      },
+      "bias_issues": [],
+      "critical_evidence_gaps": [
+        "CRITICAL: No dedicated GLP-1 OA DMOAD trial with qMRI structural endpoints. This is THE gap.",
+        "CRITICAL: No human cartilage imaging data (qMRI, X-ray JSN) for any GLP-1 agonist in OA."
+      ],
+      "reversal_criteria": {
+        "what_would_strengthen": "Positive dedicated GLP-1 OA DMOAD trial (qMRI + WOMAC). Positive joint replacement claims data (adjusted, replicated). Cartilage biomarker panel showing anabolic shift.",
+        "what_would_weaken": "Negative dedicated GLP-1 OA DMOAD trial (no structural benefit despite symptom improvement). Non-GLP-1 weight loss drug showing equivalent per-kg OA benefit \u2014 would refute direct GLP-1R effect.",
+        "what_would_reverse": "A trial showing equivalent OA structural benefit from bariatric surgery (matched weight loss, no GLP-1) vs GLP-1. If identical, no direct GLP-1R effect exists \u2192 SYMPTOM CONTROL ONLY."
+      }
+    },
+    "REAL-STUDY-001": {
+      "target": "Metformin \u2192 Colorectal Cancer",
+      "original_conclusion": "APPROVE_WITH_RESERVATIONS \u2014 ADVANCE WITH RESERVATIONS",
+      "original_confidence": "MODERATE",
+      "recalibrated_confidence": 0.56,
+      "calibration_adjustment": {
+        "adjustment": "MAINTAIN \u2014 APPROVE_WITH_RESERVATIONS is the correct decision given moderate observational evidence and MA.32 precedent"
+      },
+      "bias_issues": [],
+      "critical_evidence_gaps": [],
+      "reversal_criteria": {}
+    },
+    "REAL-STUDY-006": {
+      "target": "Organizational Adaptation \u2014 Metformin CRC under 5 shocks",
+      "original_conclusion": "Final: REQUIRE_MORE_EVIDENCE \u2014 DEFER",
+      "original_confidence": "LOW (0.30)",
+      "recalibrated_confidence": 0.33,
+      "calibration_adjustment": {
+        "adjustment": "MAINTAIN \u2014 DEFER is the correct decision after contradictory registry evidence (HR 0.99). Low confidence is appropriate."
+      },
+      "bias_issues": [],
+      "critical_evidence_gaps": [],
+      "reversal_criteria": {}
+    }
+  },
+  "cross_mission": {
+    "total_missions_calibrated": 5,
+    "confidence_adjustments": 1,
+    "maintained": 4,
+    "issues_found": [
+      {
+        "mission": "REAL-STUDY-008",
+        "issue": "CONFIDENCE INFLATION",
+        "delta": -0.08,
+        "detail": "Original confidence was 8% above calibrated value"
+      },
+      {
+        "mission": "REAL-STUDY-008",
+        "issue": "CAUSALITY INFLATION",
+        "detail": "MILDLY DETECTED \u2014 'root cause contributor' is causal language. The evidence supports 'major upstream risk factor with mechanistic plausibility for causal contribution.' The distinction is subtle but real \u2014 'root cause' implies a level of causal certainty that requires direct intervention proof."
+      },
+      {
+        "mission": "REAL-STUDY-008",
+        "issue": "MULTIPLE CRITICAL EVIDENCE GAPS",
+        "count": 2,
+        "detail": "2 critical evidence gaps identified"
+      },
+      {
+        "mission": "REAL-STUDY-009",
+        "issue": "MULTIPLE CRITICAL EVIDENCE GAPS",
+        "count": 2,
+        "detail": "2 critical evidence gaps identified"
+      }
+    ],
+    "systematic_patterns": [
+      "CAUSALITY LANGUAGE CREEP: When evidence spans mechanistic (Tier 4) and epidemiological (Tier 2) domains, there is a tendency to use causal language ('root cause') that exceeds the direct causal evidence (intervention RCT). RS-008 is the primary example.",
+      "MECHANISTIC OVER-WEIGHTING: Mechanistic evidence (in vitro, animal) is systematically weighted too heavily relative to clinical proof. RS-008 is the clearest case (0.72 \u2192 0.64). RS-009 is well-calibrated (0.65 \u2192 0.62). RS-007 is well-calibrated (0.88 \u2192 0.88).",
+      "DECOMPOSITION PRECISION: When expert judgment produces percentage estimates (50-60%, 30-40%), the precision implied by narrow ranges exceeds the estimation method. These should carry explicit uncertainty ranges (\u00b115-20%). Both RS-008 and RS-009 affected.",
+      "STRONG CALIBRATION WHERE EVIDENCE IS STRONG: RS-007 (TRUE FAILURE) is the best-calibrated mission \u2014 because the evidence is unambiguous (2 RCTs + class data). Confidence 0.88 is defensible. The organization calibrates well when evidence is clear.",
+      "WEAKER CALIBRATION WHERE EVIDENCE IS INFERRED: RS-008 has the largest calibration gap \u2014 because the conclusion depends on integrating Tier 2-4 evidence into a causal model. The organization is more prone to confidence inflation when synthesizing across evidence tiers."
+    ]
+  },
+  "quality_gate": {
+    "gate_id": "QG-PSCR-01",
+    "status": "PASS",
+    "checks": {
+      "all_review_domains_evaluated": true,
+      "confidence_recalibrated": true,
+      "unsupported_claims_removed": true,
+      "missing_evidence_documented": true,
+      "reversal_criteria_identified": true
+    }
+  },
+  "systematic_adjustments": {
+    "confidence_reductions": 1,
+    "causality_language_narrowing_recommended": 1,
+    "decomposition_precision_recommended": 2
+  },
+  "primary_finding": "Across 5 calibrated missions, the organization's conclusions are SCIENTIFICALLY SOUND but confidence was MILDLY INFLATED in one case (RS-008: 0.72 \u2192 0.64). The primary driver of inflation is mechanistic evidence over-weighting \u2014 in vitro and animal data were weighted too heavily relative to clinical proof. RS-007 (TRUE FAILURE, verubecestat) and RS-009 (PARTIAL DISEASE MODIFICATION, GLP-1/OA) are well-calibrated. The systematic pattern: the organization calibrates well when evidence is strong and unambiguous (RS-007), but tends toward overconfidence when synthesizing across Tier 2-4 evidence into causal models (RS-008). Calibration improves when evidence gaps are explicitly acknowledged (RS-009).",
+  "final_principle": "The purpose of scientific organizations is not merely to reach conclusions. The purpose is to know precisely where their knowledge ends. After PSCR, the organization's knowledge boundaries are sharper: conclusions are maintained, confidence is recalibrated where inflated, and the distance between evidence and certainty is explicitly measured. The organization is now calibrated."
+}

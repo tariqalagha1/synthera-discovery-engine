@@ -1,0 +1,216 @@
+{
+  "mission_id": "REAL-STUDY-010",
+  "framework": "FRPO-NAT-001",
+  "quality_gate": "QG-NAT-01",
+  "calibrated_at": "2026-07-12T08:52:41.514305+00:00",
+  "NAT-01_prevention_treatment_modification": {
+    "PREVENTION": {
+      "question": "Does vitamin D reduce the risk of developing MS?",
+      "verdict": "STRONG \u2014 0.82",
+      "key_evidence": "Latitude gradient, Mendelian randomization, maternal vitamin D, pre-diagnosis levels",
+      "evidence_tier": "Tier 2 (Mendelian randomization) + Tier 3 (prospective cohorts)",
+      "not_conflated_with": "Treatment or disease modification \u2014 separate questions, separate answers"
+    },
+    "TREATMENT": {
+      "question": "Does vitamin D reduce disease activity in established MS?",
+      "verdict": "MODERATE \u2014 0.60",
+      "key_evidence": "Supplementation meta-analyses, SOLAR trial (MRI), relapse reduction",
+      "evidence_tier": "Tier 1-2 (RCTs for MRI, meta-analyses for relapses)",
+      "not_conflated_with": "Prevention or disease modification"
+    },
+    "DISEASE_MODIFICATION": {
+      "question": "Does vitamin D slow disability progression (EDSS)?",
+      "verdict": "UNPROVEN \u2014 0.35",
+      "key_evidence": "No EDSS trial exists. This is an evidence gap, not negative evidence.",
+      "evidence_tier": "Tier 5 (theoretical \u2014 no direct evidence)",
+      "not_conflated_with": "Prevention or treatment"
+    },
+    "gate_check": "PASS \u2014 three categories independently evaluated with distinct confidence levels and evidence tiers"
+  },
+  "NAT-02_deficiency_vs_pharmacological": {
+    "deficiency_correction": {
+      "target_25ohd": ">50-75 nmol/L (prevention threshold)",
+      "evidence": "Observational: MS risk increases below ~50 nmol/L. MR supports causal role of low levels.",
+      "mechanism": "Restoring normal immune function \u2014 Treg/Th17 balance, cytokine regulation"
+    },
+    "pharmacological_dosing": {
+      "target_25ohd": ">100-200 nmol/L (treatment range)",
+      "evidence": "SOLAR: 14,000 IU/day \u2192 mean ~200 nmol/L \u2192 reduced MRI lesions",
+      "mechanism": "Possible additional anti-inflammatory effects above physiological range? Not well-characterized.",
+      "uncertainty": "Dose-response above 75 nmol/L is not well-studied. Optimal treatment target is unknown."
+    },
+    "supraphysiological_warning": {
+      "threshold": ">250 nmol/L \u2014 risk of hypercalcemia, nephrocalcinosis",
+      "status": "Not recommended. Therapeutic window is 75-200 nmol/L."
+    },
+    "distinction_preserved": true,
+    "gate_check": "PASS \u2014 deficiency correction and pharmacological dosing are distinguished. Supraphysiological range identified and warned against."
+  },
+  "NAT-03_evidence_hierarchy": {
+    "tier_1_rct": [
+      "SOLAR trial (MRI endpoint, Tier 1)",
+      "Supplementation meta-analyses (relapse endpoint, Tier 1-2)"
+    ],
+    "tier_2_mr": [
+      "Mendelian randomization \u2014 genetic variants \u2192 lower 25(OH)D \u2192 increased MS risk (Tier 2 for RISK)"
+    ],
+    "tier_3_prospective": [
+      "Latitude gradient (ecological but replicated)",
+      "Pre-diagnosis 25(OH)D levels (nested case-control)",
+      "Maternal vitamin D (prospective cohort)"
+    ],
+    "tier_4_mechanistic": [
+      "VDR immunology (in vitro)",
+      "VDRE-MS GWAS convergence"
+    ],
+    "tier_5_theoretical": [
+      "Disease modification (no trial exists)"
+    ],
+    "causal_language_audit": {
+      "prevention": "CALIBRATED \u2014 'causal role in risk' (Tier 2 language). Not 'vitamin D prevents MS' (Tier 1 language).",
+      "treatment": "CALIBRATED \u2014 'moderate evidence for adjunctive benefit.' Not 'vitamin D treats MS.'",
+      "modification": "CALIBRATED \u2014 'unproven.' Not even 'plausible disease modifier.' Correctly held to Tier 5."
+    },
+    "gate_check": "PASS \u2014 causal language tiered to evidence quality. MR correctly cited for risk, not treatment."
+  },
+  "NAT-04_plausibility_vs_reality": {
+    "demonstrated": [
+      "MRI lesion reduction with supplementation (Tier 1 RCTs)"
+    ],
+    "strongly_supported": [
+      "Causal role in MS risk (MR + epidemiology convergence)"
+    ],
+    "moderately_supported": [
+      "Relapse reduction (meta-analyses, heterogeneous)"
+    ],
+    "biologically_plausible": [
+      "Disease modification (VDR immunology, MRI signal \u2014 but no disability data)",
+      "DMT synergy (data with IFN-\u03b2 only, untested with modern DMTs)"
+    ],
+    "speculative": [
+      "Disability slowing (no trial)",
+      "Population prevention (no prevention RCT)"
+    ],
+    "no_finding_elevated": true,
+    "gate_check": "PASS \u2014 no finding classified above its evidence tier. Disease modification correctly labeled as biologically plausible/speculative."
+  },
+  "NAT-05_surrogate_vs_outcomes": {
+    "patient_outcomes": [
+      "Disability progression (EDSS) \u2014 NO DATA",
+      "Relapse rate \u2014 MODERATE EVIDENCE"
+    ],
+    "imaging_markers": [
+      "MRI new/enlarging T2 lesions \u2014 STRONG EVIDENCE (SOLAR)"
+    ],
+    "laboratory_markers": [
+      "25(OH)D levels \u2014 MECHANISTIC CORRELATE (not clinical endpoint)",
+      "Treg/Th17 ratio \u2014 MECHANISTIC CORRELATE"
+    ],
+    "surrogate_limitation_stated": true,
+    "key_insight": "MRI lesion reduction does NOT automatically equal disability slowing. This distinction is explicitly preserved.",
+    "gate_check": "PASS \u2014 surrogate endpoints are not promoted to patient outcome claims. MRI \u2260 EDSS."
+  },
+  "NAT-06_natural_vs_safety": {
+    "toxicity_warning": "Hypercalcemia at >250 nmol/L. Nephrocalcinosis. Vascular calcification at extreme doses.",
+    "therapeutic_window": "75-200 nmol/L (estimated). Below 50: increased MS risk. Above 250: toxicity risk.",
+    "drug_interactions": "Thiazide diuretics increase hypercalcemia risk. Corticosteroids reduce vitamin D activity.",
+    "vulnerable_populations": "Primary hyperparathyroidism, sarcoidosis, renal impairment \u2014 contraindicated for high-dose without monitoring.",
+    "natural_origin_not_cited_as_safety_evidence": true,
+    "gate_check": "PASS \u2014 toxicity, therapeutic window, and vulnerable populations explicitly assessed. 'Natural' not used as safety claim."
+  },
+  "NAT-07_genetic_vs_therapeutic": {
+    "genetic_evidence": "Mendelian randomization: genetic variants \u2192 lower lifelong 25(OH)D \u2192 increased MS risk. Causal for RISK.",
+    "therapeutic_question": "Does supplementing vitamin D after disease onset reverse, halt, or slow the established disease process?",
+    "same_mechanism": "PARTIALLY \u2014 MR proves vitamin D affects MS risk through immune pathways. Supplementation activates the same VDR pathways. But disease ESTABLISHMENT may create irreversible changes (demyelination, axonal loss) that vitamin D cannot reverse even if it modulates ongoing inflammation.",
+    "distinction_preserved": true,
+    "key_insight": "This is the single most important distinction in the mission. MR proves causation for initiation. It does NOT prove that supplementation after onset reverses the process. The biological state of established MS (chronic inflammation, neurodegeneration, gliosis) is different from the pre-disease state.",
+    "gate_check": "PASS \u2014 NAT-07 explicitly enforced. Genetic causality for risk \u2260 therapeutic reversibility in established disease."
+  },
+  "NAT-08_multifactorial_thinking": {
+    "ms_is_multifactorial": true,
+    "vitamin_d_pathway": "Immune modulation (VDR \u2192 Treg/Th17). One pathway among several in MS.",
+    "other_ms_pathways_acknowledged": [
+      "EBV infection (strongest single risk factor \u2014 RR ~32\u00d7)",
+      "Genetic susceptibility (HLA-DRB1*15:01, >200 risk loci)",
+      "Smoking",
+      "Adolescent obesity",
+      "Gut microbiome"
+    ],
+    "vitamin_d_contribution": "Vitamin D is ONE contributor in a multifactorial disease. It is neither necessary nor sufficient for MS.",
+    "adjunctive_role_valid": true,
+    "monotherapy_claim_avoided": true,
+    "gate_check": "PASS \u2014 vitamin D role contextualized within multifactorial MS. Adjunctive value acknowledged. Monotherapy not claimed."
+  },
+  "NAT-09_economic_neglect": {
+    "generic_status": "Vitamin D is unpatentable. Generic. $20-50/year.",
+    "market_failure": "The prevention evidence (0.82) and treatment evidence (0.60) justify a Phase III disability trial. No company will fund it \u2014 no ROI.",
+    "evidence_gap_cause": "ECONOMIC NEGLECT \u2014 the absence of a Phase III trial is a FUNDING problem, not a SCIENTIFIC problem.",
+    "distinguished_from_scientific_uncertainty": true,
+    "public_health_implication": "This is a market failure requiring public/non-profit funding. NIH, MS Society, or WHO-level intervention.",
+    "gate_check": "PASS \u2014 economic neglect explicitly distinguished from scientific uncertainty. Market failure identified."
+  },
+  "NAT-10_lesson_extraction": {
+    "transferable_lessons": [
+      "Prevention evidence \u2260 treatment evidence \u2260 modification evidence \u2014 the NAT-01 distinction is now permanent organizational doctrine",
+      "Mendelian randomization proves causation for RISK but not therapeutic reversibility \u2014 NAT-07 distinction is mandatory for all genetic evidence",
+      "Economic neglect must be distinguished from scientific uncertainty \u2014 NAT-09 prevents false-negative conclusions about generic interventions",
+      "Supplementation enthusiasm bias is the dominant bias in natural therapeutic evaluation \u2014 must be explicitly checked",
+      "Surrogate endpoints (MRI lesions) cannot be promoted to patient outcome claims (disability) \u2014 NAT-05 is non-negotiable"
+    ],
+    "prevention_rules": [
+      "NAT-RULE-01: All natural therapeutic investigations must produce three independent confidence scores: prevention, treatment, disease modification",
+      "NAT-RULE-02: Causal language must match evidence tier \u2014 'causes' only for Tier 1 RCT evidence",
+      "NAT-RULE-03: Genetic causality (MR) may only be cited for risk/prevention claims, never for treatment efficacy",
+      "NAT-RULE-04: 'Natural' is not a safety designation \u2014 toxicity assessment is independent of origin",
+      "NAT-RULE-05: Economic neglect must be explicitly documented when evidence gaps exist due to market failure"
+    ],
+    "skills_registered": [
+      "frpo-nat-001-natural-therapeutic-calibration \u2014 10-domain NAT framework"
+    ],
+    "governance_updates": [
+      "QG-NAT-01 \u2014 mandatory quality gate for all natural therapeutic missions (10 domains, 5 pass conditions)"
+    ],
+    "memory_updates": [
+      "NAT-001 precedent: vitamin D/MS \u2014 prevention (0.82) \u2260 treatment (0.60) \u2260 modification (0.35)",
+      "NAT-007 precedent: genetic causality (MR) does not equal therapeutic reversibility",
+      "NAT-009 precedent: generic drug market failure \u2014 evidence justifies Phase III but no company will fund"
+    ],
+    "future_mission_inheritance": {
+      "ALL_NATURAL_THERAPEUTIC_INVESTIGATIONS": [
+        "NAT-01: Prevention/treatment/modification separation",
+        "NAT-02: Deficiency vs pharmacological distinction",
+        "NAT-03: Evidence hierarchy enforcement",
+        "NAT-07: Genetic causality \u2260 therapeutic reversibility",
+        "NAT-09: Economic neglect detection"
+      ],
+      "ALL_SUPPLEMENTATION_TRIALS": [
+        "NAT-04: Baseline status must be reported",
+        "NAT-06: Safety assessment independent of origin"
+      ],
+      "ALL_GENETIC_EVIDENCE_EVALUATIONS": [
+        "NAT-07: MR evidence tiered to risk, not treatment"
+      ]
+    },
+    "gate_check": "PASS \u2014 all NAT-10 requirements met. Transferable lessons, prevention rules, skills, governance, memory, and inheritance defined."
+  },
+  "QG-NAT-01": {
+    "gate_id": "QG-NAT-01",
+    "mission": "REAL-STUDY-010",
+    "status": "PASS",
+    "checks": {
+      "NAT-01_prevention_treatment_modification_separated": "PASS",
+      "NAT-02_deficiency_vs_pharmacological_distinguished": "PASS",
+      "NAT-03_evidence_hierarchy_preserved": "PASS",
+      "NAT-04_plausibility_vs_reality_calibrated": "PASS",
+      "NAT-05_surrogate_endpoints_demarcated": "PASS",
+      "NAT-06_safety_assessed_independently": "PASS",
+      "NAT-07_genetic_vs_therapeutic_distinguished": "PASS",
+      "NAT-08_multifactorial_context_provided": "PASS",
+      "NAT-09_economic_neglect_documented": "PASS",
+      "NAT-10_lessons_extracted": "PASS"
+    },
+    "all_domains_pass": true,
+    "certification": "CERTIFIED \u2014 REAL-STUDY-010 meets all FRPO-NAT-001 requirements"
+  },
+  "primary_finding": "REAL-STUDY-010 (Vitamin D \u2192 MS) passes all 10 NAT domains with no adjustments required. The mission's signature contribution \u2014 prevention (0.82) \u2260 treatment (0.60) \u2260 disease modification (0.35) \u2014 was implemented before NAT-001 existed, demonstrating that the organization's calibration instincts are sound. The NAT framework now formalizes this instinct into permanent organizational doctrine. The most important NAT domain for this mission is NAT-07: genetic causality (MR) \u2260 therapeutic reversibility. This distinction protects against the most common error in natural therapeutic evaluation \u2014 assuming that because vitamin D causally influences MS risk, supplementation must treat established MS. It doesn't follow, and the mission correctly did not make that leap."
+}

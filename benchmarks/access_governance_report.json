@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-07-11T08:17:24.391149+00:00",
+  "total_reviews": 3,
+  "reviews": [
+    {
+      "review_id": "89d8ac0d-afbd-4d74-918a-49c4a90f753f",
+      "tenant_id": "7d8e2eaa-8030-4736-adb9-160d6297e4a1",
+      "target_user_id": "23f85f25-28db-486f-a517-eeb0702e3614",
+      "target_email": "admin@pharmacorp.com",
+      "reviewer": "compliance_officer",
+      "roles_reviewed": [
+        "TENANT_ADMIN"
+      ],
+      "status": "FLAGGED",
+      "findings": [
+        "Elevated role TENANT_ADMIN requires periodic certification"
+      ],
+      "recommendations": [
+        "Certify TENANT_ADMIN role assignment"
+      ],
+      "performed_at": "2026-07-11T08:17:24.389994+00:00",
+      "expires_at": "2026-10-09T08:17:24.389999+00:00"
+    },
+    {
+      "review_id": "8c2ebdaa-32a6-4cd1-b48d-813ede7e870b",
+      "tenant_id": "7d8e2eaa-8030-4736-adb9-160d6297e4a1",
+      "target_user_id": "3df20695-e974-4818-bce4-038eca8ae3bd",
+      "target_email": "scientist@pharmacorp.com",
+      "reviewer": "compliance_officer",
+      "roles_reviewed": [
+        "SCIENTIST"
+      ],
+      "status": "APPROVED",
+      "findings": [],
+      "recommendations": [],
+      "performed_at": "2026-07-11T08:17:24.390018+00:00",
+      "expires_at": "2026-10-09T08:17:24.390021+00:00"
+    },
+    {
+      "review_id": "0397ada5-3b7a-4cca-9475-66bc52369e1d",
+      "tenant_id": "7d8e2eaa-8030-4736-adb9-160d6297e4a1",
+      "target_user_id": "eaaee1de-47bf-47f7-a50e-3b5188554f67",
+      "target_email": "reviewer@pharmacorp.com",
+      "reviewer": "compliance_officer",
+      "roles_reviewed": [
+        "REVIEWER"
+      ],
+      "status": "APPROVED",
+      "findings": [],
+      "recommendations": [],
+      "performed_at": "2026-07-11T08:17:24.390036+00:00",
+      "expires_at": "2026-10-09T08:17:24.390040+00:00"
+    }
+  ],
+  "sod_conflicts_checked": 3,
+  "elevated_roles_tracked": [
+    "SCIENTIFIC_DIRECTOR",
+    "TENANT_ADMIN",
+    "BILLING_ADMIN"
+  ],
+  "certification_period_days": 90
+}

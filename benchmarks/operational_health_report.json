@@ -1,0 +1,198 @@
+{
+  "generated_at": "2026-07-11T07:58:24.447886+00:00",
+  "quick_status": {
+    "overall_status": "AT_RISK",
+    "critical_alerts": 0,
+    "warning_alerts": 0,
+    "unhealthy_dependencies": 1,
+    "open_circuit_breakers": 0,
+    "active_anomalies": 1,
+    "failed_recoveries": 0,
+    "generated_at": "2026-07-11T07:58:24.447902+00:00"
+  },
+  "dependencies": {
+    "summary": {
+      "total": 7,
+      "healthy": 6,
+      "degraded": 1,
+      "critical_unhealthy": 0,
+      "generated_at": "2026-07-11T07:58:24.447912+00:00"
+    },
+    "dependencies": [
+      {
+        "dependency_id": "38f97a4e-458d-485e-bf8d-ba4a4eb7376c",
+        "name": "PubMed",
+        "status": "HEALTHY",
+        "last_check_at": "2026-07-11T07:58:24.447599+00:00",
+        "response_time_ms": 120.0,
+        "error_rate": 0.0,
+        "consecutive_failures": 0,
+        "is_critical": true,
+        "circuit_state": "CLOSED"
+      },
+      {
+        "dependency_id": "47ec76b5-9d1f-43ab-b2c6-bf4330788315",
+        "name": "ChEMBL",
+        "status": "HEALTHY",
+        "last_check_at": "2026-07-11T07:58:24.447627+00:00",
+        "response_time_ms": 90.0,
+        "error_rate": 0.0,
+        "consecutive_failures": 0,
+        "is_critical": true,
+        "circuit_state": "CLOSED"
+      },
+      {
+        "dependency_id": "11fd8e16-0eed-414e-8675-5a18541fafea",
+        "name": "ClinicalTrials.gov",
+        "status": "HEALTHY",
+        "last_check_at": "2026-07-11T07:58:24.447632+00:00",
+        "response_time_ms": 250.0,
+        "error_rate": 0.0,
+        "consecutive_failures": 0,
+        "is_critical": true,
+        "circuit_state": "CLOSED"
+      },
+      {
+        "dependency_id": "7cb0b1e9-4a03-4d06-8afe-21839f806dac",
+        "name": "DrugBank",
+        "status": "HEALTHY",
+        "last_check_at": "2026-07-11T07:58:24.447636+00:00",
+        "response_time_ms": 180.0,
+        "error_rate": 0.0,
+        "consecutive_failures": 0,
+        "is_critical": true,
+        "circuit_state": "CLOSED"
+      },
+      {
+        "dependency_id": "3bc286f1-fc06-4f08-854c-d4757e427f42",
+        "name": "FAERS",
+        "status": "HEALTHY",
+        "last_check_at": "2026-07-11T07:58:24.447639+00:00",
+        "response_time_ms": 95.0,
+        "error_rate": 0.0,
+        "consecutive_failures": 0,
+        "is_critical": false,
+        "circuit_state": "CLOSED"
+      },
+      {
+        "dependency_id": "d74eef8e-a94e-4e90-a286-8e8a75e38318",
+        "name": "UniProt",
+        "status": "DEGRADED",
+        "last_check_at": "2026-07-11T07:58:24.447643+00:00",
+        "response_time_ms": 0.0,
+        "error_rate": 0.15,
+        "consecutive_failures": 1,
+        "is_critical": false,
+        "circuit_state": "CLOSED"
+      },
+      {
+        "dependency_id": "34bfcabb-6b0f-42d4-b11f-352addba447a",
+        "name": "OpenTargets",
+        "status": "HEALTHY",
+        "last_check_at": "2026-07-11T07:58:24.447647+00:00",
+        "response_time_ms": 200.0,
+        "error_rate": 0.0,
+        "consecutive_failures": 0,
+        "is_critical": false,
+        "circuit_state": "CLOSED"
+      }
+    ]
+  },
+  "circuit_breakers": [
+    {
+      "name": "PubMed",
+      "state": "CLOSED",
+      "failure_count": 0,
+      "failure_threshold": 5,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_failure_time": "",
+      "last_success_time": ""
+    },
+    {
+      "name": "ChEMBL",
+      "state": "CLOSED",
+      "failure_count": 0,
+      "failure_threshold": 5,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_failure_time": "",
+      "last_success_time": ""
+    },
+    {
+      "name": "ClinicalTrials.gov",
+      "state": "CLOSED",
+      "failure_count": 0,
+      "failure_threshold": 5,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_failure_time": "",
+      "last_success_time": ""
+    },
+    {
+      "name": "DrugBank",
+      "state": "CLOSED",
+      "failure_count": 0,
+      "failure_threshold": 5,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_failure_time": "",
+      "last_success_time": ""
+    },
+    {
+      "name": "FAERS",
+      "state": "CLOSED",
+      "failure_count": 0,
+      "failure_threshold": 8,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_failure_time": "",
+      "last_success_time": ""
+    },
+    {
+      "name": "UniProt",
+      "state": "CLOSED",
+      "failure_count": 0,
+      "failure_threshold": 8,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_failure_time": "",
+      "last_success_time": ""
+    },
+    {
+      "name": "OpenTargets",
+      "state": "CLOSED",
+      "failure_count": 0,
+      "failure_threshold": 8,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_failure_time": "",
+      "last_success_time": ""
+    }
+  ],
+  "recovery": {
+    "generated_at": "2026-07-11T07:58:24.447932+00:00",
+    "total_plans": 0,
+    "succeeded": 0,
+    "failed": 0,
+    "in_progress": 0,
+    "plans": []
+  },
+  "anomalies": [
+    {
+      "anomaly_id": "e703f7f1-f981-49a6-b214-63f166543689",
+      "tenant_id": "t1",
+      "anomaly_type": "USAGE_SPIKE",
+      "severity": "CRITICAL",
+      "current_value": 500.0,
+      "expected_range": [
+        105.85786437626905,
+        134.14213562373095
+      ],
+      "deviation_pct": 316.7,
+      "detected_at": "2026-07-11T07:58:24.447760+00:00",
+      "detail": "api_calls spike: 500.0 vs mean 120.0 (26.9\u03c3)"
+    }
+  ],
+  "active_alerts": []
+}

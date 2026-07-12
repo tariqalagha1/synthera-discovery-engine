@@ -1,0 +1,191 @@
+{
+  "analysis_id": "AUTO-0203-001",
+  "generated": "2026-07-10",
+  "philosophy": "Automate everything that doesn't require human judgment. Augment everything that does. Never automate governance gates.",
+
+  "opportunities": [
+    {
+      "id": "A-001",
+      "name": "Qualification Scoring Engine",
+      "maps_to_friction": "F-001",
+      "automation_type": "DECISION_SUPPORT",
+      "description": "Web intake form scores Q1-Q7 automatically. Score 0-100 with per-gate breakdown. ≥ 70 auto-qualify. 50-69: GTM reviews. < 50: auto-reject with explanation.",
+      "what_gets_automated": "Scoring calculation, threshold evaluation, rejection for clearly unqualified prospects",
+      "what_stays_human": "GTM override for borderline cases (50-69), final qualification decision",
+      "estimated_time_saved": "2-4 days (eliminates multi-call qualification cycles)",
+      "implementation_effort": "LOW — form + scoring algorithm",
+      "priority": "P2"
+    },
+    {
+      "id": "A-002",
+      "name": "SSO Self-Service Wizard",
+      "maps_to_friction": "F-002",
+      "automation_type": "SELF_SERVICE",
+      "description": "Customer admin enters IdP metadata URL → auto-parse → test connection → group-to-role mapping UI → verify → deploy. No engineer required.",
+      "what_gets_automated": "Metadata parsing, connection testing, group mapping validation, certificate extraction",
+      "what_stays_human": "Customer admin decides group-to-role mapping. Fallback engineer intervention if self-service fails.",
+      "estimated_time_saved": "1-4 days (eliminates email back-and-forth)",
+      "implementation_effort": "MEDIUM — SAML/OIDC parsing, UI, error handling for 3 IdP types",
+      "priority": "P1"
+    },
+    {
+      "id": "A-003",
+      "name": "Automated Tenant Provisioning",
+      "maps_to_friction": "F-003",
+      "automation_type": "FULL_AUTOMATION",
+      "description": "Contract signature webhook → provisioning service creates tenant, RBAC roles, workspaces, API keys → welcome email with login link. < 15 minutes.",
+      "what_gets_automated": "Entire provisioning pipeline. Zero engineer touch.",
+      "what_stays_human": "Contract signature (legal). Welcome email personalization (optional).",
+      "estimated_time_saved": "1-3 days (eliminates engineer scheduling delay)",
+      "implementation_effort": "HIGH — requires contract system integration, provisioning service, idempotent creation, rollback on failure",
+      "priority": "P1"
+    },
+    {
+      "id": "A-004",
+      "name": "Source Health Monitor",
+      "maps_to_friction": "F-004",
+      "automation_type": "MONITORING",
+      "description": "Continuous health checks on all 18 sources. Dashboard: green/yellow/red per source per tenant. RED → alert engineer + Pilot Manager within 15 minutes. Pre-warmed connections on tenant creation.",
+      "what_gets_automated": "Health checks (API reachable, rate limits, data freshness), alerting, pre-warming",
+      "what_stays_human": "Engineer fixes failed sources. Pilot Manager communicates to customer if source outage affects evidence.",
+      "estimated_time_saved": "0.5-1 day (eliminates manual health check cycles) + prevents mid-pilot source failures",
+      "implementation_effort": "LOW — cron-based health checks, existing VS-0010 adapter health methods",
+      "priority": "P2"
+    },
+    {
+      "id": "A-005",
+      "name": "Data Upload Portal with Validation-on-Upload",
+      "maps_to_friction": "F-005",
+      "automation_type": "SELF_SERVICE_WITH_VALIDATION",
+      "description": "Customer uploads data to secure portal. Instant validation: schema check, completeness %, SMILES validity, required fields present. Feedback: '78% complete. Missing: 3 MOA fields, 2 SMILES. Fix and re-upload.' No Pilot Manager middleman.",
+      "what_gets_automated": "Schema validation, completeness scoring, format checking, SMILES structure validation, instant feedback report",
+      "what_stays_human": "Customer fixes their own data. Pilot Manager reviews final upload quality (once, not per cycle).",
+      "estimated_time_saved": "5-15 days (eliminates 2-4 manual validation cycles)",
+      "implementation_effort": "MEDIUM — upload UI, JSON schema definitions per data category, validation rules engine, SMILES validation library",
+      "priority": "P0"
+    },
+    {
+      "id": "A-006",
+      "name": "Compound Name Fuzzy Matcher",
+      "maps_to_friction": "F-006",
+      "automation_type": "AUGMENTATION",
+      "description": "Fuzzy matching algorithm against DrugBank/ChEMBL/PubChem with confidence scoring. ≥ 90%: auto-map. 70-90%: analyst review queue. < 70%: manual. Synonym thesaurus for common pharma naming.",
+      "what_gets_automated": "Fuzzy string matching, confidence scoring, high-confidence auto-mapping",
+      "what_stays_human": "Analyst reviews 70-90% confidence matches. Manual entry for < 70%. Final approval on all mappings.",
+      "estimated_time_saved": "1-2 days (reduces from 2-4 days to 1-2 days for ambiguous cases only)",
+      "implementation_effort": "MEDIUM — Levenshtein + synonym thesaurus + ontology lookup integration",
+      "priority": "P2"
+    },
+    {
+      "id": "A-007",
+      "name": "Human Review Queue with SLA Escalation",
+      "maps_to_friction": "F-007",
+      "automation_type": "WORKFLOW_AUTOMATION",
+      "description": "Review queue dashboard with age, priority, assignee. Automated reminders: Day 3 (gentle), Day 5 (direct). Day 7: escalation to CSO. Batch review mode for multiple dossiers. Review SLA tracking.",
+      "what_gets_automated": "Reminder emails, escalation routing, SLA breach tracking, queue prioritization",
+      "what_stays_human": "The review itself. This is a governance gate — must remain human. We automate everything around it.",
+      "estimated_time_saved": "3-10 days (enforces ≤ 5 day review SLA vs. current 2-14 day freeform wait)",
+      "implementation_effort": "LOW — queue dashboard UI, cron-based reminder/escalation, batch review mode",
+      "priority": "P0"
+    },
+    {
+      "id": "A-008",
+      "name": "Review Meeting Auto-Agenda",
+      "maps_to_friction": "F-008",
+      "automation_type": "AUGMENTATION",
+      "description": "Auto-generate meeting agenda from annotation data: top 3 hypotheses by interest, 2 most controversial, 1 highest-confidence outlier. Pilot Manager reviews, doesn't build.",
+      "what_gets_automated": "Agenda generation from structured annotation data and scoring",
+      "what_stays_human": "Pilot Manager reviews agenda, adjusts priorities, adds context. Meeting itself is human.",
+      "estimated_time_saved": "1-2 days (agenda generation time vs. manual synthesis)",
+      "implementation_effort": "LOW — annotation aggregation + template population",
+      "priority": "P3"
+    },
+    {
+      "id": "A-009",
+      "name": "Novel Hypothesis Interpretation Assistant",
+      "maps_to_friction": "F-009",
+      "automation_type": "AUGMENTATION",
+      "description": "For serendipity/ethnomedicine signals: auto-generate context summary, safety flags, cultural provenance, Western literature gap analysis. Analyst reviews and adds judgment — doesn't start from zero.",
+      "what_gets_automated": "Context summary, safety screening (known toxicity flags), literature gap quantification, provenance metadata",
+      "what_stays_human": "Final interpretation. Judgment on whether signal is worth presenting. Cultural sensitivity review. 'Is this signal real or noise?' — human call.",
+      "estimated_time_saved": "2-5 days (analyst starts from auto-generated context, not raw signal)",
+      "implementation_effort": "MEDIUM — leveraging existing VS-0003 ethnomedicine and VS-0005 serendipity outputs",
+      "priority": "P3"
+    },
+    {
+      "id": "A-010",
+      "name": "Automated GO/NO-GO Report Generation",
+      "maps_to_friction": "F-010",
+      "automation_type": "FULL_AUTOMATION_WITH_REVIEW",
+      "description": "Platform generates templated executive reports from structured evidence. Sections: Confidence Summary, Evidence by Domain, Contradictions, Regulatory Pathway, Competitive Landscape, Recommendation. Analyst adds 'Analyst Commentary' section — 1 day vs. 3-5 days.",
+      "what_gets_automated": "Report structure, data population, confidence component visualization, evidence citation, PDF generation",
+      "what_stays_human": "Analyst Commentary section. Review of auto-generated content. Final approval before customer delivery.",
+      "estimated_time_saved": "2-4 days (from 3-5 days to 1 day)",
+      "implementation_effort": "MEDIUM — report templates, JSON-to-narrative mapping, PDF export with branding",
+      "priority": "P1"
+    },
+    {
+      "id": "A-011",
+      "name": "Customer Engagement Monitor",
+      "maps_to_friction": "F-011",
+      "automation_type": "MONITORING",
+      "description": "Track: login frequency, review response time, annotation activity, meeting attendance. Alert Pilot Manager if engagement drops below threshold for 7 days. Not a solution — an early warning system.",
+      "what_gets_automated": "Engagement metric tracking, threshold monitoring, alert generation",
+      "what_stays_human": "Pilot Manager acts on alert: calls customer, investigates disengagement, escalates to CSO",
+      "estimated_time_saved": "1-3 days (earlier intervention prevents multi-week disengagement spirals)",
+      "implementation_effort": "LOW — audit log analysis + threshold rules",
+      "priority": "P3"
+    },
+    {
+      "id": "A-012",
+      "name": "ROI Benchmark Pre-Population",
+      "maps_to_friction": "F-012",
+      "automation_type": "AUGMENTATION",
+      "description": "Pre-populate ROI report with industry benchmarks per indication and development phase. 'Typical Phase II cost for oncology: $8M-$15M. Does this align?' Customer adjusts — doesn't create from scratch. Reduces awkwardness by normalizing the cost conversation.",
+      "what_gets_automated": "Benchmark lookup, pre-population, cost range normalization",
+      "what_stays_human": "Customer adjusts to their actual costs. Pilot Manager facilitates the conversation. Final ROI numbers are customer's own.",
+      "estimated_time_saved": "1-2 days (reduces cycles of 'what does this cost?' back-and-forth)",
+      "implementation_effort": "LOW — benchmark database + template pre-population",
+      "priority": "P3"
+    }
+  ],
+
+  "automation_governance_rules": [
+    {
+      "rule": "Never automate a governance gate",
+      "description": "Human review, approval, and publication gates remain human-operated. We automate the queue, reminders, templates — not the decision.",
+      "gates_protected": ["Human Review Gate", "Publication Approval", "GO/NO-GO Decision", "CSO Attestation"]
+    },
+    {
+      "rule": "Every automation logs to audit trail",
+      "description": "When a system action replaces a human action (e.g., auto-provisioning tenant), the action is logged with system identity, timestamp, and trigger event.",
+      "enforcement": "audit_event.json with automated=True flag"
+    },
+    {
+      "rule": "Every automation has a human override",
+      "description": "Auto-qualification scoring, auto-mapping, auto-reporting — all have 'override' capability for the authorized human role.",
+      "enforcement": "Override logged to audit trail with human identity and reason"
+    },
+    {
+      "rule": "Automation failures must be visible",
+      "description": "If an automated step fails (provisioning, source health, report generation), it must alert a human within 15 minutes. Silent automation failures are worse than manual processes.",
+      "enforcement": "Alerting pipeline with escalation if unacknowledged within 1 hour"
+    }
+  ],
+
+  "summary": {
+    "total_automation_opportunities": 12,
+    "full_automation": 2,
+    "self_service": 3,
+    "augmentation": 4,
+    "monitoring": 2,
+    "decision_support": 1,
+    "total_time_saved": "20-35 days from 120-day realistic timeline",
+    "what_cannot_be_automated": [
+      "Human review decisions (governance gate)",
+      "Novel hypothesis judgment (analyst expertise is the product)",
+      "Customer's internal decision process (outside our control)",
+      "Final GO/NO-GO authorization (CSO attestation)"
+    ]
+  }
+}

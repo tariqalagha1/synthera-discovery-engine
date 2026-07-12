@@ -1,0 +1,49 @@
+[
+  {
+    "event_id": "6da457b3319eae2b",
+    "event_type": "SESSION_CREATED",
+    "tenant_id": "demo_biotech_001",
+    "session_id": "3403552a-87a1-4e15-9ee6-68c35a8a9288",
+    "actor": "dr_smith",
+    "detail": {
+      "status": "PENDING"
+    },
+    "timestamp": "2026-07-10T21:16:44.519121+00:00",
+    "chain_hash": "280bfbd3ff62d86e"
+  },
+  {
+    "event_id": "783362c18906266f",
+    "event_type": "FILE_VALIDATED",
+    "tenant_id": "demo_biotech_001",
+    "session_id": "3403552a-87a1-4e15-9ee6-68c35a8a9288",
+    "actor": "dr_smith",
+    "detail": {
+      "filename": "pipeline.csv",
+      "format": "csv",
+      "records": 4,
+      "valid": 4,
+      "warnings": 0,
+      "errors": 0
+    },
+    "timestamp": "2026-07-10T21:16:44.519962+00:00",
+    "chain_hash": "da5a8c16a962838a"
+  },
+  {
+    "event_id": "baf01fb16282527c",
+    "event_type": "SESSION_PROCESSED",
+    "tenant_id": "demo_biotech_001",
+    "session_id": "3403552a-87a1-4e15-9ee6-68c35a8a9288",
+    "actor": "system",
+    "detail": {
+      "status": "COMPLETE",
+      "total_records": 4,
+      "valid": 4,
+      "warnings": 0,
+      "errors": 0,
+      "duplicates": 0,
+      "completeness": 1.0
+    },
+    "timestamp": "2026-07-10T21:16:44.520231+00:00",
+    "chain_hash": "fb5ed5c461041d93"
+  }
+]

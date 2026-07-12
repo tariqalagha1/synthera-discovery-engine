@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-07-11T07:39:52.227324+00:00",
+  "total_audit_events": 5,
+  "events": [
+    {
+      "event_id": "2be508339d0047a5",
+      "event_type": "ONBOARDING_COMPLETE",
+      "tenant_id": "2576cc01-1ddf-4cd8-ae7b-f29273e4bada",
+      "timestamp": "2026-07-11T07:39:52.225484+00:00",
+      "detail": {
+        "request_id": "26a0de6f-e93a-48cd-8e01-fc0cc5b7d320",
+        "tenant_id": "2576cc01-1ddf-4cd8-ae7b-f29273e4bada",
+        "stage": "ACTIVE",
+        "verification": "PASS"
+      }
+    },
+    {
+      "event_id": "6037b420cf9e14ec",
+      "event_type": "ONBOARDING_COMPLETE",
+      "tenant_id": "c5e41d54-8827-401c-bd71-157d3191852c",
+      "timestamp": "2026-07-11T07:39:52.225729+00:00",
+      "detail": {
+        "request_id": "caa1848d-0201-4c95-b809-743a6af9301f",
+        "tenant_id": "c5e41d54-8827-401c-bd71-157d3191852c",
+        "stage": "ACTIVE",
+        "verification": "PASS"
+      }
+    },
+    {
+      "event_id": "03d71062d19fcf0e",
+      "event_type": "ONBOARDING_COMPLETE",
+      "tenant_id": "76114631-bbfc-404a-9264-1c88504d4587",
+      "timestamp": "2026-07-11T07:39:52.225918+00:00",
+      "detail": {
+        "request_id": "b6f46655-9d00-41a5-847e-1c7fe5e93dc3",
+        "tenant_id": "76114631-bbfc-404a-9264-1c88504d4587",
+        "stage": "ACTIVE",
+        "verification": "PASS"
+      }
+    },
+    {
+      "event_id": "a6e347b1b4ef908a",
+      "event_type": "ONBOARDING_COMPLETE",
+      "tenant_id": "b07156cc-c93e-43b3-82d2-4e9c9ec867a5",
+      "timestamp": "2026-07-11T07:39:52.226207+00:00",
+      "detail": {
+        "request_id": "d4b39e3b-b5dc-40cb-aff0-71f41256f5af",
+        "tenant_id": "b07156cc-c93e-43b3-82d2-4e9c9ec867a5",
+        "stage": "ACTIVE",
+        "verification": "PASS"
+      }
+    },
+    {
+      "event_id": "af3eda51491b3fe8",
+      "event_type": "ONBOARDING_VALIDATION_FAILED",
+      "tenant_id": "",
+      "timestamp": "2026-07-11T07:39:52.226230+00:00",
+      "detail": {
+        "errors": [
+          "organization_name is required",
+          "organization_email is required",
+          "admin_name is required",
+          "admin_email is required"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "total_onboardings": 4,
+    "active": 4,
+    "failed": 0,
+    "verification_reports": 4,
+    "audit_events": 5,
+    "by_stage": {
+      "REGISTERED": 0,
+      "PROVISIONING": 0,
+      "INITIALIZED": 0,
+      "VERIFIED": 0,
+      "ACTIVE": 4,
+      "FAILED": 0
+    }
+  }
+}

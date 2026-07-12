@@ -1,0 +1,203 @@
+{
+  "document_id": "RECON-0007",
+  "generated": "2026-07-10",
+  "description": "Prioritized remaining implementation backlog. Every item justified against original scope or validated gap.",
+
+  "backlog_priority": "P0 = blocks first customer. P1 = blocks scale beyond 3 customers. P2 = enterprise features. P3 = original scope gaps.",
+
+  "backlog": [
+    {
+      "priority": "P0",
+      "id": "BL-001",
+      "name": "Data Upload Portal with Validation-on-Upload",
+      "maps_to": "MISSION-0203 P0.1, GAP-PROD (pilot readiness)",
+      "justification": "P0 bottleneck identified in workflow optimization. Eliminates 3-10 day data ingestion delay. #1 onboarding friction point.",
+      "original_scope": "Not in original plan — discovered during workflow analysis",
+      "estimated_effort": "2-3 weeks",
+      "blocked_by": [],
+      "blocks": ["First pilot execution"]
+    },
+    {
+      "priority": "P0",
+      "id": "BL-002",
+      "name": "Human Review Queue with SLA Escalation",
+      "maps_to": "MISSION-0203 P0.2",
+      "justification": "P0 bottleneck. Review dossiers currently wait 2-14 days with no SLA enforcement. Unblocks discovery pipeline velocity.",
+      "original_scope": "FR-07 (Human Review) requires review — this implements the workflow around it",
+      "estimated_effort": "1-2 weeks",
+      "blocked_by": [],
+      "blocks": ["First pilot execution"]
+    },
+    {
+      "priority": "P0",
+      "id": "BL-003",
+      "name": "Exportable Report Generation",
+      "maps_to": "SR-07 (Exportable Reports), MISSION-0203 P1.2",
+      "justification": "Customer-facing deliverable. Pilot conversion requires professional report artifacts. Currently manual analyst effort.",
+      "original_scope": "Planned in PRD SR-07",
+      "estimated_effort": "2-3 weeks",
+      "blocked_by": [],
+      "blocks": ["First pilot conversion"]
+    },
+    {
+      "priority": "P1",
+      "id": "BL-004",
+      "name": "Admin Console (MVP)",
+      "maps_to": "GAP-PROD-001",
+      "justification": "Cannot scale beyond 2 customers without self-service tenant management. CLI-based admin acceptable for MVP — full web UI deferred.",
+      "original_scope": "Phase 3 — Enterprise SaaS (planned but not implemented)",
+      "estimated_effort": "4-6 weeks",
+      "blocked_by": [],
+      "blocks": ["Customer #3+"]
+    },
+    {
+      "priority": "P1",
+      "id": "BL-005",
+      "name": "Billing Integration (Stripe)",
+      "maps_to": "GAP-PROD-002, MISSION-0202 pricing model",
+      "justification": "Must collect recurring revenue. Metering exists. Stripe integration enables automated billing per pricing tiers.",
+      "original_scope": "Phase 3 — Enterprise SaaS",
+      "estimated_effort": "2-3 weeks",
+      "blocked_by": [],
+      "blocks": ["First annual subscription billing"]
+    },
+    {
+      "priority": "P1",
+      "id": "BL-006",
+      "name": "SSO Self-Service Wizard",
+      "maps_to": "MISSION-0203 P1.3",
+      "justification": "Eliminates 2-5 day SSO setup delay. First impression for customer IT team.",
+      "original_scope": "Not in original plan — discovered during workflow analysis",
+      "estimated_effort": "2-3 weeks",
+      "blocked_by": [],
+      "blocks": ["Customer #3+ onboarding velocity"]
+    },
+    {
+      "priority": "P1",
+      "id": "BL-007",
+      "name": "Self-Service Tenant Provisioning",
+      "maps_to": "MISSION-0203 P1.1",
+      "justification": "Automated provisioning from contract signature webhook. Removes engineer from critical path.",
+      "original_scope": "Not in original plan",
+      "estimated_effort": "2-3 weeks",
+      "blocked_by": ["BL-005 (billing webhook trigger)"],
+      "blocks": ["Customer #3+ onboarding velocity"]
+    },
+    {
+      "priority": "P2",
+      "id": "BL-008",
+      "name": "Observability Stack (MVP)",
+      "maps_to": "GAP-PROD-003",
+      "justification": "Required for 99.9% SLA commitments. Logging, metrics, alerting for production deployment.",
+      "original_scope": "Phase 3 — Enterprise SaaS",
+      "estimated_effort": "3-4 weeks",
+      "blocked_by": [],
+      "blocks": ["Enterprise tier SLA commitments"]
+    },
+    {
+      "priority": "P2",
+      "id": "BL-009",
+      "name": "Disaster Recovery Plan",
+      "maps_to": "GAP-PROD-004",
+      "justification": "Data durability guarantee. Backup automation + DR runbook.",
+      "original_scope": "Phase 3 — Enterprise SaaS",
+      "estimated_effort": "2-3 weeks",
+      "blocked_by": ["BL-008 (monitoring for backup verification)"],
+      "blocks": ["Enterprise tier deployment"]
+    },
+    {
+      "priority": "P2",
+      "id": "BL-010",
+      "name": "Automated Source Health Monitoring",
+      "maps_to": "MISSION-0203 P2.2",
+      "justification": "Prevents mid-pilot source failures. 18 sources need continuous health checks.",
+      "original_scope": "Not in original plan",
+      "estimated_effort": "1 week",
+      "blocked_by": ["BL-008 (alerting infrastructure)"],
+      "blocks": []
+    },
+    {
+      "priority": "P2",
+      "id": "BL-011",
+      "name": "Compound Name Fuzzy Matching",
+      "maps_to": "MISSION-0203 P2.3",
+      "justification": "Reduces normalization analyst time by 50%. Auto-maps high-confidence matches.",
+      "original_scope": "FR-02 (Drug and Disease Normalization)",
+      "estimated_effort": "2 weeks",
+      "blocked_by": [],
+      "blocks": []
+    },
+    {
+      "priority": "P3",
+      "id": "BL-012",
+      "name": "Translational Evidence Domain",
+      "maps_to": "CAP-032 — original scope gap",
+      "justification": "Planned in original 12 domains. Partially covered by Mechanism, Regulatory, and Portfolio. Dedicated domain consolidates human relevance, population selection, biomarker feasibility.",
+      "original_scope": "Phase 2/4 — planned but never implemented",
+      "estimated_effort": "3-4 weeks",
+      "blocked_by": [],
+      "blocks": []
+    },
+    {
+      "priority": "P3",
+      "id": "BL-013",
+      "name": "Knowledge Registries",
+      "maps_to": "CAP-042 — original scope gap",
+      "justification": "Planned in Phase 2. Evidence preserved in audit trail but not queryable across candidates. Reduces institutional memory value.",
+      "original_scope": "Phase 2 — 'registries' exit condition",
+      "estimated_effort": "4-6 weeks",
+      "blocked_by": [],
+      "blocks": []
+    },
+    {
+      "priority": "P3",
+      "id": "BL-014",
+      "name": "Tenant-Specific Data Retention",
+      "maps_to": "CAP-038 — original scope gap",
+      "justification": "SR-11. Required for large pharma compliance. Not needed for initial customers.",
+      "original_scope": "Phase 3 — Enterprise SaaS",
+      "estimated_effort": "1-2 weeks",
+      "blocked_by": [],
+      "blocks": ["Large pharma customers (Customer #10+)"]
+    },
+    {
+      "priority": "P3",
+      "id": "BL-015",
+      "name": "Configurable Scoring Policies",
+      "maps_to": "CAP-033 — original scope gap",
+      "justification": "Enterprise feature. Current scoring is production-quality. Configurable scoring allows customers to weight domains per their therapeutic area strategy.",
+      "original_scope": "Phase 4 — Scientific Scale",
+      "estimated_effort": "3-4 weeks",
+      "blocked_by": [],
+      "blocks": []
+    },
+    {
+      "priority": "P3",
+      "id": "BL-016",
+      "name": "POST_MARKET_MONITORING Workflow Loop",
+      "maps_to": "CAP-041",
+      "justification": "State defined but loop not exercised. Needed for lifecycle management customers who want to monitor approved drugs for new signals.",
+      "original_scope": "Phase 1 (state machine) — planned but not operationalized",
+      "estimated_effort": "2-3 weeks",
+      "blocked_by": [],
+      "blocks": []
+    }
+  ],
+
+  "effort_summary": {
+    "p0_blockers": {"items": 3, "estimated_weeks": "5-9"},
+    "p1_scale_blockers": {"items": 4, "estimated_weeks": "10-15"},
+    "p2_production": {"items": 4, "estimated_weeks": "8-11"},
+    "p3_scope_gaps": {"items": 5, "estimated_weeks": "13-19"},
+    "total_backlog": {"items": 16, "estimated_weeks": "36-54"}
+  },
+
+  "what_is_deliberately_excluded": [
+    "Advanced Graph Intelligence (CAP-039) — deferred to post-v1",
+    "Federated Integrations (CAP-040) — deferred to ecosystem phase",
+    "Full Admin Console Web UI — CLI acceptable for MVP, web UI deferred",
+    "On-premise deployment — explicitly out of scope per original architecture",
+    "CI/CD pipeline — not in original scope; add when engineering team scales beyond 2 people",
+    "Benchmark unit tests — benchmarks are research artifacts, not production code"
+  ]
+}

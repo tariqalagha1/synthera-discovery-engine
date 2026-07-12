@@ -1,0 +1,79 @@
+{
+  "mission": "MISSION-M13",
+  "title": "End-to-End Organizational Execution",
+  "scientific_question": "Drug Repurposing \u2014 Metformin in Cancer",
+  "generated_at": "2026-07-11T20:09:39.891734+00:00",
+  "organizational_layers": {
+    "CONSTITUTION": {
+      "status": "ACTIVE",
+      "principles": 10,
+      "checks_passed": 20
+    },
+    "MEMORY": {
+      "status": "ACTIVE",
+      "missions_remembered": 3,
+      "patterns_extracted": 1
+    },
+    "FEDERATION": {
+      "status": "ACTIVE",
+      "connectors": 3,
+      "capabilities": 9
+    },
+    "EXECUTIVE": {
+      "status": "ACTIVE",
+      "missions_approved": 1
+    },
+    "PLANNER": {
+      "status": "ACTIVE",
+      "manifests_created": 1
+    },
+    "WORKFORCE": {
+      "status": "ACTIVE",
+      "specialists_deployed": 5
+    },
+    "ORCHESTRATOR": {
+      "status": "ACTIVE",
+      "packages_completed": 5
+    },
+    "SUPERVISOR": {
+      "status": "ACTIVE",
+      "quality_gates": 12,
+      "levels": 4
+    },
+    "COMMITTEE": {
+      "status": "ACTIVE",
+      "recommendations": 1,
+      "roles": 7
+    }
+  },
+  "execution_flow": [
+    "Constitution encodes organizational DNA for all 8 layers",
+    "Memory surfaces prior Metformin repurposing missions",
+    "Federation acquires external evidence from 3 systems",
+    "Executive approves HIGH priority mission with 5 specialists",
+    "Planner transforms query into mission manifest with DAG",
+    "Workforce onboards 5 specialists across all required domains",
+    "Orchestrator executes DAG in parallel waves",
+    "Supervisor evaluates quality gates at all 4 levels (L1\u2192L4)",
+    "Committee convenes 7 members, preserves contradictions",
+    "Memory remembers mission for future reuse",
+    "Constitution audits entire organization \u2014 compliant"
+  ],
+  "governance_verification": {
+    "tenant_isolation": "PRESERVED",
+    "provenance_chains": "INTACT",
+    "contradictions_preserved": true,
+    "uncertainty_stated": true,
+    "human_oversight": "VERIFIED",
+    "audit_trail": "COMPLETE"
+  },
+  "upgradeability_proofs": {
+    "specialists_replaceable": true,
+    "policies_extensible": true,
+    "connectors_additive": true,
+    "committees_expandable": true,
+    "orchestration_interchangeable": true
+  },
+  "verdict": "CERTIFIED",
+  "principle": "The final proof of an organization is not that its departments exist. The final proof is that the departments work together."
+}

@@ -1,0 +1,323 @@
+{
+  "model_id": "PRICE-0202-001",
+  "version": "1.0",
+  "generated": "2026-07-10",
+  "platform": "Synthera Discovery OS v2",
+  "pricing_philosophy": "Value-based, not cost-plus. The customer pays for outcomes, not compute cycles. Price anchors to the cost of the problem, not the cost of the solution.",
+
+  "base_currency": "USD",
+  "billing": "Annual, paid upfront. Quarterly available with 15% surcharge.",
+
+  "tiers": [
+    {
+      "tier_id": "ACADEMIC",
+      "tier_name": "Academic",
+      "annual_price": 150000,
+      "price_range": {"min": 100000, "max": 200000},
+      "seats_included": 15,
+      "additional_seat_price": 6000,
+      "max_seats": 25,
+      "target_segment": "SEG-003 — Translational Medicine Centers",
+      "target_budget_range": "$50K-$150K data subscription budget",
+
+      "included": [
+        "All 7 evidence domains (Literature, RWE, Mechanism, Serendipity, Ethnomedicine, Omics, Portfolio)",
+        "Governed pipeline with human-in-the-loop review",
+        "Confidence scoring with component traceability",
+        "Audit trail (append-only, SHA-256 chain)",
+        "External source integration (18 sources, 6 domains)",
+        "Multi-tenant cloud deployment",
+        "Standard RBAC (4 roles)",
+        "Email support (48-hour SLA)",
+        "API access (10 requests/minute)",
+        "Quarterly platform updates"
+      ],
+
+      "excluded": [
+        "VPC / single-tenant deployment",
+        "SSO integration",
+        "Dedicated Customer Success Manager",
+        "Custom evidence domains",
+        "Custom RBAC roles",
+        "Audit export API",
+        "99.9% uptime SLA",
+        "Priority support (4-hour SLA)",
+        "Success fee option",
+        "Onboarding package (self-service only)"
+      ],
+
+      "add_ons": [
+        {"name": "SSO Integration", "price": 15000, "one_time": true},
+        {"name": "Additional 5 seats", "price": 25000, "annual": true}
+      ],
+
+      "value_proposition": "1 successful grant attributable to Synthera evidence = $2M-$5M → 13x-33x ROI on subscription",
+      "competitor_anchors": [
+        {"name": "Clarivate Cortellis Academic", "price": 80000, "gap": "Drug intelligence only"},
+        {"name": "Elsevier Academic Solutions", "price": 120000, "gap": "Literature only"}
+      ],
+
+      "margin": {
+        "gross_margin": "82%",
+        "cogs_breakdown": {
+          "cloud_infrastructure": "12%",
+          "external_api_costs": "4%",
+          "support_allocation": "2%"
+        }
+      }
+    },
+
+    {
+      "tier_id": "PROFESSIONAL",
+      "tier_name": "Professional",
+      "annual_price": 250000,
+      "price_range": {"min": 200000, "max": 350000},
+      "seats_included": 30,
+      "additional_seat_price": 5000,
+      "max_seats": 50,
+      "target_segment": "SEG-004 (Small Biotech), SEG-005 (Life Science VC)",
+      "target_budget_range": "$150K-$400K tools + data budget",
+
+      "included": [
+        "Everything in Academic, plus:",
+        "SSO integration (included)",
+        "API access (100 requests/minute)",
+        "Priority support (8-hour SLA)",
+        "Audit export API",
+        "Dedicated onboarding support (remote)",
+        "Monthly platform usage reports",
+        "Custom evidence domain (1 included)",
+        "Advanced RBAC (6 roles, custom permissions)"
+      ],
+
+      "excluded": [
+        "VPC / single-tenant deployment",
+        "Dedicated Customer Success Manager",
+        "99.9% uptime SLA",
+        "Success fee option",
+        "Custom RBAC roles (full customization)",
+        "On-site onboarding"
+      ],
+
+      "add_ons": [
+        {"name": "VPC Deployment", "price": 50000, "annual": true},
+        {"name": "Additional 10 seats", "price": 40000, "annual": true},
+        {"name": "Additional custom domain", "price": 25000, "annual": true},
+        {"name": "99.9% Uptime SLA", "price": 30000, "annual": true}
+      ],
+
+      "pilot_conversion_offer": {
+        "year_1_price": 200000,
+        "discount": "20%",
+        "condition": "Converting from completed pilot within 30 days",
+        "year_2_price": 250000
+      },
+
+      "value_proposition": "Small biotech: 1 avoided bad program = $5M-$20M saved → 20x-80x ROI. VC: 1 avoided bad deal = $10M-$30M saved → 40x-120x ROI.",
+      "competitor_anchors": [
+        {"name": "1 junior data scientist (fully loaded)", "price": 150000, "gap": "1 human, 1 domain, 40h/week. Synthera: all domains, 24/7."},
+        {"name": "KOL retainer", "price": 100000, "gap": "1 expert opinion vs. multi-domain evidence fusion"},
+        {"name": "Expert network subscription", "price": 150000, "gap": "Unstructured expert calls vs. governed evidence pipeline"}
+      ],
+
+      "margin": {
+        "gross_margin": "87%",
+        "cogs_breakdown": {
+          "cloud_infrastructure": "7%",
+          "external_api_costs": "3%",
+          "support_allocation": "2%",
+          "onboarding_amortized": "1%"
+        }
+      }
+    },
+
+    {
+      "tier_id": "ENTERPRISE",
+      "tier_name": "Enterprise",
+      "annual_price": 500000,
+      "price_range": {"min": 400000, "max": 1000000},
+      "seats_included": 50,
+      "additional_seat_price": 4000,
+      "max_seats": null,
+      "target_segment": "SEG-001 (Mid-Size Biotech), SEG-002 (Pharma Innovation Groups)",
+      "target_budget_range": "$400K-$900K tools + data + consultants budget",
+
+      "included": [
+        "Everything in Professional, plus:",
+        "VPC / single-tenant deployment (included)",
+        "Dedicated Customer Success Manager",
+        "99.9% uptime SLA",
+        "Priority support (4-hour SLA)",
+        "Custom RBAC roles (full customization)",
+        "On-site onboarding (5 days)",
+        "Custom evidence domains (3 included)",
+        "Success fee option available",
+        "API access (1000 requests/minute)",
+        "Quarterly Business Review with Synthera leadership",
+        "Early access to new domains",
+        "Co-development roadmap input",
+        "Dedicated Slack channel with engineering"
+      ],
+
+      "excluded": [
+        "On-premise deployment (not available — platform is cloud-native)",
+        "Source code access",
+        "Exclusive domain rights"
+      ],
+
+      "add_ons": [
+        {"name": "Additional 25 seats", "price": 80000, "annual": true},
+        {"name": "Additional custom domain", "price": 20000, "annual": true},
+        {"name": "Success fee option", "price": "Negotiated — see success_fee_model", "annual": false},
+        {"name": "Extended data retention (5+ years)", "price": 25000, "annual": true}
+      ],
+
+      "success_fee_model": {
+        "description": "Optional alternative to flat subscription. Customer pays reduced base + percentage of value created.",
+        "base_fee": 200000,
+        "base_includes": "Platform access, all Enterprise features, 50 seats",
+        "success_fee_structure": [
+          {"trigger": "Repurposing opportunity advances to Phase II", "fee": "2% of projected peak revenue (capped at $500K per opportunity)", "rationale": "Synthera identified an opportunity the customer would not have found"},
+          {"trigger": "GO/NO-GO decision avoids ≥ $2M in development cost", "fee": "3% of avoided cost (capped at $250K per decision)", "rationale": "Synthera's evidence prevented a costly mistake"},
+          {"trigger": "Regulatory pathway optimization accelerates approval by ≥ 6 months", "fee": "1% of incremental revenue from accelerated launch (capped at $400K)", "rationale": "Synthera's regulatory intelligence shortened timeline"}
+        ],
+        "annual_cap": 750000,
+        "total_annual_max": 950000,
+        "measurement": "Customer self-reports triggers quarterly with CSO attestation. Synthera right to audit annually.",
+        "suitable_for": "Customers with active pipeline who want Synthera aligned with outcomes, not seats",
+        "unsuitable_for": "Customers using Synthera for exploration without active pipeline decisions"
+      },
+
+      "value_proposition": "1 repurposing opportunity captured = $10M-$100M pipeline value. 6x-60x ROI on subscription. The subscription is less than the cost of one wrong decision.",
+      "competitor_anchors": [
+        {"name": "DNAnexus Enterprise", "price": 300000, "gap": "Genomics platform, not evidence fusion or hypothesis generation"},
+        {"name": "Seven Bridges Enterprise", "price": 400000, "gap": "Bioinformatics platform, not governed discovery OS"},
+        {"name": "Internal data science team (3-4 FTE)", "price": 600000, "gap": "Manual, single-domain, no serendipity detection, no governed pipeline"}
+      ],
+
+      "margin": {
+        "gross_margin": "88%",
+        "cogs_breakdown": {
+          "cloud_infrastructure_vpc": "5%",
+          "external_api_costs": "2%",
+          "support_csm_allocation": "3%",
+          "onboarding_amortized": "1%",
+          "sla_infrastructure": "1%"
+        }
+      }
+    },
+
+    {
+      "tier_id": "STRATEGIC",
+      "tier_name": "Strategic",
+      "annual_price": "Custom — typically $1M-$3M/year",
+      "price_range": {"min": 1000000, "max": 3000000},
+      "seats_included": "Unlimited",
+      "max_seats": null,
+      "target_segment": "Large Pharma (Customer #10+, not #1), Multi-portfolio VCs, National research networks",
+      "target_budget_range": "$1M+ enterprise software budget",
+
+      "included": [
+        "Everything in Enterprise, plus:",
+        "Unlimited seats",
+        "Unlimited custom evidence domains",
+        "Dedicated infrastructure (isolated deployment)",
+        "Custom SLA (up to 99.99%)",
+        "On-site training program",
+        "Integration with customer internal systems",
+        "Custom workflow nodes (customer-specific computational models)",
+        "Joint research publications",
+        "Executive sponsor access to Synthera CTO"
+      ],
+
+      "excluded": [
+        "Exclusive domain rights (not available — Synthera is a platform, not a data monopoly)"
+      ],
+
+      "margin": {
+        "gross_margin": "90%",
+        "note": "High margin due to dedicated infrastructure pricing and scalable unlimited-seat model"
+      }
+    }
+  ],
+
+  "pilot_pricing": {
+    "standard_pilot": {
+      "price": 50000,
+      "duration_days": 90,
+      "seats": 15,
+      "tier": "Professional-equivalent features",
+      "applied_to": "First annual subscription at 20% discount if converted within 30 days",
+      "refund_policy": "Full refund if Synthera fails to deliver onboarding within 30 days. No refund after first dossiers delivered."
+    },
+    "enterprise_pilot": {
+      "price": 75000,
+      "duration_days": 90,
+      "seats": 30,
+      "tier": "Enterprise-equivalent features (VPC included)",
+      "applied_to": "First annual Enterprise subscription at 25% discount if converted within 30 days",
+      "condition": "Customer must meet Enterprise qualification criteria (annual R&D ≥ $100M, pipeline ≥ 5 programs)"
+    }
+  },
+
+  "usage_based_components": {
+    "description": "Optional add-on for customers who need burst API capacity beyond tier limits.",
+    "api_overage": {
+      "unit": "Per 1000 additional API requests",
+      "price": 50,
+      "monthly_cap": "2x tier limit before automatic throttle"
+    },
+    "compute_hours": {
+      "unit": "Per GPU-hour for custom model inference",
+      "price": 3.50,
+      "applicable": "Only for custom workflow nodes (e.g., customer-trained models)"
+    },
+    "data_storage": {
+      "unit": "Per 100GB beyond tier allocation",
+      "price": 100,
+      "monthly": true,
+      "tier_allocations": {
+        "Academic": "500GB",
+        "Professional": "2TB",
+        "Enterprise": "10TB",
+        "Strategic": "Unlimited"
+      }
+    }
+  },
+
+  "pricing_principles": [
+    {
+      "principle": "Price to value, not to cost",
+      "rule": "Subscription must be ≤ 10% of minimum annual value delivered. At $250K, customer must receive ≥ $2.5M value. Verified: base case ROI delivers $14M → 5.6%.",
+      "enforcement": "If value < 10x subscription, reduce scope or increase price — never reduce price to match lower value"
+    },
+    {
+      "principle": "Tiers are capabilities, not seat counts",
+      "rule": "Each tier unlocks qualitatively different capabilities. A customer should never buy Enterprise just for more seats — they buy it because they need VPC, dedicated CSM, or success fees.",
+      "enforcement": "Don't sell seat expansions on lower tiers beyond max. If they need 60 seats, they need Enterprise."
+    },
+    {
+      "principle": "Discounts are time-bound and event-driven",
+      "rule": "Discounts only at: pilot conversion, multi-year commitment, or volume threshold. Never: end-of-quarter pressure, competitive threat, or 'they asked nicely.'",
+      "enforcement": "All discounts documented in deal record with rationale. Discounts >20% require CEO approval."
+    },
+    {
+      "principle": "Price increases are communicated, not negotiated",
+      "rule": "Annual price increases capped at 7% or CPI+3%, whichever is lower. 90-day notice required. Grandfathering available for early customers (year 1-2 pricing locked for 3 years).",
+      "enforcement": "Price increase letter sent Q3 for following year. No mid-cycle increases."
+    },
+    {
+      "principle": "Never compete on price",
+      "rule": "If a prospect says 'X is cheaper,' the answer is: 'X does one domain. Synthera does seven, with governance, provenance, and blind validation. If you only need one domain, X might be right for you. If you need a discovery OS, only Synthera exists.'",
+      "enforcement": "No price matching. No competitive discounting. Walk away from price-only buyers."
+    }
+  ],
+
+  "annual_revenue_targets": {
+    "year_1": {"arr_target": 1200000, "customers": 5, "mix": "2 Enterprise ($500K each) + 1 Professional ($200K pilot conversion) + 1 VC Professional ($250K) + 1 Academic ($150K) — minus pilot discounts", "note": "Conservative — assumes 80% pilot conversion rate on 3 pilots"},
+    "year_2": {"arr_target": 4000000, "customers": 12, "mix": "Year 1 renewals at full price + 4 new Enterprise + 2 new Professional + 1 new Academic + 1 Strategic"},
+    "year_3": {"arr_target": 10000000, "customers": 25, "mix": "Expansion revenue (30% of growth) + new logos (70%). 2-3 Strategic accounts. Pharma innovation groups entering."},
+    "gross_margin_target": "≥ 85% at scale",
+    "path_to_profitability": "Year 2 at $4M ARR with team of 5 (3 engineering, 1 CSM, 1 GTM)"
+  }
+}

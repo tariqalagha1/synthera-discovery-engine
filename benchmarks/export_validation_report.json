@@ -1,0 +1,52 @@
+{
+  "validation_id": "ef516241bb3471d3",
+  "generated_at": "2026-07-11T07:11:10.257778+00:00",
+  "tenant_id": "demo_tenant",
+  "acceptance_criteria": {
+    "pdf_export_functional": true,
+    "docx_export_functional": true,
+    "json_export_functional": true,
+    "reports_reproducible": true,
+    "provenance_complete": true,
+    "version_history_maintained": true,
+    "tenant_isolation_preserved": true,
+    "audit_trail_complete": true
+  },
+  "registry_summary": {
+    "tenant_id": "demo_tenant",
+    "total_reports": 1,
+    "total_versions": 1,
+    "total_exports": 3,
+    "total_publications": 2,
+    "total_accesses": 4,
+    "report_statuses": {
+      "DRAFT": 0,
+      "GENERATED": 0,
+      "IN_REVIEW": 0,
+      "PUBLISHED": 1,
+      "SUPERSEDED": 0,
+      "RETRACTED": 0
+    }
+  },
+  "report_count_by_type": {
+    "EXECUTIVE_SUMMARY": 0,
+    "SCIENTIFIC_DOSSIER": 0,
+    "EVIDENCE_PACKAGE": 0,
+    "MECHANISM_REPORT": 0,
+    "PORTFOLIO_REPORT": 0,
+    "REGULATORY_STRATEGY": 0,
+    "REVIEW_COMMITTEE": 0,
+    "AUDIT_APPENDIX": 0
+  },
+  "export_count_by_format": {
+    "PDF": 1,
+    "DOCX": 1,
+    "JSON": 1
+  },
+  "chain_integrity": {
+    "tenant_id": "demo_tenant",
+    "chain_entries": 5,
+    "chain_hash": "fed4199357214dfb",
+    "integrity": "PASS"
+  }
+}

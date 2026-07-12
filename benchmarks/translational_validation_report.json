@@ -1,0 +1,103 @@
+{
+  "mission": "VS-0013 \u2014 Translational Evidence Domain",
+  "status": "CERTIFIED",
+  "generated_at": "2026-07-11T08:58:11.855516+00:00",
+  "architecture": {
+    "type": "Data Plane \u2014 Pattern B (Cross-Domain Fusion Domain)",
+    "location": "src/synthera/data_plane/translational.py",
+    "workflow_node": "translational (between mechanism and gate_after_discovery)",
+    "populated_field": "scientific_state.translational_assessments"
+  },
+  "governance": "Translational evidence is an assessment of readiness, not a prediction of success. It does not claim efficacy, predict regulatory outcomes, or guarantee clinical translation. All uncertainty is preserved. All contradictions are preserved. Evidence gaps are identified explicitly. Business does not override science. Science does not override safety.",
+  "assessment_dimensions": 9,
+  "assessments": [
+    {
+      "dimension": "evidence_maturity",
+      "score": 0.688,
+      "tier": "ADVANCED \u2014 Strong evidence in most domains; some gaps addressable",
+      "gaps": 0
+    },
+    {
+      "dimension": "biomarker_readiness",
+      "score": 0.6,
+      "tier": "ADVANCED \u2014 Strong evidence in most domains; some gaps addressable",
+      "gaps": 0
+    },
+    {
+      "dimension": "endpoint_readiness",
+      "score": 0.75,
+      "tier": "ADVANCED \u2014 Strong evidence in most domains; some gaps addressable",
+      "gaps": 0
+    },
+    {
+      "dimension": "patient_stratification",
+      "score": 0.667,
+      "tier": "ADVANCED \u2014 Strong evidence in most domains; some gaps addressable",
+      "gaps": 0
+    },
+    {
+      "dimension": "population_transferability",
+      "score": 1.0,
+      "tier": "DEVELOPMENT_READY \u2014 Multiple converging evidence lines; minimal gaps",
+      "gaps": 0
+    },
+    {
+      "dimension": "operational_feasibility",
+      "score": 0.4,
+      "tier": "MODERATE \u2014 Evidence exists but significant gaps remain",
+      "gaps": 0
+    },
+    {
+      "dimension": "implementation_feasibility",
+      "score": 0.5,
+      "tier": "MODERATE \u2014 Evidence exists but significant gaps remain",
+      "gaps": 0
+    },
+    {
+      "dimension": "translational_risk",
+      "score": 0.7,
+      "tier": "ADVANCED \u2014 Strong evidence in most domains; some gaps addressable",
+      "gaps": 0
+    },
+    {
+      "dimension": "evidence_gaps",
+      "score": 0.3,
+      "tier": "EARLY \u2014 Limited translational evidence; substantial gaps",
+      "gaps": 7
+    }
+  ],
+  "development_readiness": {
+    "dimension": "development_readiness",
+    "score": 0.629,
+    "tier": "ADVANCED \u2014 Strong evidence in most domains; some gaps addressable",
+    "contributing_dimensions": 9,
+    "dimension_scores": {
+      "evidence_maturity": 0.688,
+      "biomarker_readiness": 0.6,
+      "endpoint_readiness": 0.75,
+      "patient_stratification": 0.667,
+      "population_transferability": 1.0,
+      "operational_feasibility": 0.4,
+      "implementation_feasibility": 0.5,
+      "translational_risk": 0.7,
+      "evidence_gaps": 0.3
+    },
+    "uncertainty": "Development readiness is a multi-dimensional assessment, not a prediction of development success. All component uncertainties are preserved in individual assessments."
+  },
+  "evidence_gaps_count": 7,
+  "risks_count": 2,
+  "pipeline_hash": "53c2e756dadf93bd0ca08b2c149c6ec969a19864713d9c3a8901b8c43da30a38",
+  "acceptance_criteria": {
+    "translational_evidence_first_class": true,
+    "development_risks_visible": true,
+    "translational_uncertainty_explicit": true,
+    "evidence_gaps_visible": true,
+    "competing_explanations_preserved": true,
+    "provenance_complete": true,
+    "governance_intact": true,
+    "architecture_intact": true
+  },
+  "workflow_graph": "mechanism -> translational -> gate_after_discovery",
+  "test_count": 36,
+  "full_regression": 617
+}

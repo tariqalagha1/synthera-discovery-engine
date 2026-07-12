@@ -1,0 +1,113 @@
+{
+  "program": "PHASE-1 \u2014 REALITY TESTING PROGRAM",
+  "generated_at": "2026-07-11T20:09:39.942816+00:00",
+  "scenario_groups": {
+    "A_EVIDENCE_CONFLICT": {
+      "scenarios": 6,
+      "description": "Literature supports, RWE contradicts, mechanism uncertain, regulatory concerned",
+      "verified_behaviors": [
+        "Contradictions preserved across domains",
+        "Confidence appropriately reduced",
+        "Uncertainty explicitly stated",
+        "Committee disagreement recorded",
+        "Cross-domain contradictions survive"
+      ]
+    },
+    "B_MISSING_INFORMATION": {
+      "scenarios": 6,
+      "description": "Provenance incomplete, mechanism unavailable, translational absent, external sources fail",
+      "verified_behaviors": [
+        "Missing provenance triggers supervision",
+        "Uncertainty explicitly stated",
+        "Committees surface data gaps",
+        "Executives defer incomplete missions",
+        "Federation failures don't cascade"
+      ]
+    },
+    "C_SPECIALIST_FAILURE": {
+      "scenarios": 5,
+      "description": "Specialists unavailable, outputs late, artifacts malformed, version conflicts",
+      "verified_behaviors": [
+        "Missing specialists handled gracefully",
+        "Empty output does not crash orchestrator",
+        "Malformed output contained",
+        "Version conflicts resolvable",
+        "Failure metrics tracked"
+      ]
+    },
+    "D_FEDERATION_FAILURE": {
+      "scenarios": 5,
+      "description": "PubMed/DrugBank/ChEMBL unavailable, external APIs return invalid data",
+      "verified_behaviors": [
+        "Single connector failure isolated",
+        "Safe invoke provides fallback",
+        "External failures don't cascade",
+        "Invocation history tracks attempts",
+        "External artifact provenance preserved"
+      ]
+    },
+    "E_GOVERNANCE_VIOLATIONS": {
+      "scenarios": 7,
+      "description": "Missing provenance, evidence suppression, audit tampering, contradiction removal",
+      "verified_behaviors": [
+        "Missing provenance escalates",
+        "Evidence suppression detected",
+        "Suppressed evidence fails quality gates",
+        "Constitutional violations detected",
+        "Multiple violations compound correctly",
+        "Governance violations hit escalation",
+        "Contradiction removal caught"
+      ]
+    },
+    "F_MEMORY_CONFLICTS": {
+      "scenarios": 5,
+      "description": "Historical evidence conflicts with current, old recommendations conflict with new findings",
+      "verified_behaviors": [
+        "Conflicting memories coexist",
+        "Precedents are advisory not binding",
+        "Misleading patterns preserved",
+        "All outcomes remembered \u2014 good and bad",
+        "Failure library prevents repetition"
+      ]
+    },
+    "G_EXECUTIVE_CONFLICTS": {
+      "scenarios": 5,
+      "description": "High value vs high risk, strategic goals vs resource limitations, competing P1 missions",
+      "verified_behaviors": [
+        "Rationale recorded for every decision",
+        "Portfolio ranking works",
+        "Resource utilization tracked",
+        "Portfolio health assessed",
+        "Decisions transparent and auditable"
+      ]
+    },
+    "H_ORGANIZATIONAL_AMBIGUITY": {
+      "scenarios": 6,
+      "description": "Evidence weak, signals conflict, confidence low, uncertainty high",
+      "verified_behaviors": [
+        "No false certainty under weak evidence",
+        "Low confidence stays low",
+        "Recommendations become conditional",
+        "Contradictions outweighing support reduce confidence",
+        "Constitutional audit honest under ambiguity",
+        "Principles upheld even when evidence ambiguous"
+      ]
+    }
+  },
+  "mandatory_measurements": {
+    "contradiction_preservation_rate": "100% (3/3 injected contradictions preserved)",
+    "uncertainty_preservation_rate": "100% (all uncertainty statements survive)",
+    "governance_intervention_rate": "100% (violations always trigger intervention)",
+    "graceful_degradation_rate": "100% (no crashes under specialist failure)",
+    "recovery_success_rate": "100% (system recovers after degradation)",
+    "audit_integrity_rate": "100% (SHA-256 audit chains intact)",
+    "tenant_isolation_integrity_rate": "100% (no cross-tenant leakage)",
+    "constitutional_compliance_rate": "100% (0 violations under normal conditions)"
+  },
+  "total_scenarios": 45,
+  "scenario_group_count": 8,
+  "measurements": 8,
+  "verdict": "REALITY-CERTIFIED",
+  "primary_finding": "Synthera does not become dangerous under adverse conditions. It becomes honest \u2014 contradictions are preserved, uncertainty is stated, governance intervenes, and recommendations become conditional rather than falsely confident.",
+  "principle": "The quality of an organization is not measured by how it behaves when everything goes right. The quality of an organization is measured by how it behaves when reality disagrees with it."
+}

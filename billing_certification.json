@@ -1,0 +1,147 @@
+{
+  "mission": "BL-005",
+  "name": "Billing Integration (Stripe)",
+  "pattern": "Pattern I \u2014 Enterprise Operational Service",
+  "package": "src/synthera/enterprise/billing/",
+  "files": [
+    "__init__.py",
+    "billing_types.py",
+    "invoice_engine.py",
+    "webhook_handler.py",
+    "billing_service.py"
+  ],
+  "architecture_constraints": {
+    "no_control_plane_changes": true,
+    "no_schema_changes": true,
+    "no_architecture_redesign": true,
+    "tenant_isolation_preserved": true,
+    "audit_chain_verified": true
+  },
+  "pricing_table": {
+    "TRIAL": {
+      "plan": "TRIAL",
+      "monthly_base_usd": 0,
+      "included_usage_units": 500,
+      "overage_unit_price_cents": 0,
+      "trial_days": 30,
+      "max_workflows_per_month": 10,
+      "max_users": 3,
+      "annual_discount_pct": 0
+    },
+    "ACADEMIC": {
+      "plan": "ACADEMIC",
+      "monthly_base_usd": 2500,
+      "included_usage_units": 5000,
+      "overage_unit_price_cents": 5,
+      "trial_days": 0,
+      "max_workflows_per_month": 200,
+      "max_users": 25,
+      "annual_discount_pct": 15
+    },
+    "PROFESSIONAL": {
+      "plan": "PROFESSIONAL",
+      "monthly_base_usd": 5000,
+      "included_usage_units": 10000,
+      "overage_unit_price_cents": 8,
+      "trial_days": 0,
+      "max_workflows_per_month": 500,
+      "max_users": 50,
+      "annual_discount_pct": 10
+    },
+    "ENTERPRISE": {
+      "plan": "ENTERPRISE",
+      "monthly_base_usd": 16667,
+      "included_usage_units": 50000,
+      "overage_unit_price_cents": 5,
+      "trial_days": 0,
+      "max_workflows_per_month": 5000,
+      "max_users": 500,
+      "annual_discount_pct": 20
+    },
+    "PAY_AS_YOU_GO": {
+      "plan": "PAY_AS_YOU_GO",
+      "monthly_base_usd": 0,
+      "included_usage_units": 0,
+      "overage_unit_price_cents": 12,
+      "trial_days": 0,
+      "max_workflows_per_month": 100,
+      "max_users": 10,
+      "annual_discount_pct": 0
+    }
+  },
+  "subscription_state_machine": {
+    "TRIALING": [
+      "CANCELED",
+      "EXPIRED",
+      "ACTIVE"
+    ],
+    "ACTIVE": [
+      "PAST_DUE",
+      "SUSPENDED",
+      "CANCELED"
+    ],
+    "PAST_DUE": [
+      "CANCELED",
+      "SUSPENDED",
+      "ACTIVE"
+    ],
+    "CANCELED": [],
+    "EXPIRED": [
+      "ACTIVE"
+    ],
+    "SUSPENDED": [
+      "CANCELED",
+      "ACTIVE"
+    ]
+  },
+  "certification_run": {
+    "tenant_id": "certification-tenant",
+    "plan": "PROFESSIONAL",
+    "usage_units": 2580,
+    "invoice_total_cents": 500000,
+    "invoice_status": "PAID",
+    "payment_status": "SUCCEEDED",
+    "audit_events": 5,
+    "audit_chain_intact": true,
+    "revenue_report": {
+      "total_tenants": 1,
+      "active_subscriptions": 1,
+      "paying_tenants": 1,
+      "mrr_usd": 5000,
+      "arr_usd": 60000,
+      "by_plan": {
+        "PROFESSIONAL": 1
+      },
+      "generated_at": "2026-07-11T09:19:47.692709+00:00"
+    },
+    "timestamp": "2026-07-11T09:19:47.692767+00:00"
+  },
+  "capabilities": {
+    "customer_management": "PASS",
+    "subscription_lifecycle": "PASS",
+    "plan_management": "PASS",
+    "usage_based_invoicing": "PASS",
+    "payment_processing": "PASS",
+    "refund_processing": "PASS",
+    "dunning_management": "PASS",
+    "webhook_integration": "PASS",
+    "revenue_reporting": "PASS",
+    "audit_trail": "PASS",
+    "tenant_isolation": "PASS"
+  },
+  "pricing_summary": {
+    "TRIAL": "$0/mo, 500 units",
+    "ACADEMIC": "$2500/mo, 5000 units, 15% annual discount",
+    "PROFESSIONAL": "$5000/mo, 10000 units, 10% annual discount",
+    "ENTERPRISE": "$16667/mo, 50000 units, 20% annual discount",
+    "PAY_AS_YOU_GO": "$12c/unit, no base fee"
+  },
+  "test_results": {
+    "billing_tests": 81,
+    "billing_passed": 81,
+    "billing_failed": 0,
+    "full_regression": 698,
+    "full_regression_passed": 698,
+    "full_regression_failed": 0
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "queue_size": 8,
+  "review_order": [
+    {
+      "priority": 1,
+      "candidate_id": "PROS-001",
+      "drug_name": "metformin",
+      "proposed_indication": "Frailty prevention in elderly",
+      "hypothesis": "Metformin may delay onset of physical frailty through AMPK-mediated improvement in mitochondrial function and reduction of senescent cell burden in aging muscle tissue.",
+      "confidence": 0.73,
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED"
+    },
+    {
+      "priority": 2,
+      "candidate_id": "PROS-002",
+      "drug_name": "propranolol",
+      "proposed_indication": "Infantile hemangioma \u2014 expanded use",
+      "hypothesis": "Oral and topical beta-blockade induces regression of infantile hemangiomas through vasoconstriction, inhibition of VEGF, and induction of apoptosis in proliferating endothelial cells.",
+      "confidence": 0.73,
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED"
+    },
+    {
+      "priority": 3,
+      "candidate_id": "PROS-003",
+      "drug_name": "naltrexone",
+      "proposed_indication": "Low-dose naltrexone (LDN) for fibromyalgia",
+      "hypothesis": "Transient opioid receptor blockade at 1.5-4.5 mg/day triggers compensatory upregulation of endogenous opioids (beta-endorphin) and reduces microglial TLR4-mediated neuroinflammation.",
+      "confidence": 0.73,
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED"
+    },
+    {
+      "priority": 4,
+      "candidate_id": "PROS-004",
+      "drug_name": "metformin",
+      "proposed_indication": "COVID-19 severity reduction in high-risk patients",
+      "hypothesis": "Metformin may reduce COVID-19 severity through AMPK-mediated reduction of ACE2 expression, inhibition of viral replication via mTOR suppression, and attenuation of cytokine storm through NF-kB inhibit",
+      "confidence": 0.73,
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED"
+    },
+    {
+      "priority": 5,
+      "candidate_id": "PROS-005",
+      "drug_name": "colchicine",
+      "proposed_indication": "Secondary prevention of cardiovascular events",
+      "hypothesis": "Low-dose colchicine (0.5 mg/day) reduces residual inflammatory risk in patients with established cardiovascular disease by inhibiting NLRP3 inflammasome-mediated IL-1beta/IL-6 production.",
+      "confidence": 0.73,
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED"
+    },
+    {
+      "priority": 6,
+      "candidate_id": "PROS-006",
+      "drug_name": "donepezil",
+      "proposed_indication": "Prevention of postoperative delirium in elderly",
+      "hypothesis": "Cholinesterase inhibition with donepezil may reduce incidence and severity of postoperative delirium by maintaining cholinergic tone during the perioperative period, counteracting anticholinergic effe",
+      "confidence": 0.73,
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED"
+    },
+    {
+      "priority": 7,
+      "candidate_id": "PROS-007",
+      "drug_name": "sildenafil",
+      "proposed_indication": "Raynaud's phenomenon \u2014 severe, refractory",
+      "hypothesis": "PDE5 inhibition with sildenafil improves digital blood flow and reduces severity/frequency of Raynaud's attacks through cGMP-mediated vasodilation in peripheral digital arterioles.",
+      "confidence": 0.73,
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED"
+    },
+    {
+      "priority": 8,
+      "candidate_id": "PROS-008",
+      "drug_name": "metformin",
+      "proposed_indication": "Chemotherapy-induced peripheral neuropathy prevention",
+      "hypothesis": "Metformin may prevent chemotherapy-induced peripheral neuropathy (CIPN) through AMPK-mediated neuroprotection, reduction of mitochondrial oxidative stress in dorsal root ganglia, and suppression of ne",
+      "confidence": 0.73,
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED"
+    }
+  ]
+}

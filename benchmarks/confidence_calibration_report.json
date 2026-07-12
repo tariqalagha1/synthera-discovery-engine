@@ -1,0 +1,54 @@
+{
+  "expected_vs_actual": [
+    {
+      "drug": "sildenafil",
+      "expected_ranking": 1,
+      "actual_ranking": 1,
+      "confidence": 0.73,
+      "calibration_error": 0
+    },
+    {
+      "drug": "minoxidil",
+      "expected_ranking": 1,
+      "actual_ranking": 1,
+      "confidence": 0.73,
+      "calibration_error": 0
+    },
+    {
+      "drug": "thalidomide",
+      "expected_ranking": 1,
+      "actual_ranking": 1,
+      "confidence": 0.73,
+      "calibration_error": 0
+    },
+    {
+      "drug": "bupropion",
+      "expected_ranking": 1,
+      "actual_ranking": 1,
+      "confidence": 0.73,
+      "calibration_error": 0
+    },
+    {
+      "drug": "semaglutide",
+      "expected_ranking": 1,
+      "actual_ranking": 1,
+      "confidence": 0.73,
+      "calibration_error": 0
+    },
+    {
+      "drug": "propranolol",
+      "expected_ranking": 1,
+      "actual_ranking": 1,
+      "confidence": 0.73,
+      "calibration_error": 0
+    },
+    {
+      "drug": "metformin",
+      "expected_ranking": 1,
+      "actual_ranking": 1,
+      "confidence": 0.73,
+      "calibration_error": 0
+    }
+  ],
+  "average_calibration_error": 0.0
+}

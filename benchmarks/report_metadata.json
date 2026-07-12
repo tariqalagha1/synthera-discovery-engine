@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-07-11T07:11:10.255778+00:00",
+  "tenant_id": "demo_tenant",
+  "supported_report_types": [
+    "EXECUTIVE_SUMMARY",
+    "SCIENTIFIC_DOSSIER",
+    "EVIDENCE_PACKAGE",
+    "MECHANISM_REPORT",
+    "PORTFOLIO_REPORT",
+    "REGULATORY_STRATEGY",
+    "REVIEW_COMMITTEE",
+    "AUDIT_APPENDIX"
+  ],
+  "supported_formats": [
+    "PDF",
+    "DOCX",
+    "JSON"
+  ],
+  "governance_requirements": {
+    "reproducible": true,
+    "immutable_after_publication": true,
+    "provenance_preserved": true,
+    "contradictions_preserved": true,
+    "negative_evidence_preserved": true,
+    "audit_references_included": true,
+    "human_review_status_included": true
+  },
+  "required_metadata_fields": [
+    "report_id",
+    "generation_timestamp",
+    "report_version",
+    "workflow_id",
+    "model_versions",
+    "evidence_references",
+    "confidence_scores",
+    "uncertainty_statements",
+    "audit_references",
+    "provenance_chain"
+  ]
+}

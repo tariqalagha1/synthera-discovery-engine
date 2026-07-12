@@ -1,0 +1,68 @@
+{
+  "analysis_id": "WTP-0200-001",
+  "generated": "2026-07-10",
+  "pricing_model": "Tiered SaaS with volume-based seat pricing",
+  "tiers": [
+    {
+      "tier": "Academic",
+      "annual_price": "$100K - $200K",
+      "seats": "10 - 25",
+      "per_seat_monthly": "$400 - $800",
+      "features": "All scientific domains, enterprise RBAC, cloud multi-tenant",
+      "excluded": "VPC deployment, SSO, dedicated support, custom integrations",
+      "target_segment": "SEG-003 (Translational Centers)",
+      "willingness_to_pay_evidence": "Comparable to: Clarivate Cortellis academic ($80K/yr), Elsevier solutions for academic consortia ($120K/yr). Translational centers already spend $50K-$150K on data subscriptions.",
+      "price_sensitivity": "HIGH — grant-funded, need to show ROI in grant outcomes",
+      "value_proposition": "1 successful grant attributable to Synthera evidence = $2M-$5M → 10-25x ROI"
+    },
+    {
+      "tier": "Professional",
+      "annual_price": "$150K - $350K",
+      "seats": "10 - 50",
+      "per_seat_monthly": "$600 - $1,200",
+      "features": "All Academic features + API access, priority support, custom evidence domains",
+      "excluded": "VPC deployment, SSO (available as add-on)",
+      "target_segment": "SEG-004 (Small Biotech), SEG-005 (VC)",
+      "willingness_to_pay_evidence": "Small biotech: Comparable to hiring 1 junior data scientist ($150K fully loaded). Synthera replaces that need. VC: Comparable to expert network subscription ($100K-$200K/yr) or one KOL retainer ($50K-$150K/yr).",
+      "price_sensitivity": "MODERATE — budget-constrained but existential value proposition",
+      "value_proposition": "Small biotech: 1 avoided bad program decision saves $5M-$20M. VC: 1 avoided bad deal saves $10M-$30M."
+    },
+    {
+      "tier": "Enterprise",
+      "annual_price": "$250K - $1M",
+      "seats": "20 - 200+",
+      "per_seat_monthly": "$500 - $1,000 (volume discounts at scale)",
+      "features": "All Professional features + VPC deployment, SSO, dedicated CSM, SLA, custom RBAC, audit export API",
+      "excluded": "On-premise deployment (not available)",
+      "target_segment": "SEG-001 (Mid-Size Biotech), SEG-002 (Pharma Innovation)",
+      "willingness_to_pay_evidence": "Mid-size biotech: Comparable to 1-2 FTE data scientists ($300K-$500K fully loaded) + consultant budget ($100K-$400K/yr). Total comparable spend: $400K-$900K. Pharma: Comparable to enterprise bioinformatics platforms (DNAnexus $200K-$1M, Seven Bridges $300K-$1M+).",
+      "price_sensitivity": "LOW — value far exceeds cost; decision is about capability, not price",
+      "value_proposition": "Mid-size biotech: 1 repurposing opportunity captured = $10M-$100M in pipeline value. 6x-60x ROI. Pharma: Reduced FTE cost + faster portfolio decisions + regulatory pathway optimization = $2M-$5M annual savings per team."
+    }
+  ],
+  "pricing_strategy": {
+    "anchor": "Enterprise tier at $500K for 50 seats positions Professional at $250K as 'accessible'",
+    "pilot_conversion": "90-day pilot at $50K (discounted) with 80% target conversion to annual",
+    "land_and_expand": "Start with 5-10 seats in one department → expand to full R&D organization",
+    "volume_discounts": "50+ seats: 10% discount; 100+ seats: 20% discount; 200+ seats: custom",
+    "multi_year": "2-year commitment: 15% discount; 3-year: 25% discount"
+  },
+  "competitive_landscape": {
+    "direct_competitors": "None — no platform combines multi-domain evidence fusion with governed pipeline and blind validation",
+    "adjacent_competitors": [
+      {"name": "Clarivate Cortellis", "price": "$50K-$200K/yr", "gap": "Drug intelligence, not hypothesis generation or mechanism discovery"},
+      {"name": "BenevolentAI", "price": "Undisclosed (enterprise)", "gap": "AI drug discovery platform, different market positioning"},
+      {"name": "Schrödinger", "price": "$100K-$500K/yr", "gap": "Computational chemistry, not evidence fusion or portfolio intelligence"},
+      {"name": "IQVIA / Clarivate RWE", "price": "$200K-$1M/yr", "gap": "RWE only, no mechanism discovery or serendipity detection"}
+    ],
+    "synthera_differentiator": "Only platform combining: (1) multi-domain evidence fusion, (2) governed pipeline with human-in-the-loop, (3) blind-validated confidence scoring (ρ=0.914), and (4) enterprise SaaS with tenant isolation. All competitors address one domain. Synthera integrates all domains."
+  },
+  "revenue_model": {
+    "year_1_target": "$750K - $1.5M ARR",
+    "year_1_pipeline": "3-5 customers: 2-3 biotech at Enterprise, 1 VC at Professional, 1 academic at Academic",
+    "year_2_target": "$3M - $5M ARR",
+    "year_3_target": "$8M - $15M ARR",
+    "gross_margin": "85%+ at scale (cloud infrastructure primary cost)",
+    "path_to_profitability": "Year 2-3 at $3M-$5M ARR with 3-5 person team"
+  }
+}

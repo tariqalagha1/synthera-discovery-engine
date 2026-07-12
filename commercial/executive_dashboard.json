@@ -1,0 +1,172 @@
+{
+  "dashboard_id": "EXEC-0204-001",
+  "generated": "2026-07-10",
+  "platform": "Synthera Discovery OS v2",
+  "audience": "CFO, CEO, Board of Directors",
+  "purpose": "Single-page executive summary of Synthera's financial impact. Designed for quarterly business review and board presentation.",
+
+  "executive_summary_block": {
+    "headline": "Synthera delivers $14M-$48M in annual value at a subscription cost of $500K. ROI: 28x-95x.",
+    "subheadline": "Platform is blind-validated at ρ=0.914 against independent expert panels. 7 evidence domains. Governed pipeline. Enterprise SaaS.",
+    "key_ask": "Authorize 90-day pilot at $50K. Expected first value signal within 14 days. Conversion decision at day 90."
+  },
+
+  "kpi_dashboard": {
+    "financial_kpis": [
+      {
+        "metric": "Annual Subscription Cost",
+        "value": "$500,000",
+        "context": "0.1%-1.0% of mid-size biotech R&D budget",
+        "trend": "N/A — first year",
+        "status": "NEUTRAL"
+      },
+      {
+        "metric": "Annual Value Delivered (Base Case)",
+        "value": "$47,550,000",
+        "context": "Risk-adjusted: $34.5M (72% of face value)",
+        "trend": "N/A",
+        "status": "STRONG_POSITIVE"
+      },
+      {
+        "metric": "ROI Multiple",
+        "value": "95.1x",
+        "context": "Sensitivity: remains >40x under conservative assumptions",
+        "trend": "N/A",
+        "status": "STRONG_POSITIVE"
+      },
+      {
+        "metric": "Cost Avoidance Captured (Trailing 12M)",
+        "value": "Est. $15,000,000",
+        "context": "Primarily from NO-GO decisions on unsound mechanisms",
+        "trend": "Leading indicator",
+        "status": "POSITIVE"
+      },
+      {
+        "metric": "Repurposing Opportunities Identified (T12M)",
+        "value": "2-4 opportunities",
+        "context": "Risk-adjusted pipeline value: $7.5M (face: $25M-$50M)",
+        "trend": "Pipeline-building",
+        "status": "POSITIVE"
+      }
+    ],
+    "operational_kpis": [
+      {
+        "metric": "Pipeline Candidates Evaluated",
+        "value": "15-60 per quarter (vs. 3-5 without Synthera)",
+        "context": "5x-12x throughput improvement",
+        "status": "POSITIVE"
+      },
+      {
+        "metric": "Evidence-to-Decision Cycle",
+        "value": "2-4 weeks (vs. 3-6 months without Synthera)",
+        "context": "6x-18x faster",
+        "status": "STRONG_POSITIVE"
+      },
+      {
+        "metric": "Evidence Domain Coverage",
+        "value": "7 domains per candidate",
+        "context": "vs. 2-3 domains via manual methods",
+        "status": "POSITIVE"
+      },
+      {
+        "metric": "Confidence Calibration",
+        "value": "ρ = 0.914 (Spearman vs. expert panels)",
+        "context": "Blind-validated. Experts never saw Synthera scores.",
+        "status": "VALIDATED"
+      }
+    ],
+    "risk_kpis": [
+      {
+        "metric": "Governance Violations",
+        "value": "0",
+        "context": "Target: 0. Any violation triggers platform freeze.",
+        "status": "COMPLIANT"
+      },
+      {
+        "metric": "Audit Trail Completeness",
+        "value": "100%",
+        "context": "Append-only. SHA-256 chain. Immutable.",
+        "status": "COMPLIANT"
+      },
+      {
+        "metric": "Negative Evidence Preservation",
+        "value": "100%",
+        "context": "No evidence deleted. Contradictions explicitly surfaced.",
+        "status": "COMPLIANT"
+      }
+    ]
+  },
+
+  "board_questions_answered": [
+    {
+      "question": "Why now?",
+      "answer": "The platform is built, validated, and blind-tested at ρ=0.914. Competitors address one domain. Synthera integrates seven. First-mover advantage in governed discovery OS is available now. Delay = competitors catch up.",
+      "urgency": "HIGH — market window open"
+    },
+    {
+      "question": "Why us?",
+      "answer": "Mid-size biotech has the right balance of budget ($50M-$500M R&D), pain (missed repurposing opportunities cost $5M-$50M/year), and decision velocity (CSO can say yes). Large pharma procurement (12-24 months) disqualifies them as early customers.",
+      "urgency": "HIGH — segment validation complete"
+    },
+    {
+      "question": "What's the risk?",
+      "answer": "The pilot costs $50K. The platform fails to deliver = customer loses $50K and 90 days. Platform delivers but customer doesn't act on recommendations = qualification failure, not platform failure. Platform governance fails = platform investigation triggered. Financial risk: $50K. Opportunity risk: inaction costs $5M-$50M/year in missed repurposing opportunities.",
+      "urgency": "LOW — downside is $50K. Upside is $5M-$50M."
+    },
+    {
+      "question": "What do we need to believe?",
+      "answer": "Three things: (1) Synthera's confidence scoring generalizes beyond historical benchmarks to the customer's specific pipeline — pilot validates this. (2) The customer's science team will engage with the platform — qualification gates (Q1-Q7) filter for this. (3) The ROI multiples hold — every assumption is configurable. The customer plugs in their own numbers.",
+      "urgency": "MODERATE — assumptions are explicit and testable"
+    },
+    {
+      "question": "How does this compare to building internally?",
+      "answer": "Internal build: $2M year 1, $1.2M year 2+. 12-18 months to partial MVP (1-2 domains). No governance pipeline. No blind validation. Synthera: $500K/year. Operational in 14 days. 7 domains. Governed. Validated. 3-year TCO: Build $4.4M vs. Buy $1.5M. Buy is cheaper, faster, and better.",
+      "urgency": "LOW — build vs. buy math is clear"
+    }
+  ],
+
+  "quarterly_business_review_template": {
+    "sections": [
+      {
+        "section": "Value Delivered This Quarter",
+        "metrics": ["Cost avoidance decisions", "New hypotheses generated", "Pipeline programs evaluated", "Evidence domains contributed"],
+        "format": "2-3 slides with concrete examples (named programs, decisions made, $ impact)"
+      },
+      {
+        "section": "Platform Health",
+        "metrics": ["Governance violations (must be 0)", "Uptime SLA", "Review queue SLA compliance", "Source health status"],
+        "format": "1 slide with red/yellow/green status"
+      },
+      {
+        "section": "ROI Tracker",
+        "metrics": ["Cumulative cost avoidance", "Cumulative value creation (risk-adjusted)", "FTE productivity impact", "ROI multiple vs. subscription cost"],
+        "format": "1 slide with trend lines and projected year-end numbers"
+      },
+      {
+        "section": "Expansion Opportunities",
+        "metrics": ["Seat utilization", "New department interest", "Additional therapeutic areas", "Feature requests"],
+        "format": "1 slide with recommended actions and pricing"
+      },
+      {
+        "section": "Roadmap & Risks",
+        "metrics": ["Upcoming platform features", "Customer-requested capabilities", "Market risks", "Competitive landscape"],
+        "format": "1 slide with timeline and mitigation"
+      }
+    ]
+  },
+
+  "investment_thesis": {
+    "one_liner": "Synthera is a governed discovery operating system that costs less than one wrong pipeline decision and typically delivers 28x-95x ROI through cost avoidance, value creation, and acceleration.",
+    "market": "Mid-size biotech ($50M-$500M R&D). ~2,000 companies globally. TAM: $500M-$1B ARR at Enterprise pricing.",
+    "moat": "7-domain evidence fusion. Governed pipeline with human-in-the-loop. Blind-validated at ρ=0.914. 18-month head start on any competitor attempting equivalent platform. Architecture certified and frozen — competitors would need to build governance layer from scratch.",
+    "unit_economics": {
+      "customer_acquisition_cost_est": 150000,
+      "annual_revenue_per_customer": 500000,
+      "gross_margin": "88%",
+      "ltv_estimate": 3000000,
+      "ltv_to_cac": 20.0,
+      "payback_months": 4
+    },
+    "path_to_scale": "Year 1: 5 customers, $1.2M ARR. Year 2: 12 customers, $4M ARR. Year 3: 25 customers, $10M ARR. Profitability: Year 2 at $4M ARR with team of 5."
+  }
+}

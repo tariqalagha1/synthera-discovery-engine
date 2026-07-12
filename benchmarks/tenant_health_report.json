@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-07-11T07:22:14.677165+00:00",
+  "total_tenants": 4,
+  "by_grade": {
+    "HEALTHY": 4,
+    "AT_RISK": 0,
+    "DEGRADED": 0,
+    "CRITICAL": 0
+  },
+  "tenants": {
+    "43a9c3e3-047c-4d7f-bd4c-86e0c0705a23": {
+      "tenant_id": "43a9c3e3-047c-4d7f-bd4c-86e0c0705a23",
+      "health_grade": "HEALTHY",
+      "health_score": 100.0,
+      "active_workflows": 0,
+      "workflow_success_rate": 100.0,
+      "queue_backlog": 0,
+      "sla_compliance_pct": 100.0,
+      "storage_growth_mb_per_day": 0.0,
+      "source_health_ok": true,
+      "open_support_incidents": 0,
+      "risk_flags": [],
+      "recommendations": [
+        "All systems nominal. No intervention required."
+      ],
+      "generated_at": "2026-07-11T07:22:14.676998+00:00"
+    },
+    "09d33131-5b75-4364-a684-23a8531e3495": {
+      "tenant_id": "09d33131-5b75-4364-a684-23a8531e3495",
+      "health_grade": "HEALTHY",
+      "health_score": 100.0,
+      "active_workflows": 0,
+      "workflow_success_rate": 100.0,
+      "queue_backlog": 0,
+      "sla_compliance_pct": 100.0,
+      "storage_growth_mb_per_day": 0.0,
+      "source_health_ok": true,
+      "open_support_incidents": 0,
+      "risk_flags": [],
+      "recommendations": [
+        "All systems nominal. No intervention required."
+      ],
+      "generated_at": "2026-07-11T07:22:14.677015+00:00"
+    },
+    "c7d248fa-bbb1-4be9-99df-991f972c3801": {
+      "tenant_id": "c7d248fa-bbb1-4be9-99df-991f972c3801",
+      "health_grade": "HEALTHY",
+      "health_score": 100.0,
+      "active_workflows": 0,
+      "workflow_success_rate": 100.0,
+      "queue_backlog": 0,
+      "sla_compliance_pct": 100.0,
+      "storage_growth_mb_per_day": 0.0,
+      "source_health_ok": true,
+      "open_support_incidents": 0,
+      "risk_flags": [],
+      "recommendations": [
+        "All systems nominal. No intervention required."
+      ],
+      "generated_at": "2026-07-11T07:22:14.677149+00:00"
+    },
+    "dd92f34e-9ba1-4dd2-9d0d-cedb0bf8f47a": {
+      "tenant_id": "dd92f34e-9ba1-4dd2-9d0d-cedb0bf8f47a",
+      "health_grade": "HEALTHY",
+      "health_score": 100.0,
+      "active_workflows": 0,
+      "workflow_success_rate": 100.0,
+      "queue_backlog": 0,
+      "sla_compliance_pct": 100.0,
+      "storage_growth_mb_per_day": 0.0,
+      "source_health_ok": true,
+      "open_support_incidents": 0,
+      "risk_flags": [],
+      "recommendations": [
+        "All systems nominal. No intervention required."
+      ],
+      "generated_at": "2026-07-11T07:22:14.677157+00:00"
+    }
+  },
+  "risk_summary": {
+    "USAGE_SPIKE": 0,
+    "QUOTA_APPROACHING": 0,
+    "QUOTA_EXCEEDED": 0,
+    "WORKFLOW_FAILURE_RATE_HIGH": 0,
+    "QUEUE_BACKLOG": 0,
+    "SLA_BREACH": 0,
+    "STORAGE_GROWTH_ANOMALOUS": 0,
+    "INACTIVE_TENANT": 0,
+    "SOURCE_HEALTH_DEGRADED": 0,
+    "SUPPORT_INCIDENT_OPEN": 0,
+    "SECURITY_ANOMALY": 0
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "generated_at": "2026-07-11T07:39:52.226342+00:00",
+  "total_verifications": 4,
+  "overall_pass_rate": 1.0,
+  "reports": [
+    {
+      "report_id": "80351758-5077-4493-9bcb-ed5f597a4399",
+      "tenant_id": "2576cc01-1ddf-4cd8-ae7b-f29273e4bada",
+      "onboarding_request_id": "26a0de6f-e93a-48cd-8e01-fc0cc5b7d320",
+      "checks": [
+        {
+          "check_id": "929d602c-1fa7-4780-bc04-ef1babe125a3",
+          "check_name": "TENANT_EXISTS",
+          "status": "PASS",
+          "detail": "Tenant 2576cc01... exists",
+          "evidence": {
+            "tenant_id": "2576cc01-1ddf-4cd8-ae7b-f29273e4bada",
+            "tenant_name": "PharmaCorp International"
+          },
+          "checked_at": "2026-07-11T07:39:52.225400+00:00"
+        },
+        {
+          "check_id": "163d28e0-59ae-43be-b3be-e3877ef29ff3",
+          "check_name": "TENANT_ACTIVE",
+          "status": "PASS",
+          "detail": "Tenant status is ACTIVE",
+          "evidence": {
+            "status": "ACTIVE"
+          },
+          "checked_at": "2026-07-11T07:39:52.225400+00:00"
+        },
+        {
+          "check_id": "c0eeb295-1ed5-4a34-9114-771201ef5e2e",
+          "check_name": "WORKSPACE_CREATED",
+          "status": "PASS",
+          "detail": "1 workspace(s) found",
+          "evidence": {
+            "workspace_count": 1,
+            "workspaces": [
+              {
+                "id": "e7896f58-dd01-40f6-9038-1bb3fb249198",
+                "name": "Oncology Discovery"
+              }
+            ]
+          },
+          "checked_at": "2026-07-11T07:39:52.225400+00:00"
+        },
+        {
+          "check_id": "ce852248-ac24-4371-b62f-32a415eb77c7",
+          "check_name": "ADMIN_USER_EXISTS",
+          "status": "PASS",
+          "detail": "Admin user alice@pharmacorp.com found",
+          "evidence": {
+            "user_id": "3a7d2fc0-9ce4-4009-92bc-b486adca4032",
+            "email": "alice@pharmacorp.com",
+            "is_active": true
+          },
+          "checked_at": "2026-07-11T07:39:52.225400+00:00"
+        },
+        {
+          "check_id": "e717ada7-76f6-4297-ac07-2daf23b1a491",
+          "check_name": "ADMIN_HAS_TENANT_ADMIN_ROLE",
+          "status": "PASS",
+          "detail": "Admin user has TENANT_ADMIN role",
+          "evidence": {
+            "roles": [
+              "TENANT_ADMIN"
+            ]
+          },
+          "checked_at": "2026-07-11T07:39:52.225400+00:00"
+        },
+        {
+          "check_id": "47c0d08d-04ac-4686-8591-a1b5d7109c71",
+          "check_name": "TENANT_ISOLATION_VERIFIED",
+          "status": "PASS",
+          "detail": "All workspaces properly scoped to tenant",
+          "evidence": {
+            "workspace_count": 1,
+            "all_scoped_to_tenant": true
+          },
+          "checked_at": "2026-07-11T07:39:52.225400+00:00"
+        },
+        {
+          "check_id": "9ddadfe0-bec7-4739-a411-0299e603097b",
+          "check_name": "ALL_PROVISIONING_STEPS_COMPLETE",
+          "status": "PASS",
+          "detail": "5 completed, 1 skipped",
+          "evidence": {
+            "total_steps": 6,
+            "completed": 5,
+            "skipped": 1,
+            "failed": 0
+          },
+          "checked_at": "2026-07-11T07:39:52.225400+00:00"
+        },
+        {
+          "check_id": "f04ea234-75b3-4808-a75a-3eba633bcc2a",
+          "check_name": "ONBOARDING_STAGE_ACTIVE",
+          "status": "PASS",
+          "detail": "Onboarding stage is ACTIVE",
+          "evidence": {
+            "stage": "ACTIVE"
+          },
+          "checked_at": "2026-07-11T07:39:52.225400+00:00"
+        }
+      ],
+      "overall_status": "PASS",
+      "issues": [],
+      "generated_at": "2026-07-11T07:39:52.225398+00:00"
+    },
+    {
+      "report_id": "03e2f866-25ea-4af8-85af-cdc152274c05",
+      "tenant_id": "c5e41d54-8827-401c-bd71-157d3191852c",
+      "onboarding_request_id": "caa1848d-0201-4c95-b809-743a6af9301f",
+      "checks": [
+        {
+          "check_id": "2d465de0-a6c9-4fea-856e-a92de664e0eb",
+          "check_name": "TENANT_EXISTS",
+          "status": "PASS",
+          "detail": "Tenant c5e41d54... exists",
+          "evidence": {
+            "tenant_id": "c5e41d54-8827-401c-bd71-157d3191852c",
+            "tenant_name": "BioTech Labs GmbH"
+          },
+          "checked_at": "2026-07-11T07:39:52.225660+00:00"
+        },
+        {
+          "check_id": "18460b77-4572-4a15-9e07-96e9088e1787",
+          "check_name": "TENANT_ACTIVE",
+          "status": "PASS",
+          "detail": "Tenant status is ACTIVE",
+          "evidence": {
+            "status": "ACTIVE"
+          },
+          "checked_at": "2026-07-11T07:39:52.225660+00:00"
+        },
+        {
+          "check_id": "e1291c5a-a627-4c33-8ebd-ddac73887a16",
+          "check_name": "WORKSPACE_CREATED",
+          "status": "PASS",
+          "detail": "1 workspace(s) found",
+          "evidence": {
+            "workspace_count": 1,
+            "workspaces": [
+              {
+                "id": "79d577ae-1b93-4af1-89b5-acf14aa82310",
+                "name": "Drug Repurposing"
+              }
+            ]
+          },
+          "checked_at": "2026-07-11T07:39:52.225660+00:00"
+        },
+        {
+          "check_id": "8c5ecd9c-3eff-4721-9336-93ece77b656b",
+          "check_name": "ADMIN_USER_EXISTS",
+          "status": "PASS",
+          "detail": "Admin user hans@biotech.de found",
+          "evidence": {
+            "user_id": "e7f952b1-b4cf-4500-a778-4693be0fecf8",
+            "email": "hans@biotech.de",
+            "is_active": true
+          },
+          "checked_at": "2026-07-11T07:39:52.225660+00:00"
+        },
+        {
+          "check_id": "7e9b54d8-b6aa-4eff-945d-490376d22eb5",
+          "check_name": "ADMIN_HAS_TENANT_ADMIN_ROLE",
+          "status": "PASS",
+          "detail": "Admin user has TENANT_ADMIN role",
+          "evidence": {
+            "roles": [
+              "TENANT_ADMIN"
+            ]
+          },
+          "checked_at": "2026-07-11T07:39:52.225660+00:00"
+        },
+        {
+          "check_id": "897c98de-45cd-4b38-8fd8-733d02ad66c3",
+          "check_name": "TENANT_ISOLATION_VERIFIED",
+          "status": "PASS",
+          "detail": "All workspaces properly scoped to tenant",
+          "evidence": {
+            "workspace_count": 1,
+            "all_scoped_to_tenant": true
+          },
+          "checked_at": "2026-07-11T07:39:52.225660+00:00"
+        },
+        {
+          "check_id": "83dc78e6-ed93-4d96-a45b-fbd0110e7c63",
+          "check_name": "ALL_PROVISIONING_STEPS_COMPLETE",
+          "status": "PASS",
+          "detail": "5 completed, 1 skipped",
+          "evidence": {
+            "total_steps": 6,
+            "completed": 5,
+            "skipped": 1,
+            "failed": 0
+          },
+          "checked_at": "2026-07-11T07:39:52.225660+00:00"
+        },
+        {
+          "check_id": "1d123203-7824-4b5f-9623-c9fca5f49ae5",
+          "check_name": "ONBOARDING_STAGE_ACTIVE",
+          "status": "PASS",
+          "detail": "Onboarding stage is ACTIVE",
+          "evidence": {
+            "stage": "ACTIVE"
+          },
+          "checked_at": "2026-07-11T07:39:52.225660+00:00"
+        }
+      ],
+      "overall_status": "PASS",
+      "issues": [],
+      "generated_at": "2026-07-11T07:39:52.225658+00:00"
+    },
+    {
+      "report_id": "3e74db1b-7cf6-466b-8e96-50d0b8183c82",
+      "tenant_id": "76114631-bbfc-404a-9264-1c88504d4587",
+      "onboarding_request_id": "b6f46655-9d00-41a5-847e-1c7fe5e93dc3",
+      "checks": [
+        {
+          "check_id": "3cbcdeeb-41bb-41aa-9234-d92881fba3a2",
+          "check_name": "TENANT_EXISTS",
+          "status": "PASS",
+          "detail": "Tenant 76114631... exists",
+          "evidence": {
+            "tenant_id": "76114631-bbfc-404a-9264-1c88504d4587",
+            "tenant_name": "UniResearch Cambridge"
+          },
+          "checked_at": "2026-07-11T07:39:52.225855+00:00"
+        },
+        {
+          "check_id": "fa366953-fae3-4918-bee4-abb81aafd7d4",
+          "check_name": "TENANT_ACTIVE",
+          "status": "PASS",
+          "detail": "Tenant status is ACTIVE",
+          "evidence": {
+            "status": "ACTIVE"
+          },
+          "checked_at": "2026-07-11T07:39:52.225855+00:00"
+        },
+        {
+          "check_id": "a6369cb7-ae3b-4aa1-96e0-6805d22854b0",
+          "check_name": "WORKSPACE_CREATED",
+          "status": "PASS",
+          "detail": "1 workspace(s) found",
+          "evidence": {
+            "workspace_count": 1,
+            "workspaces": [
+              {
+                "id": "29ece6d3-20ba-4df0-83ba-2fe2bd98248a",
+                "name": "Neurodegeneration"
+              }
+            ]
+          },
+          "checked_at": "2026-07-11T07:39:52.225855+00:00"
+        },
+        {
+          "check_id": "1bee3b2d-4e61-4247-b3f7-e62c3d8c0d41",
+          "check_name": "ADMIN_USER_EXISTS",
+          "status": "PASS",
+          "detail": "Admin user sarah@cam.ac.uk found",
+          "evidence": {
+            "user_id": "7f3c3ce4-732c-4d1e-a5cd-a31612e3663d",
+            "email": "sarah@cam.ac.uk",
+            "is_active": true
+          },
+          "checked_at": "2026-07-11T07:39:52.225855+00:00"
+        },
+        {
+          "check_id": "4e1fdf5f-1f34-4f9e-adf0-2dd2f033cbc1",
+          "check_name": "ADMIN_HAS_TENANT_ADMIN_ROLE",
+          "status": "PASS",
+          "detail": "Admin user has TENANT_ADMIN role",
+          "evidence": {
+            "roles": [
+              "TENANT_ADMIN"
+            ]
+          },
+          "checked_at": "2026-07-11T07:39:52.225855+00:00"
+        },
+        {
+          "check_id": "968fbcda-c2d3-40b9-9ddc-0f25893e0c01",
+          "check_name": "TENANT_ISOLATION_VERIFIED",
+          "status": "PASS",
+          "detail": "All workspaces properly scoped to tenant",
+          "evidence": {
+            "workspace_count": 1,
+            "all_scoped_to_tenant": true
+          },
+          "checked_at": "2026-07-11T07:39:52.225855+00:00"
+        },
+        {
+          "check_id": "3ce4d993-8253-48bb-8816-70a5d7418fc5",
+          "check_name": "ALL_PROVISIONING_STEPS_COMPLETE",
+          "status": "PASS",
+          "detail": "5 completed, 1 skipped",
+          "evidence": {
+            "total_steps": 6,
+            "completed": 5,
+            "skipped": 1,
+            "failed": 0
+          },
+          "checked_at": "2026-07-11T07:39:52.225855+00:00"
+        },
+        {
+          "check_id": "a9d5da34-c190-45fd-abe3-36675cd94abe",
+          "check_name": "ONBOARDING_STAGE_ACTIVE",
+          "status": "PASS",
+          "detail": "Onboarding stage is ACTIVE",
+          "evidence": {
+            "stage": "ACTIVE"
+          },
+          "checked_at": "2026-07-11T07:39:52.225855+00:00"
+        }
+      ],
+      "overall_status": "PASS",
+      "issues": [],
+      "generated_at": "2026-07-11T07:39:52.225853+00:00"
+    },
+    {
+      "report_id": "4ba739e0-3321-439f-99a7-3808919cbe7f",
+      "tenant_id": "b07156cc-c93e-43b3-82d2-4e9c9ec867a5",
+      "onboarding_request_id": "d4b39e3b-b5dc-40cb-aff0-71f41256f5af",
+      "checks": [
+        {
+          "check_id": "a8fb6a1f-14ee-4ef6-8545-a030c0983afb",
+          "check_name": "TENANT_EXISTS",
+          "status": "PASS",
+          "detail": "Tenant b07156cc... exists",
+          "evidence": {
+            "tenant_id": "b07156cc-c93e-43b3-82d2-4e9c9ec867a5",
+            "tenant_name": "StartupRx Therapeutics"
+          },
+          "checked_at": "2026-07-11T07:39:52.226149+00:00"
+        },
+        {
+          "check_id": "e2a0220f-bb3c-43f2-bf4c-36053322a20e",
+          "check_name": "TENANT_ACTIVE",
+          "status": "PASS",
+          "detail": "Tenant status is ACTIVE",
+          "evidence": {
+            "status": "ACTIVE"
+          },
+          "checked_at": "2026-07-11T07:39:52.226149+00:00"
+        },
+        {
+          "check_id": "e678609e-93e8-49f9-acd3-26ba93f4fb97",
+          "check_name": "WORKSPACE_CREATED",
+          "status": "PASS",
+          "detail": "1 workspace(s) found",
+          "evidence": {
+            "workspace_count": 1,
+            "workspaces": [
+              {
+                "id": "897dd914-7b92-4be0-8f3f-272fc3750538",
+                "name": "StartupRx Therapeutics Workspace"
+              }
+            ]
+          },
+          "checked_at": "2026-07-11T07:39:52.226149+00:00"
+        },
+        {
+          "check_id": "74e58d38-36e0-4519-af25-f55043a53967",
+          "check_name": "ADMIN_USER_EXISTS",
+          "status": "PASS",
+          "detail": "Admin user ceo@startuprx.com found",
+          "evidence": {
+            "user_id": "2e7e42e0-af94-4586-95e9-09b09b068689",
+            "email": "ceo@startuprx.com",
+            "is_active": true
+          },
+          "checked_at": "2026-07-11T07:39:52.226149+00:00"
+        },
+        {
+          "check_id": "0d0a7c83-e409-435f-b1cd-7570f96a5c69",
+          "check_name": "ADMIN_HAS_TENANT_ADMIN_ROLE",
+          "status": "PASS",
+          "detail": "Admin user has TENANT_ADMIN role",
+          "evidence": {
+            "roles": [
+              "TENANT_ADMIN"
+            ]
+          },
+          "checked_at": "2026-07-11T07:39:52.226149+00:00"
+        },
+        {
+          "check_id": "1d1f7220-97ca-4f9c-866b-1697533e098d",
+          "check_name": "TENANT_ISOLATION_VERIFIED",
+          "status": "PASS",
+          "detail": "All workspaces properly scoped to tenant",
+          "evidence": {
+            "workspace_count": 1,
+            "all_scoped_to_tenant": true
+          },
+          "checked_at": "2026-07-11T07:39:52.226149+00:00"
+        },
+        {
+          "check_id": "7a406058-61f3-4b47-8f74-10c1dcd3f1a2",
+          "check_name": "ALL_PROVISIONING_STEPS_COMPLETE",
+          "status": "PASS",
+          "detail": "5 completed, 1 skipped",
+          "evidence": {
+            "total_steps": 6,
+            "completed": 5,
+            "skipped": 1,
+            "failed": 0
+          },
+          "checked_at": "2026-07-11T07:39:52.226149+00:00"
+        },
+        {
+          "check_id": "464e1ab7-f00e-493a-87b9-ca77bff8101e",
+          "check_name": "ONBOARDING_STAGE_ACTIVE",
+          "status": "PASS",
+          "detail": "Onboarding stage is ACTIVE",
+          "evidence": {
+            "stage": "ACTIVE"
+          },
+          "checked_at": "2026-07-11T07:39:52.226149+00:00"
+        }
+      ],
+      "overall_status": "PASS",
+      "issues": [],
+      "generated_at": "2026-07-11T07:39:52.226147+00:00"
+    }
+  ],
+  "audit_event_count": 5
+}

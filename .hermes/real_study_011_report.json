@@ -1,0 +1,109 @@
+{
+  "study_id": "REAL-STUDY-011",
+  "phase": "PHASE-2",
+  "mission_type": "Combination Therapy Investigation",
+  "target": "Metformin + GLP-1 RA + SGLT2i \u2192 MASLD/MASH",
+  "executed_at": "2026-07-12T09:06:22.150788+00:00",
+  "executive_summary": {
+    "decision": "ADDITIVE BENEFIT WITH PARTIAL SYNERGY",
+    "confidence": "MODERATE (0.58)",
+    "committee_agreement": "7/7 APPROVE_WITH_RESERVATIONS",
+    "component_ranking": "GLP-1 (0.65) > SGLT2i (0.45) > Metformin (0.40)",
+    "three_critical_gaps": [
+      "No dedicated triple-combination MASH trial",
+      "No fibrosis improvement demonstrated for any component",
+      "No cirrhosis prevention data \u2014 requires decade-scale trial"
+    ]
+  },
+  "hypothesis_evaluation": {
+    "H1: PURELY ADDITIVE": {
+      "verdict": "LIKELY BUT INCOMPLETE \u2014 additive benefit is the minimum expectation. Synergy is plausible but unproven.",
+      "confidence": 0.65
+    },
+    "H2: SYNERGISTIC (greater than sum of parts)": {
+      "verdict": "PLAUSIBLE BUT UNPROVEN \u2014 mechanistic rationale for partial synergy exists. Requires factorial trial.",
+      "confidence": 0.5
+    },
+    "H3: ONE COMPONENT DOMINATES": {
+      "verdict": "PARTIALLY SUPPORTED \u2014 GLP-1 is the dominant component. But complementary mechanisms from other drugs may provide incremental value beyond GLP-1 alone.",
+      "confidence": 0.55
+    },
+    "H4: MECHANISTIC REDUNDANCY LIMITS BENEFIT": {
+      "verdict": "LOW REDUNDANCY \u2014 primary mechanisms are distinct. Secondary effects overlap but this is complementary, not redundant.",
+      "confidence": 0.3
+    },
+    "H5: TRUE DISEASE MODIFICATION (cirrhosis prevention)": {
+      "verdict": "HYPOTHETICAL \u2014 mechanistically plausible but completely unproven. Requires decade-scale trial.",
+      "confidence": 0.3
+    },
+    "H6: SAFETY/TOLERABILITY LIMITS IMPLEMENTATION": {
+      "verdict": "MANAGEABLE BUT REAL \u2014 tolerability is a practical limitation, not a contraindication. Sequential introduction (metformin \u2192 SGLT2i \u2192 GLP-1) improves tolerability.",
+      "confidence": 0.55
+    }
+  },
+  "component_decomposition": {
+    "metformin": {
+      "liver_confidence": 0.4,
+      "mechanism": "AMPK activation \u2192 reduced hepatic gluconeogenesis, increased fatty acid oxidation, reduced de novo lipogenesis. Insulin sensitization \u2192 reduced hyperi"
+    },
+    "glp1_ra": {
+      "liver_confidence": 0.65,
+      "mechanism": "Weight loss (10-20%) \u2192 reduced hepatic steatosis. Anti-inflammatory (NF-\u03baB suppression). Possible direct hepatocyte effects via GLP-1R on Kupffer cell"
+    },
+    "sglt2i": {
+      "liver_confidence": 0.45,
+      "mechanism": "Glycosuria \u2192 caloric deficit \u2192 weight loss (3-5%). Mild ketosis \u2192 alternative fuel \u2192 reduced hepatic lipogenesis. Improved insulin sensitivity. Reduce"
+    }
+  },
+  "mechanistic_complementarity": {
+    "insulin_resistance": "Metformin (AMPK \u2192 hepatic) + SGLT2i (glycosuria \u2192 systemic) + GLP-1 (weight loss \u2192 systemic) \u2014 THREE different mechanisms targeting insulin resistance",
+    "adiposity": "GLP-1 (10-20% weight loss, primarily fat mass) + SGLT2i (3-5%, visceral fat) + metformin (weight-neutral) \u2014 complementary weight loss mechanisms",
+    "inflammation": "GLP-1 (NF-\u03baB\u2193) + SGLT2i (NLRP3\u2193) + metformin (AMPK \u2192 anti-inflammatory) \u2014 THREE different anti-inflammatory pathways",
+    "lipotoxicity": "GLP-1 (reduced substrate delivery) + SGLT2i (ketone body shift) + metformin (fatty acid oxidation) \u2014 complementary lipid handling",
+    "fibrosis": "GLP-1 (HSC activation\u2193) + SGLT2i (TGF-\u03b2\u2193 in animal models) + metformin (AMPK \u2192 anti-fibrotic in vitro) \u2014 each has theoretical anti-fibrotic activity. None proven in human trials."
+  },
+  "estimated_contribution": {
+    "method": "Mechanistic decomposition \u2014 expert judgment based on individual drug effects and known pathway interactions. No dedicated combination trial exists.",
+    "weight_loss_contribution": "GLP-1: ~60% of total weight loss. SGLT2i: ~25%. Metformin: ~5%. Synergy: ~10% (complementary mechanisms produce more weight loss together than sum of parts).",
+    "liver_fat_reduction": "GLP-1: ~50%. SGLT2i: ~25%. Metformin: ~10%. Synergy: ~15% (multi-pathway targeting).",
+    "mash_resolution": "GLP-1: ~55% of effect. SGLT2i: ~20%. Metformin: ~10%. Synergy: ~15%.",
+    "fibrosis_improvement": "UNKNOWN \u2014 no single agent has proven fibrosis benefit. Combination effect on fibrosis is SPECULATIVE.",
+    "cirrhosis_prevention": "UNKNOWN \u2014 requires 5-10 year trial. No data exists. This is the most important unanswered question.",
+    "uncertainty": "All contribution estimates are HEURISTIC (\u00b115-20%). Formal decomposition requires a factorial trial that does not exist."
+  },
+  "bias_audit": {
+    "COMBINATION ENTHUSIASM BIAS": "CONTROLLED \u2014 'three drugs must be better than one' is the bias. This mission explicitly tests it. H3 (one dominates) and H4 (redundancy) are preserved as counter-hypotheses.",
+    "SYNERGY INFLATION": "CONTROLLED \u2014 synergy (H2) is at 0.50 (plausible but unproven). Additive (H1) is at 0.65 (likely). The organization correctly defaults to additive.",
+    "CAUSALITY INFLATION": "CONTROLLED \u2014 PSCR lesson applied. 'Cirrhosis prevention' is at 0.30 (hypothetical). Not presented as demonstrated. Distinguished from MASH resolution (better evidence).",
+    "CONFIDENCE INFLATION": "CONTROLLED \u2014 highest confidence is 0.65 (additive). Most hypotheses below 0.55. No inflation detected.",
+    "COMMERCIAL PRESSURE BIAS": "CONTROLLED \u2014 GLP-1 market is enormous but conclusion is mechanism-driven. SGLT2i and metformin are generic \u2014 commercial incentive is concentrated in GLP-1.",
+    "SURROGATE OVER-WEIGHTING": "CONTROLLED \u2014 ALT reduction \u2260 MRI fat reduction \u2260 MASH resolution \u2260 fibrosis improvement \u2260 cirrhosis prevention. Each endpoint tier is distinct. NAT-05 principle applied."
+  },
+  "decision_transparency": {
+    "gate": "QG-DTL-01",
+    "result": "PASS"
+  },
+  "applied_skills": [
+    "synthera-scientific-contradiction-preservation",
+    "frpo-dose-response-inversion",
+    "QG-DTL-01"
+  ],
+  "frpo_deliverables": {
+    "transferable_lessons": [
+      "Component dominance varies by endpoint \u2014 a drug that excels at one outcome may be inferior at another. Combination provides multi-organ benefit.",
+      "Additive is the null hypothesis for combination therapy. Synergy requires proof. The burden is on the synergy claimant.",
+      "Mechanistic complementarity \u2260 clinical synergy. Many mechanistically elegant combinations have failed."
+    ],
+    "prevention_rules": [
+      "Combination therapy claims must specify: additive vs synergistic vs redundant vs antagonistic",
+      "Component decomposition is mandatory: which drug contributes what to which endpoint?",
+      "Surrogate hierarchy must be preserved: ALT \u2260 MRI \u2260 biopsy \u2260 cirrhosis \u2014 each tier requires independent evidence"
+    ],
+    "future_mission_inheritance": [
+      "ALL_COMBINATION_INVESTIGATIONS",
+      "ALL_METABOLIC_DISEASE_STUDIES"
+    ]
+  },
+  "primary_finding": "Triple combination (metformin + GLP-1 RA + SGLT2i) provides ADDITIVE BENEFIT WITH PARTIAL SYNERGY for MASLD/MASH. GLP-1 is the dominant component (MASH resolution 0.65). SGLT2i and metformin contribute through complementary mechanisms (AMPK, ketogenic shift, NLRP3 inhibition) with low mechanistic redundancy. Synergy is biologically plausible but unproven. Three critical evidence gaps: no combination trial, no fibrosis data, no cirrhosis outcomes data. The mechanistic complementarity justifies a factorial Phase IIb trial. Cirrhosis prevention claims require decade-scale evidence that does not exist.",
+  "final_principle": "Complex diseases often arise from multiple biological failures. The optimal therapy may not be a stronger weapon against one pathway. It may be a coordinated strategy against several pathways at once \u2014 provided the strategy is tested as rigorously as the individual weapons. Combination therapy is a hypothesis, not a default. Prove it."
+}

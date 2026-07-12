@@ -1,0 +1,16 @@
+{
+  "HIGH": 8,
+  "MODERATE": 0,
+  "LOW": 0,
+  "SPECULATIVE": 0,
+  "distribution": {
+    "PROS-001": 0.73,
+    "PROS-002": 0.73,
+    "PROS-003": 0.73,
+    "PROS-004": 0.73,
+    "PROS-005": 0.73,
+    "PROS-006": 0.73,
+    "PROS-007": 0.73,
+    "PROS-008": 0.73
+  }
+}

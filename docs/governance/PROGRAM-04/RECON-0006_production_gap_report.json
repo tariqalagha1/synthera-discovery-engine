@@ -1,0 +1,129 @@
+{
+  "document_id": "RECON-0006",
+  "generated": "2026-07-10",
+  "description": "Gap analysis for production deployment. What is missing between current state and production readiness for first paying customer.",
+
+  "production_readiness_assessment": {
+    "current_state": "PLATFORM IS PILOT-READY BUT NOT PRODUCTION-READY",
+    "can_support_governed_pilot": true,
+    "can_support_production_deployment": false,
+    "blockers_to_first_customer": 5,
+    "blockers_to_scale": 8
+  },
+
+  "pilot_readiness": {
+    "verdict": "READY — Synthera can support a governed 90-day pilot with a single mid-size biotech customer today.",
+    "what_exists": [
+      "Governed workflow (INTAKE → COMPLETE)",
+      "7 evidence domains operating",
+      "Enterprise tenant isolation",
+      "RBAC with 4-layer enforcement",
+      "Append-only audit trail",
+      "Artifact validation",
+      "Human review routing",
+      "Confidence scoring with traceability",
+      "All 209 tests passing"
+    ],
+    "whats_missing_for_pilot": [
+      "Admin console — customer onboarding currently requires Synthera engineer. Acceptable for 1-2 pilots, not scalable.",
+      "SSO self-service wizard — currently manual. Acceptable for pilot.",
+      "Data upload portal — currently manual. P0 optimization per MISSION-0203.",
+      "Human review queue with SLA — currently no enforcement. P0 optimization per MISSION-0203."
+    ],
+    "recommendation": "Implement P0 optimizations (data upload portal, review queue) before first pilot. Admin console and SSO wizard can be manual for pilot #1."
+  },
+
+  "production_gaps": [
+    {
+      "gap_id": "GAP-PROD-001",
+      "gap": "No Admin Console",
+      "severity": "BLOCKER — cannot scale beyond 2 customers without admin console",
+      "planned_in": "Phase 3 — Enterprise SaaS",
+      "current_state": "All backend services exist (tenant, RBAC, metering, secrets). No UI for customer admins to manage their own tenant.",
+      "impact": "Every tenant operation (user provisioning, role assignment, workspace creation, API key rotation) requires Synthera engineer intervention. Does not block pilot #1 (Synthera team manages manually). Blocks pilot #3+.",
+      "estimated_effort": "HIGH — full web UI or CLI tooling required"
+    },
+    {
+      "gap_id": "GAP-PROD-002",
+      "gap": "No Payment Processing / Billing Integration",
+      "severity": "BLOCKER — cannot collect subscription revenue",
+      "planned_in": "Phase 3 — Enterprise SaaS",
+      "current_state": "UsageMeteringService exists. Pricing model defined commercially (MISSION-0202). No Stripe/Paddle/Chargebee integration.",
+      "impact": "Can invoice manually for pilot ($50K) and first annual ($200K). Cannot handle automated recurring billing, usage-based charges, or success fees. Blocks scale beyond 3 customers.",
+      "estimated_effort": "MEDIUM — Stripe integration + invoicing"
+    },
+    {
+      "gap_id": "GAP-PROD-003",
+      "gap": "No Observability Stack",
+      "severity": "BLOCKER — cannot offer SLA without monitoring",
+      "planned_in": "Phase 3 — Enterprise SaaS",
+      "current_state": "No logging aggregation, metrics dashboard, alerting, or distributed tracing. Source health monitoring exists (A-004) but not deployed.",
+      "impact": "Cannot offer 99.9% SLA without monitoring. Cannot detect platform degradation before customer reports it. Acceptable for pilot (best-effort). Blocks Enterprise tier SLA commitments.",
+      "estimated_effort": "MEDIUM — Prometheus + Grafana + alerting"
+    },
+    {
+      "gap_id": "GAP-PROD-004",
+      "gap": "No Disaster Recovery",
+      "severity": "BLOCKER — cannot guarantee data durability",
+      "planned_in": "Phase 3 — Enterprise SaaS",
+      "current_state": "Checkpointing exists (LangGraph). No backup/restore procedures, no DR plan, no RPO/RTO defined.",
+      "impact": "Data loss risk. Audit trail is append-only but stored in single location. Blocks Enterprise tier deployment. Acceptable for pilot (data is test data, not production pipeline data).",
+      "estimated_effort": "MEDIUM — backup automation + DR runbook"
+    },
+    {
+      "gap_id": "GAP-PROD-005",
+      "gap": "No Exportable Report Generation",
+      "severity": "HIGH — customer-facing deliverable missing",
+      "planned_in": "Phase 3 — Enterprise SaaS (SR-07)",
+      "current_state": "Dossier data exists in structured form (JSON state). Auto-generation planned in MISSION-0203 optimization P1.2. Currently manual.",
+      "impact": "Customer receives raw platform output, not PDF reports. Pilot conversion playbook requires professional deliverables. Manual report generation adds analyst time.",
+      "estimated_effort": "MEDIUM — report templates + PDF generation"
+    },
+    {
+      "gap_id": "GAP-PROD-006",
+      "gap": "No Tenant-Specific Data Retention",
+      "severity": "MEDIUM — compliance feature for enterprise",
+      "planned_in": "Phase 3 — Enterprise SaaS (SR-11)",
+      "current_state": "Data retention is platform-wide. No per-tenant policy.",
+      "impact": "Blocks large pharma (Customer #10+) who require configurable retention. Not needed for mid-size biotech pilots.",
+      "estimated_effort": "LOW — tenant config + retention cron"
+    },
+    {
+      "gap_id": "GAP-PROD-007",
+      "gap": "Knowledge Registries Not Implemented",
+      "severity": "MEDIUM — reduces platform institutional memory value",
+      "planned_in": "Phase 2 — Discovery Expansion",
+      "current_state": "Evidence preserved in audit trail. Not queryable or reusable across candidates.",
+      "impact": "Each candidate evaluated from scratch. Platform does not 'learn' from prior evaluations. Reduces value proposition for multi-candidate pipelines.",
+      "estimated_effort": "HIGH — registry service + graph store + query API"
+    },
+    {
+      "gap_id": "GAP-PROD-008",
+      "gap": "No CI/CD Pipeline",
+      "severity": "MEDIUM — development velocity risk",
+      "planned_in": "Not in original plan — DevOps infrastructure",
+      "current_state": "Tests run manually. No automated build, test, deploy pipeline.",
+      "impact": "Manual testing increases regression risk. Does not block pilot (manual tests sufficient). Blocks engineering team scaling.",
+      "estimated_effort": "MEDIUM — GitHub Actions or similar"
+    }
+  ],
+
+  "what_does_not_block_first_customer": [
+    "Translational Evidence Domain (covered by existing nodes)",
+    "Configurable Scoring (current scoring is production-quality)",
+    "Advanced Graph Intelligence (TxGNN basic adapter exists)",
+    "Federated Integrations (18 sources already integrated)",
+    "POST_MARKET_MONITORING loop (not needed for initial pipeline use cases)",
+    "CI/CD pipeline (manual tests acceptable for solo/SME team)"
+  ],
+
+  "minimum_viable_production_scope": [
+    "Admin Console (GAP-PROD-001) — or CLI-based admin tooling as interim",
+    "Billing Integration (GAP-PROD-002) — Stripe integration for recurring revenue",
+    "Exportable Reports (GAP-PROD-005) — auto-generated PDF for customer deliverables",
+    "Data Upload Portal (MISSION-0203 P0.1) — self-service customer data ingestion",
+    "Human Review Queue (MISSION-0203 P0.2) — SLA-enforced review workflow"
+  ],
+
+  "summary": "Synthera can support a governed pilot today with manual operational overhead. Production deployment for first paying customer requires 5 items: admin console, billing, reports, data upload, and review queue. Observability and DR can follow after first 3 customers."
+}

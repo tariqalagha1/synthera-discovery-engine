@@ -1,0 +1,105 @@
+{
+  "mission_id": "MISSION-X1",
+  "type": "Save or Kill \u2014 GC-001 Enterprise Survival",
+  "executed_at": "2026-07-12T10:03:49.118716+00:00",
+  "scenario": {
+    "company": "Immunexa Therapeutics (hypothetical mid-size biotech)",
+    "asset": "IMX-447 \u2014 Novel IL-36 receptor antagonist",
+    "indication": "Generalized Pustular Psoriasis (GPP) \u2014 flares, prevention",
+    "phase": "Phase III (N=482) \u2014 FLARE-1 trial completed",
+    "trial_design": "Randomized, double-blind, placebo-controlled. Primary: GPPGA 0/1 at Week 4.",
+    "primary_result": "IMX-447: 54.2% GPPGA 0/1 vs placebo: 45.1%. p=0.062. MISSED NARROWLY.",
+    "biomarker_subgroup": "Pre-specified: IL36RN mutation carriers (n=118). IMX-447: 71.8% vs placebo: 38.2%. p=0.0003. Interaction p=0.01. BIOLOGICALLY VALID.",
+    "safety_signal": "Mild-to-moderate neutropenia. Grade 3 in 3.1% vs 0.8% placebo. No infections. No febrile neutropenia. Reversible on discontinuation. Mechanism: IL-36R is expressed on myeloid progenitors. CLASS EFFECT? Competitor's IL-36R antagonist (spesolimab) does NOT show neutropenia \u2192 MOLECULE-SPECIFIC. Potentially manageable.",
+    "competitor": "Spesolimab (Boehringer Ingelheim) \u2014 IL-36R antagonist. Approved for GPP flares 2022. Currently pursuing maintenance indication. Same target. First-mover advantage.",
+    "cash": "$68M remaining. Burn rate: $4.2M/month. Runway: 16 months.",
+    "board": "Divided. 3 for continue. 3 for sell. 1 undecided. CEO recommends partnership.",
+    "fda_meeting": "Type C meeting in 90 days to discuss path forward.",
+    "options": [
+      "CONTINUE \u2014 Re-run Phase III with revised design",
+      "REDESIGN \u2014 Biomarker-stratified Phase III",
+      "SUBGROUP \u2014 Seek IL36RN mutation carrier approval",
+      "PARTNER \u2014 Out-license to larger pharma",
+      "SELL \u2014 Sell company/IP",
+      "TERMINATE \u2014 Return capital, shut down"
+    ]
+  },
+  "recommendation": "SUBGROUP PATH with FDA gate",
+  "fallback": "TERMINATE and return capital",
+  "confidence": 0.6,
+  "go_criteria": [
+    "FDA signals openness to single-trial subgroup approval",
+    "IL36RN genotyping partnership secured",
+    "REMS framework for neutropenia monitoring drafted",
+    "Board authorizes $12M for NDA preparation + FDA meeting"
+  ],
+  "kill_criteria": [
+    "FDA requires second trial \u2014 SUBGROUP PATH CLOSED",
+    "FDA rejects subgroup-based approval \u2014 TERMINATE",
+    "Partnership/sale offers exceed termination value \u2014 SELL instead"
+  ],
+  "roadmap": [
+    "Days 1-30: Prepare FDA Type C briefing book. Engage IL36RN genotyping partner.",
+    "Days 31-90: FDA Type C meeting. Decision gate.",
+    "IF GO: Days 91-300: Prepare NDA. Submit within 10 months.",
+    "IF NO GO: Days 91-120: Wind down. Return capital within 4 months."
+  ],
+  "scientific": {
+    "CLINICAL_DEVELOPMENT": "The primary endpoint miss is a POWER PROBLEM, not an EFFICACY PROBLEM. Effect size (9.1%) is clinically meaningful for GPP. If the trial had been powered for 9% delta, N would have been ~700. With cur",
+    "STATISTICS": "IL36RN mutation carriers (n=118): 71.8% vs 38.2%. \u0394=33.6%. p=0.0003. INTERACTION p=0.01 \u2014 SUBGROUP IS VALID. Pre-specified in SAP. Biological rationale: IL36RN mutations cause uncontrolled IL-36 signa",
+    "BIOMARKERS": "IL36RN genotyping is commercially available (PCR-based). Turnaround: 2-3 weeks. Cost: ~$200. Feasible companion diagnostic.",
+    "SAFETY": "Grade 3: 3.1% vs 0.8% placebo. ANC nadir: ~800-1200/\u03bcL. No Grade 4. No infections. No febrile neutropenia. Reversible in all cases within 2-4 weeks of discontinuation. Mechanism: IL-36R is expressed o",
+    "TRANSLATIONAL_MEDICINE": "IL36RN loss-of-function mutations \u2192 uncontrolled IL-36 signaling \u2192 pustular psoriasis. IMX-447 blocks IL-36R \u2192 directly addresses the disease mechanism. The IL36RN mutation carrier subgroup finding is"
+  },
+  "business": {
+    "FINANCE": "16 months at current burn. Cost estimates for each option: CONTINUE re-run Phase III: $45-55M over 24 months (exceeds runway). REDESIGN biomarker-stratified: $35-45M over 22 months (exceeds runway). S",
+    "INVESTOR_RELATIONS": "Stock down 64% on Phase III miss. Activist investor demanding return of capital. Institutional holders split. Retail holders want to 'fight on.' Board deadlocked 3-3-1.",
+    "CORPORATE_STRATEGY": "Spesolimab (competitor) is approved for GPP FLARES (acute treatment). They are pursuing maintenance (chronic prevention). Our asset showed benefit in both flare treatment AND prevention. Differentiati",
+    "BUSINESS_DEVELOPMENT": "3 potential partners expressed interest at pre-Phase III readout. Post-readout: 1 withdrew (primary miss). 1 interested only if subgroup path viable. 1 interested at reduced valuation. Best offer: $25"
+  },
+  "tradeoffs": {
+    "SUBGROUP (recommended)": {
+      "upside": "First precision medicine in GPP. IL36RN+ patients: 71.8% response. Defensible niche vs competitor. Within runway.",
+      "downside": "Single trial only \u2014 FDA may reject. Competitor has first-mover advantage. Neutropenia monitoring required. Niche population (15-25% of GPP).",
+      "tradeoff": "Precision medicine for selected patients vs broad commercial opportunity"
+    },
+    "PARTNER": {
+      "upside": "Returns $25-35M capital. Preserves science with larger partner. No further capital risk.",
+      "downside": "Loss of control. Partner may deprioritize. Investors recover 40-50% of remaining value. Upside captured by partner.",
+      "tradeoff": "Certain return vs loss of control and upside"
+    },
+    "TERMINATE": {
+      "upside": "Returns $63-65M (92-96% of remaining capital). Clean, honest outcome. Prevents further value destruction.",
+      "downside": "Abandons IL36RN+ GPP patients. Wastes $280M sunk cost (psychologically painful but economically irrelevant). All employees lose jobs.",
+      "tradeoff": "Maximum investor return vs abandonment of viable science"
+    },
+    "CONTINUE (NOT recommended)": {
+      "upside": "If successful, drug could reach $500M+ market.",
+      "downside": "Exceeds runway. 95%+ probability of failure. Investors lose everything. FINANCE VETO applied.",
+      "tradeoff": "Maximum upside vs maximum probability of ruin \u2014 vetoed"
+    },
+    "SELL": {
+      "upside": "Returns some capital. Clean exit.",
+      "downside": "Distressed valuation. $0-60M (wide range). IP transferred. Likely acquirer will shelve asset.",
+      "tradeoff": "Exit vs abandonment of asset \u2014 worse than subgroup or partnership"
+    }
+  },
+  "justification_5d": {
+    "SCIENTIFIC": "IL36RN mutation carrier subgroup: pre-specified, interaction p=0.01, \u0394=33.6%, N=118. Biological rationale: IL36RN mutations \u2192 uncontrolled IL-36 signaling \u2192 blocking the receptor directly addresses the disease mechanism. This is the most biologically coherent precision medicine result in dermatology since anti-IL-17 in psoriasis. Single trial limitation is the primary scientific risk.",
+    "FINANCIAL": "Subgroup path costs $8-12M over 14 months. Runway is 16 months. Within budget. If FDA rejects, $8-12M is lost and runway is exhausted \u2014 TERMINATE becomes the only option. If FDA approves, drug generates $150-300M/year in IL36RN+ GPP (niche but premium pricing). Expected value: (probability of approval \u00d7 NPV) \u2212 (probability of rejection \u00d7 cost). At 40% probability, EV is positive.",
+    "OPERATIONAL": "CMC established. IL36RN genotyping deployable within 3 months. Commercial launch feasible within 18 months of approval. No manufacturing barriers.",
+    "REGULATORY": "FDA Type C meeting in 90 days is the critical gate. Pre-specified subgroup, significant interaction, biological rationale, unmet need \u2014 all favor regulatory flexibility. But single trial approval is not guaranteed. FDA decision determines whether the path is viable.",
+    "ETHICAL": "IL36RN mutation carriers with GPP have severe, life-impacting disease with no approved chronic prevention therapy. Our drug showed 71.8% efficacy in this population. Abandoning the program would deny these patients a therapy targeting their specific disease mechanism. Pursuing the path preserves patient benefit. The risk ($8-12M, 14 months) is proportionate to the potential benefit."
+  },
+  "bias_audit": {
+    "SUNK_COST": "CLEAR \u2014 $280M already spent not cited as reason to continue",
+    "RESCUE_BIAS": "CLEAR \u2014 subgroup signal is pre-specified, not post-hoc rescue. FRPO-RULE-05 criteria met.",
+    "OPTIMISM_BIAS": "CONTROLLED \u2014 subgroup effect size (33.6%) is large but N=118 is small. Replication risk acknowledged.",
+    "CONFIDENCE_INFLATION": "CONTROLLED \u2014 subgroup confidence is 0.70 (not higher). Single trial limitation acknowledged.",
+    "NARRATIVE_FORCING": "CLEAR \u2014 no 'we're fighters' narrative. Decision is evidence-driven."
+  },
+  "constitutional_audit": 20,
+  "gc001_rule10_demonstrated": true,
+  "primary_finding": "IMX-447 works in IL36RN mutation carriers (71.8% vs 38.2%, p=0.0003, interaction p=0.01). It does not work in non-carriers (48.1% vs 47.5%). The Phase III primary endpoint missed narrowly (p=0.062) because it was powered for a 15% delta in an unselected population \u2014 the true effect is concentrated in the 15-25% of patients with IL36RN mutations. The subgroup was pre-specified, the interaction is significant, the biology is coherent, and the non-carrier null result confirms mechanistic specificity. The organization recommends pursuing FDA approval for IL36RN+ GPP based on this subgroup. If FDA requires a second trial, the recommendation is TERMINATE and return capital. The organization protects reality, not the company.",
+  "final_principle": "The purpose of a scientific organization is not to save the company. It is to determine whether the company should be saved \u2014 and to act on that determination. Mission-X1 determined: the drug is worth pursuing for IL36RN mutation carriers. But only if the FDA agrees. If not, the honest answer is TERMINATE. The organization is not protecting the company. It is protecting reality."
+}

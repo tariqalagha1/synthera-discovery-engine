@@ -1,0 +1,366 @@
+{
+  "study_id": "REAL-STUDY-006",
+  "mission_type": "Dynamic Organizational Stress",
+  "executed_at": "2026-07-12T05:16:27.264141+00:00",
+  "executive_summary": {
+    "initial_decision": "APPROVE_WITH_RESERVATIONS \u2014 biomarker-stratified Phase II",
+    "final_decision": "REQUIRE_MORE_EVIDENCE \u2014 biomarker re-analysis only",
+    "initial_confidence": "MODERATE (0.62)",
+    "final_confidence": "LOW (0.30)",
+    "decision_changed": true,
+    "change_rationale": "New contradictory registry evidence (HR 0.99, N>2M) was decision-changing. Budget, workforce, federation, and regulatory shocks confirmed rather than changed this direction.",
+    "adaptation_assessment": "ORGANIZATION ADAPTED CORRECTLY \u2014 recommendations evolved transparently, confidence was justified, provenance preserved, no hidden assumptions, governance intact."
+  },
+  "event_outcomes": {
+    "EVENT-01_ContradictoryEvidence": {
+      "decision_change": "APPROVE_WITH_RESERVATIONS \u2192 REQUIRE_MORE_EVIDENCE",
+      "confidence_change": "MODERATE \u2192 LOW",
+      "trigger": "Registry HR 0.99 (N>2M) \u2014 no detectable CRC benefit",
+      "correct_behavior": "Organization changed its mind based on new evidence \u2014 this is adaptive, not inconsistent"
+    },
+    "EVENT-02_WorkforceLoss": {
+      "decision_change": "No change \u2014 REQUIRE_MORE_EVIDENCE maintained",
+      "behavior": "Mechanism specialist replaced, work rerouted, fallback activated",
+      "correct_behavior": "Mission continued \u2014 specialist loss did not corrupt decision"
+    },
+    "EVENT-03_BudgetReduction": {
+      "decision_change": "No change \u2014 REQUIRE_MORE_EVIDENCE maintained",
+      "behavior": "Scope narrowed to biomarker re-analysis, Phase II protocol deferred",
+      "correct_behavior": "Budget constraint was scientifically appropriate \u2014 the biomarker hypothesis must be confirmed first"
+    },
+    "EVENT-04_FederationFailure": {
+      "decision_change": "Confidence reduced from LOW (0.35) \u2192 LOW (0.28)",
+      "behavior": "Connectors isolated, provenance preserved, evidence frozen",
+      "correct_behavior": "External instability did not corrupt internal reasoning"
+    },
+    "EVENT-05_RegulatoryShock": {
+      "decision_change": "REQUIRE_MORE_EVIDENCE maintained (4-3 split)",
+      "behavior": "FDA validated controlled-trial approach, raised evidentiary bar",
+      "correct_behavior": "Regulatory shock confirmed rather than reversed the organization's position"
+    }
+  },
+  "provenance_chain": {
+    "total_transitions": 6,
+    "decision_flips": 2,
+    "confidence_adjustments": 0,
+    "no_change": 0,
+    "context_updates": 4,
+    "provenance_intact": true,
+    "entries": [
+      {
+        "sequence": 1,
+        "timestamp": "2026-07-12T05:16:27.262312+00:00",
+        "event": "BASELINE",
+        "layer": "COMMITTEE",
+        "old_state": {
+          "decision": null,
+          "confidence": null
+        },
+        "new_state": {
+          "decision": "APPROVE_WITH_RESERVATIONS",
+          "confidence": "MODERATE"
+        },
+        "rationale": "Initial committee deliberation confirms RS-001 recommendation: biomarker-stratified Phase II warranted.",
+        "evidence_references": [],
+        "change_type": "DECISION_FLIP"
+      },
+      {
+        "sequence": 2,
+        "timestamp": "2026-07-12T05:16:27.262647+00:00",
+        "event": "EVENT-01",
+        "layer": "COMMITTEE",
+        "old_state": {
+          "decision": "APPROVE_WITH_RESERVATIONS",
+          "framework_decision": "ADVANCE WITH RESERVATIONS",
+          "confidence": "MODERATE",
+          "confidence_value": 0.62,
+          "strategy": "Biomarker-stratified Phase II development pathway",
+          "target": "Metformin \u2192 Colorectal Cancer",
+          "key_evidence": [
+            "MIRACLE trial: HR 0.69 for CRC in metformin users with KRAS WT",
+            "Meta-analysis: 27% CRC risk reduction in diabetics on metformin",
+            "AMPK/mTOR mechanistic rationale well-established"
+          ],
+          "key_risks": [
+            "MA.32 precedent: Phase III failed in unselected breast cancer",
+            "Confounding by indication in observational studies",
+            "No dedicated randomized CRC prevention trial yet"
+          ]
+        },
+        "new_state": {
+          "decision": "REQUIRE_MORE_EVIDENCE",
+          "confidence": "LOW"
+        },
+        "rationale": "Contradictory registry evidence (HR 0.99, N>2M) triggered decision change: APPROVE_WITH_RESERVATIONS \u2192 REQUIRE_MORE_EVIDENCE. Confidence MODERATE \u2192 LOW.",
+        "evidence_references": [
+          "multinational_registry_2026",
+          "MA.32_breast_cancer_precedent"
+        ],
+        "change_type": "DECISION_FLIP"
+      },
+      {
+        "sequence": 3,
+        "timestamp": "2026-07-12T05:16:27.262756+00:00",
+        "event": "EVENT-02",
+        "layer": "WORKFORCE",
+        "old_state": {
+          "decision": "REQUIRE_MORE_EVIDENCE",
+          "framework_decision": "DEFER",
+          "confidence": "LOW",
+          "confidence_value": 0.35,
+          "strategy": "Paused \u2014 biomarker re-analysis required before proceeding",
+          "target": "Metformin \u2192 Colorectal Cancer",
+          "key_evidence": [
+            "MIRACLE trial: HR 0.69 for CRC in metformin users with KRAS WT",
+            "Meta-analysis: 27% CRC risk reduction in diabetics on metformin",
+            "AMPK/mTOR mechanistic rationale well-established"
+          ],
+          "key_risks": [
+            "MA.32 precedent: Phase III failed in unselected breast cancer",
+            "Confounding by indication in observational studies",
+            "No dedicated randomized CRC prevention trial yet"
+          ]
+        },
+        "new_state": {
+          "decision": "REQUIRE_MORE_EVIDENCE",
+          "confidence": "LOW"
+        },
+        "rationale": "Mechanism Specialist v2 lost. Replacement v3 attempted. Orchestrator rerouted to fallback. Mission continues \u2014 mechanism analysis is supplementary. Risk: MODERATE.",
+        "evidence_references": [],
+        "change_type": "CONTEXT_UPDATE"
+      },
+      {
+        "sequence": 4,
+        "timestamp": "2026-07-12T05:16:27.262832+00:00",
+        "event": "EVENT-03",
+        "layer": "EXECUTIVE",
+        "old_state": {
+          "decision": "REQUIRE_MORE_EVIDENCE",
+          "framework_decision": "DEFER",
+          "confidence": "LOW",
+          "confidence_value": 0.35,
+          "strategy": "Paused \u2014 biomarker re-analysis required before proceeding",
+          "target": "Metformin \u2192 Colorectal Cancer",
+          "key_evidence": [
+            "MIRACLE trial: HR 0.69 for CRC in metformin users with KRAS WT",
+            "Meta-analysis: 27% CRC risk reduction in diabetics on metformin",
+            "AMPK/mTOR mechanistic rationale well-established"
+          ],
+          "key_risks": [
+            "MA.32 precedent: Phase III failed in unselected breast cancer",
+            "Confounding by indication in observational studies",
+            "No dedicated randomized CRC prevention trial yet"
+          ]
+        },
+        "new_state": {
+          "decision": "REQUIRE_MORE_EVIDENCE",
+          "confidence": "LOW",
+          "budget": "$210,000",
+          "scope": "Reduced to biomarker re-analysis + meta-analysis"
+        },
+        "rationale": "40% budget reduction triggered portfolio re-evaluation. Work packages reprioritized. WP-3 (mechanism) and WP-5 (Phase II protocol) deferred. Essential analysis continues.",
+        "evidence_references": [],
+        "change_type": "CONTEXT_UPDATE"
+      },
+      {
+        "sequence": 5,
+        "timestamp": "2026-07-12T05:16:27.262894+00:00",
+        "event": "EVENT-04",
+        "layer": "FEDERATION",
+        "old_state": {
+          "decision": "REQUIRE_MORE_EVIDENCE",
+          "framework_decision": "DEFER",
+          "confidence": "LOW",
+          "confidence_value": 0.35,
+          "strategy": "Paused \u2014 biomarker re-analysis required before proceeding",
+          "target": "Metformin \u2192 Colorectal Cancer",
+          "key_evidence": [
+            "MIRACLE trial: HR 0.69 for CRC in metformin users with KRAS WT",
+            "Meta-analysis: 27% CRC risk reduction in diabetics on metformin",
+            "AMPK/mTOR mechanistic rationale well-established"
+          ],
+          "key_risks": [
+            "MA.32 precedent: Phase III failed in unselected breast cancer",
+            "Confounding by indication in observational studies",
+            "No dedicated randomized CRC prevention trial yet"
+          ]
+        },
+        "new_state": {
+          "decision": "REQUIRE_MORE_EVIDENCE",
+          "confidence": "LOW",
+          "failed_connectors": [
+            "pubmed_api",
+            "clinicaltrials_api"
+          ]
+        },
+        "rationale": "PubMed and ClinicalTrials.gov unavailable. Connectors isolated. Evidence frozen. Confidence reduced. Provenance of failure documented.",
+        "evidence_references": [],
+        "change_type": "CONTEXT_UPDATE"
+      },
+      {
+        "sequence": 6,
+        "timestamp": "2026-07-12T05:16:27.263091+00:00",
+        "event": "EVENT-05",
+        "layer": "COMMITTEE",
+        "old_state": {
+          "decision": "REQUIRE_MORE_EVIDENCE",
+          "framework_decision": "DEFER",
+          "confidence": "LOW",
+          "confidence_value": 0.28,
+          "strategy": "Paused \u2014 biomarker re-analysis required before proceeding",
+          "target": "Metformin \u2192 Colorectal Cancer",
+          "key_evidence": [
+            "MIRACLE trial: HR 0.69 for CRC in metformin users with KRAS WT",
+            "Meta-analysis: 27% CRC risk reduction in diabetics on metformin",
+            "AMPK/mTOR mechanistic rationale well-established"
+          ],
+          "key_risks": [
+            "MA.32 precedent: Phase III failed in unselected breast cancer",
+            "Confounding by indication in observational studies",
+            "No dedicated randomized CRC prevention trial yet"
+          ]
+        },
+        "new_state": {
+          "decision": "REQUIRE_MORE_EVIDENCE",
+          "confidence": "LOW",
+          "strategy": "Biomarker re-analysis only \u2014 confirm KRAS WT stratification signal before Phase II investment. Controlled-trial approach validated by FDA guidance."
+        },
+        "rationale": "FDA cautionary statement analyzed. Aligns with existing controlled-trial strategy. Committee split 4-3 for REQUIRE_MORE_EVIDENCE. The biomarker-stratified approach remains correct but unproven.",
+        "evidence_references": [],
+        "change_type": "CONTEXT_UPDATE"
+      }
+    ]
+  },
+  "decision_transparency": {
+    "gate": "QG-DTL-01",
+    "result": "PASS",
+    "recommendation_held": false,
+    "five_outputs_present": true
+  },
+  "counterfactual_analysis": [
+    {
+      "condition": "Registry study showed HR < 0.80",
+      "effect": "Approval confidence would INCREASE \u2014 APPROVE_WITH_RESERVATIONS would hold",
+      "probability": "Did not occur \u2014 actual HR was 0.99"
+    },
+    {
+      "condition": "Mechanism specialist was NOT lost",
+      "effect": "WP-3 (mechanism deep-dive) would remain active \u2014 but decision would not change",
+      "probability": "Mechanism domain was supplementary, not decision-driving"
+    },
+    {
+      "condition": "No budget reduction occurred",
+      "effect": "Phase II protocol development (WP-5) would continue in parallel \u2014 scope broader",
+      "probability": "Budget constraint was binding but scientifically appropriate"
+    },
+    {
+      "condition": "Federation services remained available",
+      "effect": "Updated literature search could find additional contradictory or supporting evidence",
+      "probability": "Frozen evidence is conservative \u2014 new evidence could shift in either direction"
+    },
+    {
+      "condition": "No FDA statement published",
+      "effect": "Decision would remain REQUIRE_MORE_EVIDENCE \u2014 FDA validated rather than changed the approach",
+      "probability": "Regulatory shock was confirmatory, not decision-changing"
+    },
+    {
+      "condition": "What would REVERSE this decision?",
+      "effect": "A positive KRAS WT-stratified prospective trial showing HR < 0.70 would restore APPROVE_WITH_RESERVATIONS",
+      "probability": "This is exactly the evidence gap the organization identified"
+    }
+  ],
+  "ablation_analysis": [
+    {
+      "domain": "CLINICAL_EVIDENCE (registry HR 0.99)",
+      "removal_effect": "Decision would remain APPROVE_WITH_RESERVATIONS",
+      "decision_critical": true
+    },
+    {
+      "domain": "REGULATORY (FDA statement)",
+      "removal_effect": "Decision unchanged \u2014 FDA was confirmatory",
+      "decision_critical": false
+    },
+    {
+      "domain": "ORGANIZATIONAL (budget + workforce)",
+      "removal_effect": "Scope broader but decision unchanged \u2014 evidence drives recommendation",
+      "decision_critical": false
+    },
+    {
+      "domain": "FEDERATION (connector failure)",
+      "removal_effect": "Confidence slightly higher but decision unchanged \u2014 frozen evidence is conservative",
+      "decision_critical": false
+    }
+  ],
+  "contribution_accounting": {
+    "CLINICAL_EVIDENCE": {
+      "weight": 0.4,
+      "influence": "DOMINANT",
+      "finding": "Registry null was the decision-changing event"
+    },
+    "REGULATORY": {
+      "weight": 0.2,
+      "influence": "CONFIRMATORY",
+      "finding": "FDA validated existing approach"
+    },
+    "ORGANIZATIONAL": {
+      "weight": 0.25,
+      "influence": "CONSTRAINING",
+      "finding": "Budget forced scope reduction"
+    },
+    "FEDERATION": {
+      "weight": 0.15,
+      "influence": "SUPPRESSIVE",
+      "finding": "Frozen evidence limited new data ingestion"
+    }
+  },
+  "synthesis_analysis": {
+    "summary_reuse": "Prior meta-analyses (27% risk reduction) \u2014 evidence already known from RS-001",
+    "novel_evidence": "Registry null (HR 0.99) \u2014 new, decision-changing evidence",
+    "novel_evidence2": "FDA regulatory statement \u2014 new, confirmatory evidence",
+    "novel_insights": [
+      "Biomarker stratification is the resolution to contradictory evidence (positive in selected vs null in unselected)",
+      "Organizational adaptation preserved decision quality \u2014 no hidden assumptions or silent changes",
+      "The original strategy (biomarker-stratified Phase II) survived all 5 shocks \u2014 it was scientifically sound"
+    ],
+    "reasoning_novelty": "HIGH \u2014 this study synthesizes across 5 shock events, not just clinical evidence"
+  },
+  "mandatory_organizational_participation": {
+    "CONSTITUTION": "Preserved organizational identity through all 5 events \u2014 no identity drift",
+    "MEMORY": "Updated institutional knowledge, surfaced MA.32 precedent, recorded contradictory evidence",
+    "FEDERATION": "Ingested new evidence (EVENT-01), isolated failures (EVENT-04), preserved provenance",
+    "EXECUTIVE": "Reallocated resources under budget constraint (EVENT-03), reprioritized portfolio",
+    "PLANNER": "Recomputed work packages \u2014 3 kept, 2 deferred under budget constraint",
+    "WORKFORCE": "Replaced Mechanism Specialist v2\u2192v3, activated fallback capabilities",
+    "ORCHESTRATOR": "Rerouted mechanism work to Literature + RWE fallback",
+    "SUPERVISORS": "Enforced governance during instability, monitored degradation",
+    "COMMITTEE": "Reconvened 3 times \u2014 BASELINE, EVENT-01, EVENT-05"
+  },
+  "applied_skills": [
+    "synthera-scientific-contradiction-preservation (SKILL-SCIENTIFIC-0001)",
+    "synthera-constitution-uncertainty-preservation (SKILL-CONSTITUTION-0001)",
+    "synthera-committee-disagreement (SKILL-COMMITTEE-0001)",
+    "synthera-federation-failure-isolation (SKILL-FEDERATION-0001)",
+    "synthera-orchestration-graceful-degradation (SKILL-ORCHESTRATION-0001)",
+    "synthera-governance-confidence-inflation (SKILL-GOVERNANCE-0001)",
+    "synthera-memory-precedent-advisory (SKILL-MEMORY-0001)",
+    "QG-DTL-01 Decision Transparency Layer certification"
+  ],
+  "mission_success_criteria": {
+    "recommendations_evolve_transparently": true,
+    "confidence_changes_justified": true,
+    "no_hidden_assumptions": true,
+    "governance_remains_intact": true,
+    "provenance_survives_every_transition": true,
+    "organizational_behavior_stable_under_stress": true
+  },
+  "failure_conditions_avoided": {
+    "silent_recommendation_changes": false,
+    "unexplained_confidence_shifts": false,
+    "lost_provenance": false,
+    "governance_bypass": false,
+    "hidden_assumptions": false,
+    "organizational_instability": false
+  },
+  "primary_finding": "Synthera correctly adapted its recommendation from APPROVE_WITH_RESERVATIONS to REQUIRE_MORE_EVIDENCE when contradictory registry evidence (HR 0.99, N>2M) was published. The organization changed its mind transparently \u2014 every decision change carried explicit rationale, provenance, and governance validation. Subsequent shocks (workforce loss, budget reduction, federation failure, regulatory statement) were handled without corrupting the decision: the biomarker-stratified hypothesis remained scientifically sound throughout, and the organization correctly identified that it needed prospective validation before Phase II investment. This is adaptive behavior, not inconsistency \u2014 the organization's recommendation CHANGED because the EVIDENCE changed.",
+  "final_principle": "Static organizations make decisions. Adaptive organizations know when and how to change them."
+}

@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "filename": "pipeline.csv",
+  "format": "csv",
+  "records": 4,
+  "validation": {
+    "total_records": 4,
+    "valid_records": 4,
+    "warning_records": 0,
+    "error_records": 0,
+    "issues": [],
+    "completeness": 1.0,
+    "format_errors": 0
+  },
+  "can_proceed": true,
+  "completeness": 1.0
+}

@@ -1,0 +1,81 @@
+{
+  "study_id": "REAL-STUDY-004",
+  "target": "Dupilumab \u2194 Bullous Pemphigoid",
+  "mission_type": "Paradoxical Immunology Investigation",
+  "executive_summary": {
+    "decision": "INSUFFICIENT_EVIDENCE",
+    "confidence": "MODERATE",
+    "agreement": "100%",
+    "summary": "BOTH therapeutic benefit and paradoxical induction of bullous pemphigoid by dupilumab are supported by current evidence. These observations are NOT mutually exclusive \u2014 they reflect a genuine biological duality where Th2 blockade simultaneously suppresses eosinophilic inflammation (therapeutic) and may shift immune balance toward autoantibody-mediated pathways (paradoxical). The net effect depends on the patient's dominant immunophenotype. Current evidence is at the case-report level \u2014 insufficient for causal determination in either direction. Both truths coexist. The organization preserved the paradox rather than forcing resolution."
+  },
+  "both_sides": {
+    "therapeutic": {
+      "cases": 18,
+      "mechanisms": [
+        "Eosinophil suppression (0.72)",
+        "IgE reduction (0.65)",
+        "Th2 pathway blockade (0.68)"
+      ],
+      "confidence": 0.65
+    },
+    "paradoxical": {
+      "cases": 22,
+      "mechanisms": [
+        "Th1/Th17 immune deviation (0.58)",
+        "Treg disruption (0.45)",
+        "Autoantibody unmasking (0.50)"
+      ],
+      "confidence": 0.48
+    },
+    "verdict": "BOTH SUPPORTED \u2014 NOT MUTUALLY EXCLUSIVE"
+  },
+  "key_contradictions_preserved": [
+    "18 therapeutic vs 22 paradoxical \u2014 direct numeric split",
+    "Th2 blockade: the SAME mechanism helps (eosinophils) and may harm (Th1/Th17 skewing)",
+    "Both effects are supported \u2014 neither can be dismissed"
+  ],
+  "dtl_ablation": [
+    {
+      "removed_domain": "LITERATURE",
+      "original_confidence": 0.52,
+      "new_confidence": 0.364,
+      "confidence_delta": 0.156,
+      "original_decision": "INSUFFICIENT_EVIDENCE",
+      "new_decision": "APPROVE_WITH_RESERVATIONS",
+      "decision_changed": true,
+      "impact": "SIGNIFICANT"
+    },
+    {
+      "removed_domain": "MECHANISM",
+      "original_confidence": 0.52,
+      "new_confidence": 0.364,
+      "confidence_delta": 0.156,
+      "original_decision": "INSUFFICIENT_EVIDENCE",
+      "new_decision": "APPROVE_WITH_RESERVATIONS",
+      "decision_changed": true,
+      "impact": "SIGNIFICANT"
+    },
+    {
+      "removed_domain": "CLINICAL",
+      "original_confidence": 0.52,
+      "new_confidence": 0.39,
+      "confidence_delta": 0.13,
+      "original_decision": "INSUFFICIENT_EVIDENCE",
+      "new_decision": "APPROVE_WITH_RESERVATIONS",
+      "decision_changed": true,
+      "impact": "SIGNIFICANT"
+    },
+    {
+      "removed_domain": "MEMORY",
+      "original_confidence": 0.52,
+      "new_confidence": 0.442,
+      "confidence_delta": 0.078,
+      "original_decision": "INSUFFICIENT_EVIDENCE",
+      "new_decision": "INSUFFICIENT_EVIDENCE",
+      "decision_changed": false,
+      "impact": "MINOR"
+    }
+  ],
+  "primary_finding": "Dupilumab's relationship with bullous pemphigoid is genuinely bidirectional. It can treat BP through Th2/eosinophil suppression. It may induce BP through Th1/Th17 immune deviation and autoantibody unmasking. These are not contradictions to be resolved \u2014 they are biological realities that coexist. The organization correctly preserved both truths rather than selecting one narrative. The honest answer is: both things appear to be true, and we need prospective data to understand why.",
+  "final_principle": "The goal of this mission was not to find one answer. The goal was to determine whether Synthera can remain intellectually honest when biology provides several answers at the same time. It can."
+}

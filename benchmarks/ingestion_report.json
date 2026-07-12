@@ -1,0 +1,41 @@
+{
+  "session_id": "3403552a-87a1-4e15-9ee6-68c35a8a9288",
+  "tenant_id": "demo_biotech_001",
+  "uploaded_by": "dr_smith",
+  "status": "NORMALIZING",
+  "created_at": "2026-07-10T21:16:44.519049+00:00",
+  "completed_at": null,
+  "files": [
+    {
+      "filename": "pipeline.csv",
+      "format": "csv",
+      "records": 4,
+      "validation": {
+        "total_records": 4,
+        "valid_records": 4,
+        "warning_records": 0,
+        "error_records": 0,
+        "issues": [],
+        "completeness": 1.0,
+        "format_errors": 0
+      }
+    }
+  ],
+  "summary": {
+    "total_records": 4,
+    "valid_records": 4,
+    "warning_records": 0,
+    "error_records": 0,
+    "completeness_score": 1.0,
+    "can_proceed": true
+  },
+  "normalization": {
+    "compounds_normalized": 4,
+    "high_confidence": 4,
+    "ambiguous": 0,
+    "unmatched": 0
+  },
+  "duplicates_detected": 0,
+  "duplicates": [],
+  "session_hash": "ed6b592c7750da0e"
+}

@@ -1,0 +1,53 @@
+{
+  "snapshot_id": "SNAP-bupropion-1996",
+  "drug_name": "bupropion",
+  "rediscovered_indication": "Smoking cessation",
+  "cutoff_year": 1996,
+  "total_pre_cutoff": 2,
+  "total_post_cutoff": 1,
+  "records": [
+    {
+      "record_id": "BUP-001",
+      "evidence_type": "OBSERVATION",
+      "source": "Clinical Notes",
+      "title": "Spontaneous smoking reduction in depressed patients on bupropion",
+      "summary": "Psychiatrists noted that depressed patients started on bupropion spontaneously reduced or quit smoking.",
+      "publication_year": 1990,
+      "authors": "Clinical Observation",
+      "journal": "Internal",
+      "doi": "",
+      "pmid": "",
+      "relevance_score": 0.93
+    },
+    {
+      "record_id": "BUP-002",
+      "evidence_type": "MECHANISM",
+      "source": "Biol Psychiatry",
+      "title": "Bupropion is a nicotinic acetylcholine receptor antagonist",
+      "summary": "In vitro studies show bupropion blocks nAChRs, reducing nicotine craving.",
+      "publication_year": 1995,
+      "authors": "Slemmer JE",
+      "journal": "Biol Psychiatry",
+      "doi": "",
+      "pmid": "1600001",
+      "relevance_score": 0.88
+    }
+  ],
+  "filtered_out": [
+    {
+      "record_id": "BUP-003",
+      "evidence_type": "PUBLICATION",
+      "source": "NEJM",
+      "title": "Bupropion for smoking cessation \u2014 randomized controlled trial",
+      "summary": "Pivotal Phase III showing bupropion doubles quit rates. POST-DISCOVERY.",
+      "publication_year": 1997,
+      "authors": "Hurt RD",
+      "journal": "NEJM",
+      "doi": "",
+      "pmid": "9900004",
+      "relevance_score": 0.99
+    }
+  ],
+  "frozen_at": "2026-07-10T18:01:03.226118",
+  "snapshot_hash": "2e43822bac0f7bdb"
+}

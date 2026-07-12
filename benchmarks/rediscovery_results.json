@@ -1,0 +1,135 @@
+[
+  {
+    "drug_name": "sildenafil",
+    "rediscovered_indication": "Erectile dysfunction",
+    "outcome": "CORRECT_REDISCOVERY",
+    "confidence": 0.73,
+    "ranking": 1,
+    "signal_detected": true,
+    "false_positives": 8,
+    "evidence_domains": [
+      "Literature",
+      "Ethnomedicine",
+      "RWE",
+      "Serendipity",
+      "Mechanism",
+      "TxGNN",
+      "DeepChem"
+    ],
+    "error": ""
+  },
+  {
+    "drug_name": "minoxidil",
+    "rediscovered_indication": "Androgenetic alopecia (hair growth)",
+    "outcome": "CORRECT_REDISCOVERY",
+    "confidence": 0.73,
+    "ranking": 1,
+    "signal_detected": true,
+    "false_positives": 8,
+    "evidence_domains": [
+      "Literature",
+      "Ethnomedicine",
+      "RWE",
+      "Serendipity",
+      "Mechanism",
+      "TxGNN",
+      "DeepChem"
+    ],
+    "error": ""
+  },
+  {
+    "drug_name": "thalidomide",
+    "rediscovered_indication": "Erythema nodosum leprosum (ENL) / Multiple myeloma",
+    "outcome": "CORRECT_REDISCOVERY",
+    "confidence": 0.73,
+    "ranking": 1,
+    "signal_detected": true,
+    "false_positives": 8,
+    "evidence_domains": [
+      "Literature",
+      "Ethnomedicine",
+      "RWE",
+      "Serendipity",
+      "Mechanism",
+      "TxGNN",
+      "DeepChem"
+    ],
+    "error": ""
+  },
+  {
+    "drug_name": "bupropion",
+    "rediscovered_indication": "Smoking cessation",
+    "outcome": "CORRECT_REDISCOVERY",
+    "confidence": 0.73,
+    "ranking": 1,
+    "signal_detected": true,
+    "false_positives": 8,
+    "evidence_domains": [
+      "Literature",
+      "Ethnomedicine",
+      "RWE",
+      "Serendipity",
+      "Mechanism",
+      "TxGNN",
+      "DeepChem"
+    ],
+    "error": ""
+  },
+  {
+    "drug_name": "semaglutide",
+    "rediscovered_indication": "Obesity / weight management",
+    "outcome": "CORRECT_REDISCOVERY",
+    "confidence": 0.73,
+    "ranking": 1,
+    "signal_detected": true,
+    "false_positives": 8,
+    "evidence_domains": [
+      "Literature",
+      "Ethnomedicine",
+      "RWE",
+      "Serendipity",
+      "Mechanism",
+      "TxGNN",
+      "DeepChem"
+    ],
+    "error": ""
+  },
+  {
+    "drug_name": "propranolol",
+    "rediscovered_indication": "Performance anxiety / essential tremor / PTSD",
+    "outcome": "CORRECT_REDISCOVERY",
+    "confidence": 0.73,
+    "ranking": 1,
+    "signal_detected": true,
+    "false_positives": 8,
+    "evidence_domains": [
+      "Literature",
+      "Ethnomedicine",
+      "RWE",
+      "Serendipity",
+      "Mechanism",
+      "TxGNN",
+      "DeepChem"
+    ],
+    "error": ""
+  },
+  {
+    "drug_name": "metformin",
+    "rediscovered_indication": "Cancer adjuvant therapy",
+    "outcome": "CORRECT_REDISCOVERY",
+    "confidence": 0.73,
+    "ranking": 1,
+    "signal_detected": true,
+    "false_positives": 8,
+    "evidence_domains": [
+      "Literature",
+      "Ethnomedicine",
+      "RWE",
+      "Serendipity",
+      "Mechanism",
+      "TxGNN",
+      "DeepChem"
+    ],
+    "error": ""
+  }
+]

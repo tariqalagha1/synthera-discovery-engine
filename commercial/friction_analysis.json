@@ -1,0 +1,167 @@
+{
+  "analysis_id": "FRIC-0203-001",
+  "generated": "2026-07-10",
+  "methodology": "Step-by-step workflow audit identifying friction type, severity, root cause, and customer impact",
+
+  "friction_points": [
+    {
+      "friction_id": "F-001",
+      "step": "ACQ-003 — Qualification (Q1-Q7 Gates)",
+      "severity": "MODERATE",
+      "type": "PROCESS",
+      "symptom": "GTM person manually evaluates 7 gates from conversation notes. No scoring. Subjective.",
+      "root_cause": "Qualification criteria exist (pilot_program.md) but are not encoded into a scoring tool or intake form.",
+      "customer_impact": "Wrong prospects enter pilot. 20-30% of pilots likely to fail at qualification level.",
+      "current_workaround": "GTM person's judgment. Inconsistent.",
+      "automation_potential": "HIGH — see A-001"
+    },
+    {
+      "friction_id": "F-002",
+      "step": "ONB-002 — SSO Configuration",
+      "severity": "MODERATE",
+      "type": "TECHNICAL_INTEGRATION",
+      "symptom": "2-5 day back-and-forth on metadata URL, certs, group mapping. Customer IT slow.",
+      "root_cause": "No SSO self-service wizard. Customer IT must email config details; Synthera engineer manually applies them.",
+      "customer_impact": "Delays platform access by 2-5 days. First impression: 'setup is complicated.'",
+      "current_workaround": "Engineer manually configures. Works, just slow.",
+      "automation_potential": "HIGH — see A-002"
+    },
+    {
+      "friction_id": "F-003",
+      "step": "ONB-003 — Tenant Provisioning",
+      "severity": "LOW",
+      "type": "MANUAL_PROCESS",
+      "symptom": "Engineer runs CLI/scripts to create tenant, RBAC roles, workspaces. Takes 1-3 days due to scheduling, not execution time.",
+      "root_cause": "No self-service provisioning or automated trigger from contract-signature event.",
+      "customer_impact": "1-3 day delay. Low impact individually, but contributes to onboarding drag.",
+      "current_workaround": "Engineer on standby. Can provision in hours if urgent.",
+      "automation_potential": "HIGH — see A-003"
+    },
+    {
+      "friction_id": "F-004",
+      "step": "ONB-004 — Source Integration",
+      "severity": "LOW-MODERATE",
+      "type": "TECHNICAL_MAINTENANCE",
+      "symptom": "18 sources connected manually. When one fails (API key expired, endpoint changed, rate-limited), debug cycle is 2-4 hours.",
+      "root_cause": "No automated health-check dashboard for pilot setup. No pre-warmed source connections per tenant.",
+      "customer_impact": "If a critical source is down during discovery, evidence domain coverage suffers.",
+      "current_workaround": "Engineer runs health checks manually. Reactive.",
+      "automation_potential": "HIGH — see A-004"
+    },
+    {
+      "friction_id": "F-005",
+      "step": "ONB-005 — Customer Data Ingestion",
+      "severity": "HIGH",
+      "type": "CUSTOMER_DEPENDENCY",
+      "symptom": "Customer delivers incomplete/wrong-format data. 3-10 day cycle with multiple chase sequences. #1 onboarding bottleneck.",
+      "root_cause": "No data specification template, no validation-on-upload, no automated quality feedback loop. Customer doesn't know what 'good' looks like until they submit and get rejected.",
+      "customer_impact": "Directly delays entire pilot. If data takes 21 days, pilot is already failing at day 21.",
+      "current_workaround": "Pilot Manager manually validates, emails corrections, waits. High-touch, high-friction.",
+      "automation_potential": "HIGH — see A-005"
+    },
+    {
+      "friction_id": "F-006",
+      "step": "ONB-006 — Data Normalization & Mapping",
+      "severity": "MODERATE",
+      "type": "MANUAL_ANALYSIS",
+      "symptom": "Manual mapping of customer compound names to standard ontologies. Ambiguous matches require analyst judgment.",
+      "root_cause": "No fuzzy matching algorithm with confidence scoring for ambiguous mappings. No pre-built synonym thesaurus for common pharma naming conventions.",
+      "customer_impact": "2-4 day analyst time. Delays first candidate submission. Some compounds may be mapped incorrectly, producing bad evidence downstream.",
+      "current_workaround": "Analyst uses experience + manual DrugBank/ChEMBL lookups.",
+      "automation_potential": "MEDIUM — see A-006"
+    },
+    {
+      "friction_id": "F-007",
+      "step": "DSC-004 — Human Review Gate",
+      "severity": "HIGH",
+      "type": "CUSTOMER_DEPENDENCY",
+      "symptom": "Dossiers await human review for 2-7 days, sometimes 14+. #1 discovery bottleneck. Platform cannot force governance review. Governance feature becomes pipeline blocker.",
+      "root_cause": "Human-in-the-loop governance is constitutional. Review must happen. But there's no SLA, no reminder escalation, no 'review queue' visibility for customer science team.",
+      "customer_impact": "Directly delays discovery velocity. If every dossier waits 7 days for review, pilot processes 4-6 candidates instead of 15.",
+      "current_workaround": "Pilot Manager manually follows up. 'Hey, did you review dossier #3 yet?'",
+      "automation_potential": "MEDIUM — see A-007 (automate reminders, not the review itself)"
+    },
+    {
+      "friction_id": "F-008",
+      "step": "DSC-005 — First Review Meeting",
+      "severity": "MODERATE",
+      "type": "COORDINATION",
+      "symptom": "Scheduling across 3-5 science team members + Pilot Manager. Science team may disagree on which candidates to present.",
+      "root_cause": "No asynchronous review workflow. Meeting is the only synthesis point. Individual annotations exist but aren't aggregated into a meeting-ready summary.",
+      "customer_impact": "Delays first value signal by 5-10 days. Meeting quality depends on preparation quality.",
+      "current_workaround": "Pilot Manager creates agenda manually from annotation threads.",
+      "automation_potential": "MEDIUM — see A-008"
+    },
+    {
+      "friction_id": "F-009",
+      "step": "DSC-006 — Novel Hypothesis Interpretation",
+      "severity": "MODERATE",
+      "type": "HUMAN_JUDGMENT",
+      "symptom": "Automated serendipity/ethnomedicine signals require analyst interpretation before customer presentation. Cannot be fully automated.",
+      "root_cause": "Some signals are inherently ambiguous. 'Traditional use of Herb X for Condition Y' needs cultural context and safety screening before it's customer-ready.",
+      "customer_impact": "5-10 day analyst time. But this is value-add, not waste — the analyst adds judgment that automation cannot replace.",
+      "current_workaround": "N/A — this is a feature, not a bug. Analyst interpretation IS the value.",
+      "automation_potential": "LOW — see A-009 (augment, don't replace)"
+    },
+    {
+      "friction_id": "F-010",
+      "step": "DEC-001 — GO/NO-GO Recommendation Packages",
+      "severity": "MODERATE",
+      "type": "MANUAL_SYNTHESIS",
+      "symptom": "Analyst manually constructs executive-readable narratives from multi-domain evidence. Takes 3-5 days per set of candidates.",
+      "root_cause": "No templated report generation. Evidence exists in structured form (JSON) but must be translated to narrative for executive consumption.",
+      "customer_impact": "Delays decision packages. Without analyst synthesis, CSO gets raw confidence scores without context.",
+      "current_workaround": "Analyst writes narratives manually. Quality depends on analyst skill.",
+      "automation_potential": "HIGH — see A-010"
+    },
+    {
+      "friction_id": "F-011",
+      "step": "DEC-002 — Customer Decision Review",
+      "severity": "HIGH",
+      "type": "CUSTOMER_DEPENDENCY",
+      "symptom": "Customer deliberates internally for 5-14 days. Synthera has zero visibility. May involve internal presentations, debates, additional data requests.",
+      "root_cause": "Customer's internal decision process is opaque. Synthera can't accelerate what it can't see. Additional data requests may trigger re-runs.",
+      "customer_impact": "Delays conversion signal. If customer takes 30 days to decide, pilot ROI timeline extends.",
+      "current_workaround": "Pilot Manager follows up weekly. Reactive.",
+      "automation_potential": "LOW — cannot automate customer's internal decision process. But see A-011 for engagement monitoring."
+    },
+    {
+      "friction_id": "F-012",
+      "step": "DEC-003 — ROI Report (Cost Avoidance Numbers)",
+      "severity": "MODERATE",
+      "type": "CUSTOMER_DEPENDENCY",
+      "symptom": "Pilot Manager must extract cost estimates from customer without making them feel interrogated. 'What would Phase II have cost?' is sensitive.",
+      "root_cause": "No standard cost model pre-loaded with industry benchmarks. Customer must provide numbers that may be politically sensitive.",
+      "customer_impact": "Without customer's own numbers, ROI report lacks credibility. With them, it's their own justification for buying.",
+      "current_workaround": "Pilot Manager uses industry benchmarks as defaults, customer adjusts.",
+      "automation_potential": "MEDIUM — see A-012"
+    }
+  ],
+
+  "friction_summary": {
+    "total_friction_points": 12,
+    "by_severity": {
+      "HIGH": 3,
+      "MODERATE": 7,
+      "LOW": 2
+    },
+    "by_type": {
+      "CUSTOMER_DEPENDENCY": 4,
+      "MANUAL_PROCESS": 4,
+      "TECHNICAL_INTEGRATION": 2,
+      "HUMAN_JUDGMENT": 1,
+      "COORDINATION": 1
+    },
+    "top_three_bottlenecks": [
+      "F-005: Customer Data Ingestion (adds 3-10+ days; #1 onboarding killer)",
+      "F-007: Human Review Gate (adds 2-14 days per review cycle; blocks entire pipeline)",
+      "F-011: Customer Decision Review (adds 5-14 days; blocks conversion)"
+    ],
+    "automation_opportunities": 10,
+    "cannot_be_automated": [
+      "F-009: Novel hypothesis interpretation (analyst judgment is the product)",
+      "F-011: Customer's internal decision process (outside our control)"
+    ],
+    "estimated_time_savings_if_optimized": "20-35 days from current 120-day realistic timeline → 85-100 day optimized timeline"
+  }
+}

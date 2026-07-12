@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-07-11T07:22:14.678860+00:00",
+  "total_snapshots": 1,
+  "total_investigations": 1,
+  "snapshots": [
+    {
+      "snapshot_id": "a16dbe59-b2b8-4624-9709-6fd623f9a773",
+      "tenant_id": "43a9c3e3-047c-4d7f-bd4c-86e0c0705a23",
+      "generated_by": "ops_admin",
+      "generated_at": "2026-07-11T07:22:14.676512+00:00",
+      "issue_notes": "StartupRx experiencing degraded performance \u2014 investigating",
+      "snapshot_hash": "4cc81aac5c8525be"
+    }
+  ],
+  "investigations": [
+    {
+      "event_id": "02ea760a-d223-450a-9a45-285011ff2407",
+      "tenant_id": "43a9c3e3-047c-4d7f-bd4c-86e0c0705a23",
+      "admin_user": "ops_admin",
+      "operation": "CREATE_SNAPSHOT",
+      "target": "a16dbe59-b2b8-4624-9709-6fd623f9a773",
+      "detail": {
+        "issue_notes": "StartupRx experiencing degraded performance \u2014 investigating"
+      },
+      "timestamp": "2026-07-11T07:22:14.676589+00:00"
+    }
+  ],
+  "by_tenant": {
+    "43a9c3e3-047c-4d7f-bd4c-86e0c0705a23": {
+      "snapshots": 1,
+      "investigations": 1
+    }
+  }
+}

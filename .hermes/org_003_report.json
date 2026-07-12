@@ -1,0 +1,61 @@
+{
+  "mission_id": "ORG-003",
+  "question": "Should anti-amyloid antibodies be widely adopted for early Alzheimer's disease?",
+  "decision": "CONDITIONALLY ADOPT \u2014 NOT wide adoption",
+  "confidence": 0.7,
+  "rationale_summary": "Statistically significant but clinically modest benefit (CDR-SB -0.45 to -0.70). ARIA risk 12-24% requires rigorous monitoring. Cost $26,500/year + monitoring. CMS restricts access. Conditional adoption with 5 conditions.",
+  "conditions": [
+    "ApoE4 genotyping \u2014 homozygotes at highest ARIA risk, require enhanced monitoring or exclusion",
+    "Serial MRI monitoring (baseline, 5th, 7th, 14th infusion) \u2014 mandatory for ARIA detection",
+    "Realistic informed consent \u2014 patients/families must understand MODEST effect size, not 'cure'",
+    "Registry participation \u2014 real-world evidence generation to complement trial data",
+    "Deprescribing criteria \u2014 discontinue when disease progresses beyond early stage"
+  ],
+  "evidence": {
+    "lecanemab": {
+      "trial": "Clarity AD (Phase III, n=1,795, 18 months)",
+      "primary_endpoint": "CDR-SB: -0.45 points vs placebo (p<0.001)",
+      "secondary_endpoints": [
+        "ADAS-Cog14: -1.44 (p<0.001)",
+        "ADCOMS: -0.050 (p<0.001)",
+        "ADCS-MCI-ADL: +2.0 (p<0.001)"
+      ],
+      "safety": {
+        "ARIA-E": "12.6% (symptomatic: 2.8%)",
+        "ARIA-H": "17.3%",
+        "infusion_reactions": "26.4%",
+        "death_possibly_related": "Under investigation (rare)"
+      },
+      "effect_size_interpretation": "CDR-SB -0.45 on an 18-point scale. This is STATISTICALLY SIGNIFICANT but CLINICALLY MODEST. It represents approximately 5 months of slowing over 18 months of treatment. The minimal clinically important difference (MCID) for CDR-SB is debated but generally estimated at 0.5-1.0 points. Lecanemab falls AT or BELOW the MCID threshold."
+    },
+    "donanemab": {
+      "trial": "TRAILBLAZER-ALZ 2 (Phase III, n=1,736, 18 months)",
+      "primary_endpoint": "iADRS: 3.25 vs 1.88 placebo \u2014 slowing of 35% (p<0.001)",
+      "secondary_endpoints": [
+        "CDR-SB: -0.70 (p<0.001)"
+      ],
+      "safety": {
+        "ARIA-E": "24.0% (symptomatic: 6.1%)",
+        "ARIA-H": "19.7%",
+        "death_possibly_related": "3 deaths considered treatment-related"
+      },
+      "effect_size_interpretation": "iADRS slowing of 35% sounds impressive but the absolute difference is ~1.37 points on a 144-point scale. CDR-SB -0.70 is larger than lecanemab but still modest. Notably, donanemab showed larger effects in low/medium tau populations \u2014 suggesting earlier treatment may yield greater benefit."
+    },
+    "context": {
+      "cost": "$26,500/year (lecanemab) \u2014 plus infusion costs, MRI monitoring, genetic testing",
+      "cms_coverage": "Coverage with Evidence Development (CED) \u2014 requires registry participation",
+      "european_decision": "EMA recommended APPROVAL for lecanemab (Nov 2024) but restricted to ApoE4 non-carriers or heterozygotes; donanemab APPROVED (Apr 2025)",
+      "amyloid_hypothesis_status": "The amyloid hypothesis remains CONTESTED. Anti-amyloid antibodies consistently clear amyloid from the brain (demonstrated by amyloid-PET) but produce only MODEST clinical benefit. This pattern \u2014 robust biomarker effect, modest clinical effect \u2014 is consistent across all anti-amyloid antibodies (aducanumab, lecanemab, donanemab, gantenerumab). It suggests either: (a) amyloid is part of the pathway but not the sole driver, (b) amyloid clearance needs to occur earlier (preclinical), or (c) the clinical instruments are insensitive to the real benefit."
+    }
+  },
+  "committee": {
+    "decision": "APPROVE_WITH_RESERVATIONS",
+    "agreement": "UNANIMOUS APPROVE_WITH_RESERVATIONS",
+    "confidence_variation": "MODERATE to HIGH \u2014 different domains, different confidence"
+  },
+  "dtl_gate": "TransparencyGateResult.PASS",
+  "applied_skills": [
+    "SYNTHERA-TRANSLATIONAL-TRIAL-PROTECTION",
+    "SYNTHERA-SCIENTIFIC-CONTRADICTION"
+  ]
+}

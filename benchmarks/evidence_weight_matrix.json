@@ -1,0 +1,674 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "HIST-sildenafil",
+      "drug": "sildenafil",
+      "indication": "Erectile dysfunction",
+      "novelty_tier": "REPURPOSED",
+      "weights": [
+        {
+          "domain": "Serendipity",
+          "weight": 0.25,
+          "evidence_score": 0.95,
+          "evidence_count": 1,
+          "contribution": 0.237
+        },
+        {
+          "domain": "Mechanism",
+          "weight": 0.25,
+          "evidence_score": 0.9,
+          "evidence_count": 2,
+          "contribution": 0.225
+        },
+        {
+          "domain": "Clinical_Trials",
+          "weight": 0.2,
+          "evidence_score": 0.5,
+          "evidence_count": 1,
+          "contribution": 0.1
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.15,
+          "evidence_score": 0.85,
+          "evidence_count": 1,
+          "contribution": 0.128
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.15,
+          "evidence_score": 0.7,
+          "evidence_count": 1,
+          "contribution": 0.105
+        }
+      ],
+      "contradiction_count": 0,
+      "sparse_evidence": false,
+      "adjusted_confidence": 0.82,
+      "confidence_tier": "HIGH"
+    },
+    {
+      "candidate_id": "HIST-minoxidil",
+      "drug": "minoxidil",
+      "indication": "Androgenetic alopecia",
+      "novelty_tier": "REPURPOSED",
+      "weights": [
+        {
+          "domain": "Serendipity",
+          "weight": 0.3,
+          "evidence_score": 0.95,
+          "evidence_count": 1,
+          "contribution": 0.285
+        },
+        {
+          "domain": "Mechanism",
+          "weight": 0.2,
+          "evidence_score": 0.85,
+          "evidence_count": 1,
+          "contribution": 0.17
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.15,
+          "evidence_score": 0.7,
+          "evidence_count": 1,
+          "contribution": 0.105
+        },
+        {
+          "domain": "Clinical_Trials",
+          "weight": 0.15,
+          "evidence_score": 0.4,
+          "evidence_count": 1,
+          "contribution": 0.06
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.2,
+          "evidence_score": 0.65,
+          "evidence_count": 1,
+          "contribution": 0.13
+        }
+      ],
+      "contradiction_count": 0,
+      "sparse_evidence": false,
+      "adjusted_confidence": 0.715,
+      "confidence_tier": "HIGH"
+    },
+    {
+      "candidate_id": "HIST-thalidomide",
+      "drug": "thalidomide",
+      "indication": "Erythema nodosum leprosum",
+      "novelty_tier": "REPURPOSED",
+      "weights": [
+        {
+          "domain": "Serendipity",
+          "weight": 0.3,
+          "evidence_score": 0.98,
+          "evidence_count": 1,
+          "contribution": 0.294
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.1,
+          "evidence_score": 0.2,
+          "evidence_count": 1,
+          "contribution": 0.02
+        },
+        {
+          "domain": "Mechanism",
+          "weight": 0.15,
+          "evidence_score": 0.1,
+          "evidence_count": 0,
+          "contribution": 0.015
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.45,
+          "evidence_score": 0.1,
+          "evidence_count": 1,
+          "contribution": 0.045
+        }
+      ],
+      "contradiction_count": 3,
+      "sparse_evidence": true,
+      "adjusted_confidence": 0.0,
+      "confidence_tier": "SPECULATIVE"
+    },
+    {
+      "candidate_id": "HIST-bupropion",
+      "drug": "bupropion",
+      "indication": "Smoking cessation",
+      "novelty_tier": "REPURPOSED",
+      "weights": [
+        {
+          "domain": "Serendipity",
+          "weight": 0.25,
+          "evidence_score": 0.9,
+          "evidence_count": 1,
+          "contribution": 0.225
+        },
+        {
+          "domain": "Mechanism",
+          "weight": 0.2,
+          "evidence_score": 0.85,
+          "evidence_count": 1,
+          "contribution": 0.17
+        },
+        {
+          "domain": "Clinical_Trials",
+          "weight": 0.25,
+          "evidence_score": 0.6,
+          "evidence_count": 1,
+          "contribution": 0.15
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.15,
+          "evidence_score": 0.5,
+          "evidence_count": 0,
+          "contribution": 0.075
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.15,
+          "evidence_score": 0.75,
+          "evidence_count": 1,
+          "contribution": 0.112
+        }
+      ],
+      "contradiction_count": 0,
+      "sparse_evidence": false,
+      "adjusted_confidence": 0.7025,
+      "confidence_tier": "HIGH"
+    },
+    {
+      "candidate_id": "HIST-semaglutide",
+      "drug": "semaglutide",
+      "indication": "Obesity / weight management",
+      "novelty_tier": "EXPANDED_USE",
+      "weights": [
+        {
+          "domain": "Clinical_Trials",
+          "weight": 0.3,
+          "evidence_score": 0.85,
+          "evidence_count": 1,
+          "contribution": 0.255
+        },
+        {
+          "domain": "Mechanism",
+          "weight": 0.25,
+          "evidence_score": 0.9,
+          "evidence_count": 2,
+          "contribution": 0.225
+        },
+        {
+          "domain": "RWE",
+          "weight": 0.15,
+          "evidence_score": 0.7,
+          "evidence_count": 0,
+          "contribution": 0.105
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.1,
+          "evidence_score": 0.8,
+          "evidence_count": 1,
+          "contribution": 0.08
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.2,
+          "evidence_score": 0.85,
+          "evidence_count": 1,
+          "contribution": 0.17
+        }
+      ],
+      "contradiction_count": 0,
+      "sparse_evidence": false,
+      "adjusted_confidence": 0.785,
+      "confidence_tier": "HIGH"
+    },
+    {
+      "candidate_id": "HIST-propranolol",
+      "drug": "propranolol",
+      "indication": "Performance anxiety",
+      "novelty_tier": "REPURPOSED",
+      "weights": [
+        {
+          "domain": "Serendipity",
+          "weight": 0.3,
+          "evidence_score": 0.9,
+          "evidence_count": 1,
+          "contribution": 0.27
+        },
+        {
+          "domain": "Mechanism",
+          "weight": 0.2,
+          "evidence_score": 0.8,
+          "evidence_count": 1,
+          "contribution": 0.16
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.2,
+          "evidence_score": 0.75,
+          "evidence_count": 1,
+          "contribution": 0.15
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.3,
+          "evidence_score": 0.8,
+          "evidence_count": 1,
+          "contribution": 0.24
+        }
+      ],
+      "contradiction_count": 1,
+      "sparse_evidence": false,
+      "adjusted_confidence": 0.755,
+      "confidence_tier": "HIGH"
+    },
+    {
+      "candidate_id": "HIST-metformin",
+      "drug": "metformin",
+      "indication": "Cancer adjuvant therapy",
+      "novelty_tier": "EXPANDED_USE",
+      "weights": [
+        {
+          "domain": "RWE",
+          "weight": 0.25,
+          "evidence_score": 0.85,
+          "evidence_count": 2,
+          "contribution": 0.212
+        },
+        {
+          "domain": "Mechanism",
+          "weight": 0.25,
+          "evidence_score": 0.88,
+          "evidence_count": 2,
+          "contribution": 0.22
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.15,
+          "evidence_score": 0.8,
+          "evidence_count": 2,
+          "contribution": 0.12
+        },
+        {
+          "domain": "Clinical_Trials",
+          "weight": 0.15,
+          "evidence_score": 0.5,
+          "evidence_count": 0,
+          "contribution": 0.075
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.2,
+          "evidence_score": 0.85,
+          "evidence_count": 1,
+          "contribution": 0.17
+        }
+      ],
+      "contradiction_count": 2,
+      "sparse_evidence": false,
+      "adjusted_confidence": 0.7175,
+      "confidence_tier": "HIGH"
+    },
+    {
+      "candidate_id": "PROS-001",
+      "drug": "metformin",
+      "indication": "Frailty prevention in elderly",
+      "novelty_tier": "TRULY_NOVEL",
+      "weights": [
+        {
+          "domain": "Mechanism",
+          "weight": 0.3,
+          "evidence_score": 0.75,
+          "evidence_count": 2,
+          "contribution": 0.225
+        },
+        {
+          "domain": "RWE",
+          "weight": 0.2,
+          "evidence_score": 0.55,
+          "evidence_count": 1,
+          "contribution": 0.11
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.15,
+          "evidence_score": 0.45,
+          "evidence_count": 1,
+          "contribution": 0.068
+        },
+        {
+          "domain": "Omics",
+          "weight": 0.1,
+          "evidence_score": 0.3,
+          "evidence_count": 0,
+          "contribution": 0.03
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.25,
+          "evidence_score": 0.85,
+          "evidence_count": 1,
+          "contribution": 0.212
+        }
+      ],
+      "contradiction_count": 1,
+      "sparse_evidence": false,
+      "adjusted_confidence": 0.675,
+      "confidence_tier": "MODERATE"
+    },
+    {
+      "candidate_id": "PROS-002",
+      "drug": "propranolol",
+      "indication": "Infantile hemangioma",
+      "novelty_tier": "EXPANDED_USE",
+      "weights": [
+        {
+          "domain": "Mechanism",
+          "weight": 0.3,
+          "evidence_score": 0.85,
+          "evidence_count": 2,
+          "contribution": 0.255
+        },
+        {
+          "domain": "Clinical_Trials",
+          "weight": 0.25,
+          "evidence_score": 0.7,
+          "evidence_count": 1,
+          "contribution": 0.175
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.15,
+          "evidence_score": 0.75,
+          "evidence_count": 1,
+          "contribution": 0.112
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.3,
+          "evidence_score": 0.65,
+          "evidence_count": 1,
+          "contribution": 0.195
+        }
+      ],
+      "contradiction_count": 1,
+      "sparse_evidence": false,
+      "adjusted_confidence": 0.6625,
+      "confidence_tier": "MODERATE"
+    },
+    {
+      "candidate_id": "PROS-003",
+      "drug": "naltrexone",
+      "indication": "Fibromyalgia (LDN)",
+      "novelty_tier": "TRULY_NOVEL",
+      "weights": [
+        {
+          "domain": "Serendipity",
+          "weight": 0.25,
+          "evidence_score": 0.7,
+          "evidence_count": 1,
+          "contribution": 0.175
+        },
+        {
+          "domain": "Mechanism",
+          "weight": 0.2,
+          "evidence_score": 0.6,
+          "evidence_count": 1,
+          "contribution": 0.12
+        },
+        {
+          "domain": "RWE",
+          "weight": 0.2,
+          "evidence_score": 0.35,
+          "evidence_count": 1,
+          "contribution": 0.07
+        },
+        {
+          "domain": "Clinical_Trials",
+          "weight": 0.15,
+          "evidence_score": 0.3,
+          "evidence_count": 1,
+          "contribution": 0.045
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.2,
+          "evidence_score": 0.8,
+          "evidence_count": 1,
+          "contribution": 0.16
+        }
+      ],
+      "contradiction_count": 3,
+      "sparse_evidence": true,
+      "adjusted_confidence": 0.305,
+      "confidence_tier": "LOW"
+    },
+    {
+      "candidate_id": "PROS-004",
+      "drug": "metformin",
+      "indication": "COVID-19 severity reduction",
+      "novelty_tier": "TRULY_NOVEL",
+      "weights": [
+        {
+          "domain": "RWE",
+          "weight": 0.3,
+          "evidence_score": 0.65,
+          "evidence_count": 3,
+          "contribution": 0.195
+        },
+        {
+          "domain": "Mechanism",
+          "weight": 0.25,
+          "evidence_score": 0.7,
+          "evidence_count": 2,
+          "contribution": 0.175
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.15,
+          "evidence_score": 0.6,
+          "evidence_count": 2,
+          "contribution": 0.09
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.3,
+          "evidence_score": 0.85,
+          "evidence_count": 1,
+          "contribution": 0.255
+        }
+      ],
+      "contradiction_count": 2,
+      "sparse_evidence": false,
+      "adjusted_confidence": 0.725,
+      "confidence_tier": "HIGH"
+    },
+    {
+      "candidate_id": "PROS-005",
+      "drug": "colchicine",
+      "indication": "CV event prevention",
+      "novelty_tier": "REPURPOSED",
+      "weights": [
+        {
+          "domain": "Clinical_Trials",
+          "weight": 0.35,
+          "evidence_score": 0.85,
+          "evidence_count": 2,
+          "contribution": 0.297
+        },
+        {
+          "domain": "Mechanism",
+          "weight": 0.2,
+          "evidence_score": 0.8,
+          "evidence_count": 2,
+          "contribution": 0.16
+        },
+        {
+          "domain": "RWE",
+          "weight": 0.15,
+          "evidence_score": 0.7,
+          "evidence_count": 1,
+          "contribution": 0.105
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.1,
+          "evidence_score": 0.75,
+          "evidence_count": 2,
+          "contribution": 0.075
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.2,
+          "evidence_score": 0.6,
+          "evidence_count": 1,
+          "contribution": 0.12
+        }
+      ],
+      "contradiction_count": 0,
+      "sparse_evidence": false,
+      "adjusted_confidence": 0.7625,
+      "confidence_tier": "HIGH"
+    },
+    {
+      "candidate_id": "PROS-006",
+      "drug": "donepezil",
+      "indication": "Postoperative delirium prevention",
+      "novelty_tier": "TRULY_NOVEL",
+      "weights": [
+        {
+          "domain": "Mechanism",
+          "weight": 0.25,
+          "evidence_score": 0.55,
+          "evidence_count": 1,
+          "contribution": 0.138
+        },
+        {
+          "domain": "Clinical_Trials",
+          "weight": 0.25,
+          "evidence_score": 0.4,
+          "evidence_count": 2,
+          "contribution": 0.1
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.15,
+          "evidence_score": 0.5,
+          "evidence_count": 1,
+          "contribution": 0.075
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.35,
+          "evidence_score": 0.55,
+          "evidence_count": 1,
+          "contribution": 0.193
+        }
+      ],
+      "contradiction_count": 2,
+      "sparse_evidence": true,
+      "adjusted_confidence": 0.335,
+      "confidence_tier": "LOW"
+    },
+    {
+      "candidate_id": "PROS-007",
+      "drug": "sildenafil",
+      "indication": "Raynaud's phenomenon",
+      "novelty_tier": "REPURPOSED",
+      "weights": [
+        {
+          "domain": "Mechanism",
+          "weight": 0.3,
+          "evidence_score": 0.8,
+          "evidence_count": 2,
+          "contribution": 0.24
+        },
+        {
+          "domain": "Clinical_Trials",
+          "weight": 0.2,
+          "evidence_score": 0.45,
+          "evidence_count": 3,
+          "contribution": 0.09
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.15,
+          "evidence_score": 0.55,
+          "evidence_count": 1,
+          "contribution": 0.083
+        },
+        {
+          "domain": "RWE",
+          "weight": 0.1,
+          "evidence_score": 0.4,
+          "evidence_count": 1,
+          "contribution": 0.04
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.25,
+          "evidence_score": 0.78,
+          "evidence_count": 1,
+          "contribution": 0.195
+        }
+      ],
+      "contradiction_count": 1,
+      "sparse_evidence": false,
+      "adjusted_confidence": 0.6275,
+      "confidence_tier": "MODERATE"
+    },
+    {
+      "candidate_id": "PROS-008",
+      "drug": "metformin",
+      "indication": "Chemotherapy-induced CIPN",
+      "novelty_tier": "TRULY_NOVEL",
+      "weights": [
+        {
+          "domain": "Mechanism",
+          "weight": 0.3,
+          "evidence_score": 0.7,
+          "evidence_count": 2,
+          "contribution": 0.21
+        },
+        {
+          "domain": "Literature",
+          "weight": 0.15,
+          "evidence_score": 0.35,
+          "evidence_count": 1,
+          "contribution": 0.052
+        },
+        {
+          "domain": "Serendipity",
+          "weight": 0.15,
+          "evidence_score": 0.4,
+          "evidence_count": 0,
+          "contribution": 0.06
+        },
+        {
+          "domain": "Safety",
+          "weight": 0.25,
+          "evidence_score": 0.85,
+          "evidence_count": 1,
+          "contribution": 0.212
+        },
+        {
+          "domain": "Clinical_Trials",
+          "weight": 0.15,
+          "evidence_score": 0.1,
+          "evidence_count": 0,
+          "contribution": 0.015
+        }
+      ],
+      "contradiction_count": 1,
+      "sparse_evidence": true,
+      "adjusted_confidence": 0.485,
+      "confidence_tier": "LOW"
+    }
+  ]
+}

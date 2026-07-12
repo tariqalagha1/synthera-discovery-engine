@@ -1,0 +1,23 @@
+{
+  "calibration_stability": "STABLE",
+  "rounds": [
+    {
+      "round": 1,
+      "drift_detected": false,
+      "drift_magnitude": 0.0,
+      "status": "BASELINE"
+    },
+    {
+      "round": 2,
+      "drift_detected": false,
+      "drift_magnitude": 0.0155,
+      "status": "STABLE"
+    },
+    {
+      "round": 3,
+      "drift_detected": false,
+      "drift_magnitude": 0.012,
+      "status": "STABLE"
+    }
+  ]
+}

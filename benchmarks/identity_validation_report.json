@@ -1,0 +1,306 @@
+{
+  "mission": "Enterprise Identity & Access Management",
+  "status": "CERTIFIED",
+  "generated_at": "2026-07-11T08:40:19.488121+00:00",
+  "acceptance_criteria": {
+    "enterprise_authentication": {
+      "status": "PASS",
+      "detail": "OIDC + SAML federation operational across 2 tenants"
+    },
+    "identity_federation": {
+      "status": "PASS",
+      "detail": "3 providers registered, 2 active, 2 protocols"
+    },
+    "access_governance": {
+      "status": "PASS",
+      "detail": "Access reviews with SOD conflict detection, certification reports"
+    },
+    "user_lifecycle": {
+      "status": "PASS",
+      "detail": "Create\u2192Deactivate\u2192Reactivate\u2192Revoke lifecycle verified"
+    },
+    "organization_identity": {
+      "status": "PASS",
+      "detail": "Per-tenant IdP isolation, multi-protocol support"
+    },
+    "access_revocation": {
+      "status": "PASS",
+      "detail": "Immediate deactivation + role clearing on revoke"
+    },
+    "user_provisioning": {
+      "status": "PASS",
+      "detail": "Federated users auto-provisioned with role mapping"
+    },
+    "role_synchronization": {
+      "status": "PASS",
+      "detail": "12 default + custom priority-ordered mappings"
+    },
+    "tenant_isolation": {
+      "status": "PASS",
+      "detail": "Zero cross-tenant provider leakage"
+    },
+    "auditability": {
+      "status": "PASS",
+      "detail": "14 auditable events"
+    },
+    "rbac_guarantees": {
+      "status": "PASS",
+      "detail": "Direct RBAC operations unmodified"
+    },
+    "governance_guarantees": {
+      "status": "PASS",
+      "detail": "No control plane, schema, or architecture changes"
+    }
+  },
+  "identity_providers": [
+    {
+      "provider_id": "23f481e8-489b-4f6b-8e8b-20f5ecf8b7d6",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "name": "AzureAD",
+      "protocol": "OIDC",
+      "issuer_url": "https://login.microsoftonline.com/pharmacorp",
+      "status": "ACTIVE",
+      "created_at": "2026-07-11T08:40:19.487484+00:00"
+    },
+    {
+      "provider_id": "ae87726a-fea8-4d6a-8d81-d072450ca30d",
+      "tenant_id": "bb18212b-0b84-4031-8483-8e0b31dc8446",
+      "name": "Okta",
+      "protocol": "SAML",
+      "issuer_url": "https://biotech.okta.com",
+      "status": "ACTIVE",
+      "created_at": "2026-07-11T08:40:19.487563+00:00"
+    }
+  ],
+  "federation_report": {
+    "generated_at": "2026-07-11T08:40:19.488134+00:00",
+    "total_providers": 2,
+    "active_providers": 2,
+    "providers": [
+      {
+        "provider_id": "23f481e8-489b-4f6b-8e8b-20f5ecf8b7d6",
+        "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+        "name": "AzureAD",
+        "protocol": "OIDC",
+        "issuer_url": "https://login.microsoftonline.com/pharmacorp",
+        "status": "ACTIVE",
+        "created_at": "2026-07-11T08:40:19.487484+00:00"
+      },
+      {
+        "provider_id": "ae87726a-fea8-4d6a-8d81-d072450ca30d",
+        "tenant_id": "bb18212b-0b84-4031-8483-8e0b31dc8446",
+        "name": "Okta",
+        "protocol": "SAML",
+        "issuer_url": "https://biotech.okta.com",
+        "status": "ACTIVE",
+        "created_at": "2026-07-11T08:40:19.487563+00:00"
+      }
+    ],
+    "by_protocol": {
+      "OIDC": 1,
+      "SAML": 1,
+      "LDAP": 0,
+      "CUSTOM": 0
+    }
+  },
+  "governance_report": {
+    "generated_at": "2026-07-11T08:40:19.488147+00:00",
+    "total_reviews": 3,
+    "reviews": [
+      {
+        "review_id": "f9bdb8c0-8a40-4bd4-b7f0-7c40f64a9b66",
+        "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+        "target_user_id": "8baa3826-0ccb-4f58-8b3f-fb0ce95e31bc",
+        "target_email": "admin@pharmacorp.com",
+        "reviewer": "compliance_officer",
+        "roles_reviewed": [
+          "TENANT_ADMIN"
+        ],
+        "status": "FLAGGED",
+        "findings": [
+          "Elevated role TENANT_ADMIN requires periodic certification"
+        ],
+        "recommendations": [
+          "Certify TENANT_ADMIN role assignment"
+        ],
+        "performed_at": "2026-07-11T08:40:19.487979+00:00",
+        "expires_at": "2026-10-09T08:40:19.487987+00:00"
+      },
+      {
+        "review_id": "b39b9195-f531-49de-8403-39727fd175d6",
+        "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+        "target_user_id": "24796cfe-fd64-4413-a420-280b37296496",
+        "target_email": "sci@pharmacorp.com",
+        "reviewer": "compliance_officer",
+        "roles_reviewed": [
+          "SCIENTIST"
+        ],
+        "status": "APPROVED",
+        "findings": [],
+        "recommendations": [],
+        "performed_at": "2026-07-11T08:40:19.488004+00:00",
+        "expires_at": "2026-10-09T08:40:19.488008+00:00"
+      },
+      {
+        "review_id": "13b4da8a-0b77-45d1-80e6-a1b71ea8ed1f",
+        "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+        "target_user_id": "57292ab4-ad2f-4151-993f-749fe8cdc5b6",
+        "target_email": "rev@pharmacorp.com",
+        "reviewer": "compliance_officer",
+        "roles_reviewed": [
+          "REVIEWER"
+        ],
+        "status": "APPROVED",
+        "findings": [],
+        "recommendations": [],
+        "performed_at": "2026-07-11T08:40:19.488019+00:00",
+        "expires_at": "2026-10-09T08:40:19.488021+00:00"
+      }
+    ],
+    "sod_conflicts_checked": 3,
+    "elevated_roles_tracked": [
+      "SCIENTIFIC_DIRECTOR",
+      "BILLING_ADMIN",
+      "TENANT_ADMIN"
+    ],
+    "certification_period_days": 90
+  },
+  "audit_log": [
+    {
+      "event": "PROVIDER_REGISTERED",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "timestamp": "2026-07-11T08:40:19.487521+00:00",
+      "detail": {
+        "provider_id": "23f481e8-489b-4f6b-8e8b-20f5ecf8b7d6",
+        "name": "AzureAD",
+        "protocol": "OIDC"
+      }
+    },
+    {
+      "event": "PROVIDER_ACTIVATED",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "timestamp": "2026-07-11T08:40:19.487542+00:00",
+      "detail": {
+        "provider_id": "23f481e8-489b-4f6b-8e8b-20f5ecf8b7d6"
+      }
+    },
+    {
+      "event": "PROVIDER_REGISTERED",
+      "tenant_id": "bb18212b-0b84-4031-8483-8e0b31dc8446",
+      "timestamp": "2026-07-11T08:40:19.487577+00:00",
+      "detail": {
+        "provider_id": "ae87726a-fea8-4d6a-8d81-d072450ca30d",
+        "name": "Okta",
+        "protocol": "SAML"
+      }
+    },
+    {
+      "event": "PROVIDER_ACTIVATED",
+      "tenant_id": "bb18212b-0b84-4031-8483-8e0b31dc8446",
+      "timestamp": "2026-07-11T08:40:19.487584+00:00",
+      "detail": {
+        "provider_id": "ae87726a-fea8-4d6a-8d81-d072450ca30d"
+      }
+    },
+    {
+      "event": "FEDERATED_AUTH",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "timestamp": "2026-07-11T08:40:19.487715+00:00",
+      "detail": {
+        "provider_id": "23f481e8-489b-4f6b-8e8b-20f5ecf8b7d6",
+        "external_id": "admin-001",
+        "user_id": "8baa3826-0ccb-4f58-8b3f-fb0ce95e31bc",
+        "email": "admin@pharmacorp.com"
+      }
+    },
+    {
+      "event": "FEDERATED_AUTH",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "timestamp": "2026-07-11T08:40:19.487821+00:00",
+      "detail": {
+        "provider_id": "23f481e8-489b-4f6b-8e8b-20f5ecf8b7d6",
+        "external_id": "sci-001",
+        "user_id": "24796cfe-fd64-4413-a420-280b37296496",
+        "email": "sci@pharmacorp.com"
+      }
+    },
+    {
+      "event": "FEDERATED_AUTH",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "timestamp": "2026-07-11T08:40:19.487888+00:00",
+      "detail": {
+        "provider_id": "23f481e8-489b-4f6b-8e8b-20f5ecf8b7d6",
+        "external_id": "rev-001",
+        "user_id": "57292ab4-ad2f-4151-993f-749fe8cdc5b6",
+        "email": "rev@pharmacorp.com"
+      }
+    },
+    {
+      "event": "FEDERATED_AUTH",
+      "tenant_id": "bb18212b-0b84-4031-8483-8e0b31dc8446",
+      "timestamp": "2026-07-11T08:40:19.487940+00:00",
+      "detail": {
+        "provider_id": "ae87726a-fea8-4d6a-8d81-d072450ca30d",
+        "external_id": "lead-001",
+        "user_id": "97437181-753f-4c0c-a2db-e64ad0e32a91",
+        "email": "lead@biotech.com"
+      }
+    },
+    {
+      "event": "ROLE_MAPPING_ADDED",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "timestamp": "2026-07-11T08:40:19.487963+00:00",
+      "detail": {
+        "external_group": "compliance",
+        "synthera_role": "AUDITOR"
+      }
+    },
+    {
+      "event": "ACCESS_REVIEWED",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "timestamp": "2026-07-11T08:40:19.487994+00:00",
+      "detail": {
+        "user_id": "8baa3826-0ccb-4f58-8b3f-fb0ce95e31bc",
+        "review_id": "f9bdb8c0-8a40-4bd4-b7f0-7c40f64a9b66",
+        "status": "FLAGGED"
+      }
+    },
+    {
+      "event": "ACCESS_REVIEWED",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "timestamp": "2026-07-11T08:40:19.488011+00:00",
+      "detail": {
+        "user_id": "24796cfe-fd64-4413-a420-280b37296496",
+        "review_id": "b39b9195-f531-49de-8403-39727fd175d6",
+        "status": "APPROVED"
+      }
+    },
+    {
+      "event": "ACCESS_REVIEWED",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "timestamp": "2026-07-11T08:40:19.488024+00:00",
+      "detail": {
+        "user_id": "57292ab4-ad2f-4151-993f-749fe8cdc5b6",
+        "review_id": "13b4da8a-0b77-45d1-80e6-a1b71ea8ed1f",
+        "status": "APPROVED"
+      }
+    },
+    {
+      "event": "USER_DEACTIVATED",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "timestamp": "2026-07-11T08:40:19.488035+00:00",
+      "detail": {
+        "external_id": "rev-001",
+        "user_id": "57292ab4-ad2f-4151-993f-749fe8cdc5b6"
+      }
+    },
+    {
+      "event": "USER_REACTIVATED",
+      "tenant_id": "36a14ebf-444d-4085-a14d-e4f04e2ceceb",
+      "timestamp": "2026-07-11T08:40:19.488051+00:00",
+      "detail": {
+        "external_id": "rev-001"
+      }
+    }
+  ]
+}

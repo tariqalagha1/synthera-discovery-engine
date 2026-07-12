@@ -1,0 +1,234 @@
+{
+  "analysis_id": "RISK-0300-001",
+  "generated": "2026-07-10",
+  "description": "Risk flags for target accounts that may impact outreach success, pilot execution, or conversion probability. Each flag includes severity, probability, and mitigation.",
+
+  "accounts_with_risks": [
+    {
+      "id": "TGT-009",
+      "company": "Amylyx Pharmaceuticals",
+      "tier": 1,
+      "risks": [
+        {
+          "risk_id": "R-001",
+          "risk": "Cash runway concern — stock down 90% after RELYVRIO withdrawal. May not have 12+ months of operational runway.",
+          "severity": "HIGH",
+          "probability": "MEDIUM",
+          "impact": "Pilot is $50K but annual subscription ($250K-$500K) may be unaffordable. If company runs out of cash during pilot, conversion impossible.",
+          "mitigation": "Confirm ≥ 12 months cash runway before pilot. If < 12 months, offer shorter pilot (45 days at $30K) or structure as success-fee model. Monitor quarterly for going concern risk."
+        },
+        {
+          "risk_id": "R-002",
+          "risk": "Organizational instability — layoffs, executive departures likely after major pipeline setback.",
+          "severity": "MEDIUM",
+          "probability": "HIGH",
+          "impact": "Decision-maker may leave mid-pilot. Internal champion may be laid off.",
+          "mitigation": "Identify backup champion. Get executive sponsor commitment in writing. If champion leaves, pause pilot and re-evaluate."
+        }
+      ]
+    },
+    {
+      "id": "TGT-020",
+      "company": "Ventyx Biosciences",
+      "tier": 1,
+      "risks": [
+        {
+          "risk_id": "R-003",
+          "risk": "Cash runway concern — pre-revenue, stock under pressure. May prioritize survival spend over new tools.",
+          "severity": "HIGH",
+          "probability": "MEDIUM",
+          "impact": "Pilot cost ($50K) may be deprioritized vs. clinical trial spend.",
+          "mitigation": "Confirm cash runway. Position pilot as cost-saving measure: '$50K to avoid one wrong $10M indication decision.' Structure success-fee option if cash is barrier."
+        }
+      ]
+    },
+    {
+      "id": "TGT-003",
+      "company": "Arvinas",
+      "tier": 1,
+      "risks": [
+        {
+          "risk_id": "R-004",
+          "risk": "Pfizer partnership complexity — indication decisions for partnered assets may require Pfizer approval.",
+          "severity": "MEDIUM",
+          "probability": "MEDIUM",
+          "impact": "Cannot apply Synthera to partnered assets without Pfizer consent. Limits pilot scope to wholly-owned programs.",
+          "mitigation": "Scope pilot to wholly-owned Arvinas programs only. If successful, expand to partnered assets with Pfizer as potential additional customer."
+        }
+      ]
+    },
+    {
+      "id": "TGT-001",
+      "company": "Blueprint Medicines",
+      "tier": 1,
+      "risks": [
+        {
+          "risk_id": "R-005",
+          "risk": "Lower urgency — commercial revenue stable. May not feel pressure to adopt new tools quickly.",
+          "severity": "LOW",
+          "probability": "MEDIUM",
+          "impact": "Longer sales cycle. May deprioritize pilot if more urgent priorities arise.",
+          "mitigation": "Connect to a specific pipeline decision that is pending. 'You're deciding whether to advance BLU-945 to Phase II for indication X. Synthera can inform that decision in 90 days.' Create urgency by tying to real decisions."
+        }
+      ]
+    },
+    {
+      "id": "TGT-011",
+      "company": "Ultragenyx Pharmaceutical",
+      "tier": 2,
+      "risks": [
+        {
+          "risk_id": "R-006",
+          "risk": "Employee count (800) at upper ICP bound. Decision velocity may be slower than smaller biotechs.",
+          "severity": "MEDIUM",
+          "probability": "MEDIUM",
+          "impact": "Longer procurement cycle. Multiple stakeholders. May approach large pharma decision patterns.",
+          "mitigation": "Target a specific therapeutic area head with budget authority. Avoid company-wide procurement. Nurture until a specific pipeline trigger creates urgency."
+        }
+      ]
+    },
+    {
+      "id": "TGT-017",
+      "company": "Insmed",
+      "tier": 2,
+      "risks": [
+        {
+          "risk_id": "R-007",
+          "risk": "Employee count (700) at upper ICP bound. $13B market cap — may behave like large pharma.",
+          "severity": "MEDIUM",
+          "probability": "MEDIUM",
+          "impact": "Longer procurement cycle. May have internal AI/ML evaluation processes.",
+          "mitigation": "Approach via CMO with specific brensocatib indication expansion use case. Avoid general platform pitch."
+        }
+      ]
+    },
+    {
+      "id": "TGT-007",
+      "company": "Ascendis Pharma",
+      "tier": 2,
+      "risks": [
+        {
+          "risk_id": "R-008",
+          "risk": "European headquarters (Copenhagen). Time zone, cultural, and procurement differences vs. US-based outreach.",
+          "severity": "LOW",
+          "probability": "MEDIUM",
+          "impact": "Slower response. May prefer European vendors. Different procurement norms.",
+          "mitigation": "Target US commercial operations team. If engaging HQ, use European business hours and localized approach."
+        }
+      ]
+    },
+    {
+      "id": "TGT-022",
+      "company": "Prothena Corporation",
+      "tier": 2,
+      "risks": [
+        {
+          "risk_id": "R-009",
+          "risk": "Partnership-dependent — major programs partnered with BMS and Novo Nordisk. Limited independent pipeline autonomy.",
+          "severity": "MEDIUM",
+          "probability": "HIGH",
+          "impact": "Synthera scope limited to wholly-owned early-stage programs. Partnered assets require partner approval.",
+          "mitigation": "Scope to Prothena's wholly-owned early pipeline. Position as tool for internal prioritization before partnership discussions."
+        }
+      ]
+    },
+    {
+      "id": "TGT-006",
+      "company": "Recursion Pharmaceuticals",
+      "tier": 3,
+      "risks": [
+        {
+          "risk_id": "R-010",
+          "risk": "COMPETITIVE THREAT — Recursion's Recursion OS overlaps with Synthera's evidence-fusion domain. Cold outreach would position Synthera as competitor.",
+          "severity": "CRITICAL",
+          "probability": "HIGH",
+          "impact": "Outreach damages Synthera's reputation in AI drug discovery community. Recursion may publicly compare/contrast unfavorably.",
+          "mitigation": "DO NOT outreach cold. Only engage if Recursion publicly acknowledges governance gap or seeks external validation. Position Synthera as complement: governance layer + ethnomedicine + serendipity domains Recursion doesn't cover. Could become partnership rather than customer."
+        }
+      ]
+    },
+    {
+      "id": "TGT-013",
+      "company": "Relay Therapeutics",
+      "tier": 3,
+      "risks": [
+        {
+          "risk_id": "R-011",
+          "risk": "Competitive positioning — Dynamo platform is core competency. Similar to Recursion risk.",
+          "severity": "HIGH",
+          "probability": "HIGH",
+          "impact": "Outreach may be perceived as competitive. Damages relationship.",
+          "mitigation": "Monitor. Only engage if Relay seeks external evidence validation or acknowledges indication selection bottleneck. Position as complement."
+        }
+      ]
+    },
+    {
+      "id": "TGT-025",
+      "company": "Reata Pharmaceuticals (Biogen)",
+      "tier": 3,
+      "risks": [
+        {
+          "risk_id": "R-012",
+          "risk": "Biogen subsidiary — any tooling decision above $50K likely requires parent procurement approval.",
+          "severity": "HIGH",
+          "probability": "VERY HIGH",
+          "impact": "Procurement cycle exceeds 12 months. Deal blocked at parent level.",
+          "mitigation": "Monitor for increased autonomy. If Reata gains independent tooling budget, re-evaluate. Consider Biogen as Strategic tier customer (Customer #10+)."
+        }
+      ]
+    },
+    {
+      "id": "TGT-004",
+      "company": "Kymera Therapeutics",
+      "tier": 2,
+      "risks": [
+        {
+          "risk_id": "R-013",
+          "risk": "Sanofi partnership complexity — key programs (IRAK4) partnered. Indication decisions may require Sanofi input.",
+          "severity": "MEDIUM",
+          "probability": "MEDIUM",
+          "impact": "Limited scope for pilot — may be restricted to wholly-owned programs.",
+          "mitigation": "Scope pilot to wholly-owned STAT3 and MDM2 programs. If successful, expand to partnered programs with Sanofi awareness."
+        }
+      ]
+    }
+  ],
+
+  "cross_account_risks": [
+    {
+      "risk_id": "R-CROSS-001",
+      "risk": "Multiple Tier 1 accounts have cash runway concerns (Amylyx, Ventyx). Balancing urgency with financial risk.",
+      "affected_accounts": ["TGT-009", "TGT-020"],
+      "mitigation": "Balance pipeline: 2 high-urgency high-risk accounts + 3+ stable commercial-revenue accounts. Don't over-index on distressed companies."
+    },
+    {
+      "risk_id": "R-CROSS-002",
+      "risk": "Partnership complexity across multiple accounts (Arvinas/Pfizer, Kymera/Sanofi, Prothena/BMS+NovoNordisk). Partnered assets may be inaccessible.",
+      "affected_accounts": ["TGT-003", "TGT-004", "TGT-022"],
+      "mitigation": "Standard pilot scope clause: 'Synthera pilot applies to wholly-owned pipeline programs. Partnered programs may be added with partner consent.'"
+    },
+    {
+      "risk_id": "R-CROSS-003",
+      "risk": "Data sharing reluctance — biotech companies protective of pipeline data. May limit data scope or refuse to share internal assay data.",
+      "affected_accounts": "ALL",
+      "mitigation": "Pilot agreement includes data scope: minimum = compound names + SMILES + current indication + development stage. Synthera can run with this. Additional internal data increases evidence quality but is not required."
+    },
+    {
+      "risk_id": "R-CROSS-004",
+      "risk": "Executive name accuracy — CSO/VP R&D names from knowledge base. Biotech executive turnover is ~15-20% annually. Some names will be stale.",
+      "affected_accounts": "ALL",
+      "mitigation": "Verify ALL executive names via LinkedIn Sales Navigator before first outreach. Update decision_maker_map.json within 24 hours of verified changes."
+    }
+  ],
+
+  "risk_summary": {
+    "total_flagged_accounts": 12,
+    "critical_risks": 1,
+    "high_risks": 4,
+    "medium_risks": 6,
+    "low_risks": 2,
+    "most_common_risk": "Partnership complexity limiting pipeline scope (3 accounts)",
+    "highest_impact_risk": "R-010: Recursion competitive threat — could damage reputation if mishandled",
+    "most_likely_risk": "R-004/R-013: Partnership complexity — nearly certain to affect scope for partnered accounts"
+  }
+}

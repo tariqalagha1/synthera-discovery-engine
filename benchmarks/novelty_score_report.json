@@ -1,0 +1,100 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "HIST-sildenafil",
+      "novelty_tier": "REPURPOSED",
+      "novelty_bonus": 0.025,
+      "adjusted_confidence": 0.82
+    },
+    {
+      "candidate_id": "HIST-minoxidil",
+      "novelty_tier": "REPURPOSED",
+      "novelty_bonus": 0.015,
+      "adjusted_confidence": 0.715
+    },
+    {
+      "candidate_id": "HIST-thalidomide",
+      "novelty_tier": "REPURPOSED",
+      "novelty_bonus": 0.01,
+      "adjusted_confidence": 0.0
+    },
+    {
+      "candidate_id": "HIST-bupropion",
+      "novelty_tier": "REPURPOSED",
+      "novelty_bonus": 0.02,
+      "adjusted_confidence": 0.7025
+    },
+    {
+      "candidate_id": "HIST-semaglutide",
+      "novelty_tier": "EXPANDED_USE",
+      "novelty_bonus": 0.0,
+      "adjusted_confidence": 0.785
+    },
+    {
+      "candidate_id": "HIST-propranolol",
+      "novelty_tier": "REPURPOSED",
+      "novelty_bonus": 0.015,
+      "adjusted_confidence": 0.755
+    },
+    {
+      "candidate_id": "HIST-metformin",
+      "novelty_tier": "EXPANDED_USE",
+      "novelty_bonus": 0.0,
+      "adjusted_confidence": 0.7175
+    },
+    {
+      "candidate_id": "PROS-001",
+      "novelty_tier": "TRULY_NOVEL",
+      "novelty_bonus": 0.1,
+      "adjusted_confidence": 0.675
+    },
+    {
+      "candidate_id": "PROS-002",
+      "novelty_tier": "EXPANDED_USE",
+      "novelty_bonus": 0.0,
+      "adjusted_confidence": 0.6625
+    },
+    {
+      "candidate_id": "PROS-003",
+      "novelty_tier": "TRULY_NOVEL",
+      "novelty_bonus": 0.08,
+      "adjusted_confidence": 0.305
+    },
+    {
+      "candidate_id": "PROS-004",
+      "novelty_tier": "TRULY_NOVEL",
+      "novelty_bonus": 0.08,
+      "adjusted_confidence": 0.725
+    },
+    {
+      "candidate_id": "PROS-005",
+      "novelty_tier": "REPURPOSED",
+      "novelty_bonus": 0.005,
+      "adjusted_confidence": 0.7625
+    },
+    {
+      "candidate_id": "PROS-006",
+      "novelty_tier": "TRULY_NOVEL",
+      "novelty_bonus": 0.08,
+      "adjusted_confidence": 0.335
+    },
+    {
+      "candidate_id": "PROS-007",
+      "novelty_tier": "REPURPOSED",
+      "novelty_bonus": 0.01,
+      "adjusted_confidence": 0.6275
+    },
+    {
+      "candidate_id": "PROS-008",
+      "novelty_tier": "TRULY_NOVEL",
+      "novelty_bonus": 0.1,
+      "adjusted_confidence": 0.485
+    }
+  ],
+  "novelty_distribution": {
+    "TRULY_NOVEL": 5,
+    "REPURPOSED": 7,
+    "EXPANDED_USE": 3,
+    "KNOWN_INDICATION": 0
+  }
+}

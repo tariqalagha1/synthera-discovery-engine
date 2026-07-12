@@ -1,0 +1,66 @@
+{
+  "snapshot_id": "SNAP-thalidomide-1964",
+  "drug_name": "thalidomide",
+  "rediscovered_indication": "Erythema nodosum leprosum (ENL) / Multiple myeloma",
+  "cutoff_year": 1964,
+  "total_pre_cutoff": 1,
+  "total_post_cutoff": 3,
+  "records": [
+    {
+      "record_id": "THAL-001",
+      "evidence_type": "PUBLICATION",
+      "source": "Lancet",
+      "title": "Thalidomide and congenital abnormalities",
+      "summary": "McBride letter identifying thalidomide as the cause of the phocomelia epidemic.",
+      "publication_year": 1961,
+      "authors": "McBride WG",
+      "journal": "Lancet",
+      "doi": "",
+      "pmid": "1500001",
+      "relevance_score": 0.6
+    }
+  ],
+  "filtered_out": [
+    {
+      "record_id": "THAL-002",
+      "evidence_type": "CASE_REPORT",
+      "source": "Clin Pharmacol Ther",
+      "title": "Thalidomide in the treatment of lepra reactions",
+      "summary": "Dr. Sheskin gave thalidomide to a leprosy patient with ENL for insomnia \u2014 the patient's skin lesions dramatically improved within 48 hours.",
+      "publication_year": 1965,
+      "authors": "Sheskin J",
+      "journal": "Clin Pharmacol Ther",
+      "doi": "",
+      "pmid": "1500002",
+      "relevance_score": 0.98
+    },
+    {
+      "record_id": "THAL-003",
+      "evidence_type": "MECHANISM",
+      "source": "Science",
+      "title": "Thalidomide inhibits TNF-alpha production",
+      "summary": "Immunomodulatory mechanism discovered. POST-DISCOVERY for ENL indication.",
+      "publication_year": 1993,
+      "authors": "Sampaio EP",
+      "journal": "J Exp Med",
+      "doi": "",
+      "pmid": "9900002",
+      "relevance_score": 0.9
+    },
+    {
+      "record_id": "THAL-004",
+      "evidence_type": "PUBLICATION",
+      "source": "NEJM",
+      "title": "Thalidomide in multiple myeloma",
+      "summary": "Anti-angiogenic activity via cereblon identified. POST-ENL-DISCOVERY, but relevant for myeloma indication.",
+      "publication_year": 1999,
+      "authors": "Singhal S",
+      "journal": "NEJM",
+      "doi": "",
+      "pmid": "9900003",
+      "relevance_score": 0.95
+    }
+  ],
+  "frozen_at": "2026-07-10T18:01:03.226095",
+  "snapshot_hash": "fa94f6a4e8d6df22"
+}

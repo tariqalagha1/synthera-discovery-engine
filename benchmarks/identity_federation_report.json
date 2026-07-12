@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-07-11T08:17:24.390117+00:00",
+  "total_providers": 2,
+  "active_providers": 2,
+  "providers": [
+    {
+      "provider_id": "a628a326-3a5b-4204-990e-e0c46897f749",
+      "tenant_id": "7d8e2eaa-8030-4736-adb9-160d6297e4a1",
+      "name": "AzureAD",
+      "protocol": "OIDC",
+      "issuer_url": "https://login.microsoftonline.com/pharmacorp",
+      "status": "ACTIVE",
+      "created_at": "2026-07-11T08:17:24.389717+00:00"
+    },
+    {
+      "provider_id": "6c764ac5-d54e-4b96-b3d0-639d20286692",
+      "tenant_id": "d873fe92-e965-48d6-9468-17d71b5ca8f9",
+      "name": "Okta",
+      "protocol": "SAML",
+      "issuer_url": "https://biotech.okta.com",
+      "status": "ACTIVE",
+      "created_at": "2026-07-11T08:17:24.389764+00:00"
+    }
+  ],
+  "by_protocol": {
+    "OIDC": 1,
+    "SAML": 1,
+    "LDAP": 0,
+    "CUSTOM": 0
+  }
+}

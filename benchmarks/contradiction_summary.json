@@ -1,0 +1,37 @@
+{
+  "total_contradictions": 290,
+  "hypotheses": [
+    {
+      "candidate_id": "PROS-001",
+      "contradictions": 37
+    },
+    {
+      "candidate_id": "PROS-002",
+      "contradictions": 36
+    },
+    {
+      "candidate_id": "PROS-003",
+      "contradictions": 36
+    },
+    {
+      "candidate_id": "PROS-004",
+      "contradictions": 37
+    },
+    {
+      "candidate_id": "PROS-005",
+      "contradictions": 36
+    },
+    {
+      "candidate_id": "PROS-006",
+      "contradictions": 36
+    },
+    {
+      "candidate_id": "PROS-007",
+      "contradictions": 35
+    },
+    {
+      "candidate_id": "PROS-008",
+      "contradictions": 37
+    }
+  ]
+}

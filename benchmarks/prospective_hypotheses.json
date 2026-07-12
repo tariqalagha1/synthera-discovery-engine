@@ -1,0 +1,192 @@
+{
+  "report_id": "PROS-0102-001",
+  "metrics": {
+    "total_candidates": 8,
+    "governance_passed": 8,
+    "governance_failed": 0,
+    "high_confidence": 8,
+    "moderate_confidence": 0,
+    "low_confidence": 0,
+    "speculative": 0,
+    "average_evidence_domains": 7.0
+  },
+  "results": [
+    {
+      "candidate_id": "PROS-001",
+      "drug_name": "metformin",
+      "proposed_indication": "Frailty prevention in elderly",
+      "passed_governance": true,
+      "lifecycle_stage": "COMPLETE",
+      "confidence": 0.73,
+      "evidence_domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "contradictions_count": 37,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED",
+      "error": ""
+    },
+    {
+      "candidate_id": "PROS-002",
+      "drug_name": "propranolol",
+      "proposed_indication": "Infantile hemangioma \u2014 expanded use",
+      "passed_governance": true,
+      "lifecycle_stage": "COMPLETE",
+      "confidence": 0.73,
+      "evidence_domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "contradictions_count": 36,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED",
+      "error": ""
+    },
+    {
+      "candidate_id": "PROS-003",
+      "drug_name": "naltrexone",
+      "proposed_indication": "Low-dose naltrexone (LDN) for fibromyalgia",
+      "passed_governance": true,
+      "lifecycle_stage": "COMPLETE",
+      "confidence": 0.73,
+      "evidence_domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "contradictions_count": 36,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED",
+      "error": ""
+    },
+    {
+      "candidate_id": "PROS-004",
+      "drug_name": "metformin",
+      "proposed_indication": "COVID-19 severity reduction in high-risk patients",
+      "passed_governance": true,
+      "lifecycle_stage": "COMPLETE",
+      "confidence": 0.73,
+      "evidence_domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "contradictions_count": 37,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED",
+      "error": ""
+    },
+    {
+      "candidate_id": "PROS-005",
+      "drug_name": "colchicine",
+      "proposed_indication": "Secondary prevention of cardiovascular events",
+      "passed_governance": true,
+      "lifecycle_stage": "COMPLETE",
+      "confidence": 0.73,
+      "evidence_domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "contradictions_count": 36,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED",
+      "error": ""
+    },
+    {
+      "candidate_id": "PROS-006",
+      "drug_name": "donepezil",
+      "proposed_indication": "Prevention of postoperative delirium in elderly",
+      "passed_governance": true,
+      "lifecycle_stage": "COMPLETE",
+      "confidence": 0.73,
+      "evidence_domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "contradictions_count": 36,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED",
+      "error": ""
+    },
+    {
+      "candidate_id": "PROS-007",
+      "drug_name": "sildenafil",
+      "proposed_indication": "Raynaud's phenomenon \u2014 severe, refractory",
+      "passed_governance": true,
+      "lifecycle_stage": "COMPLETE",
+      "confidence": 0.73,
+      "evidence_domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "contradictions_count": 35,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED",
+      "error": ""
+    },
+    {
+      "candidate_id": "PROS-008",
+      "drug_name": "metformin",
+      "proposed_indication": "Chemotherapy-induced peripheral neuropathy prevention",
+      "passed_governance": true,
+      "lifecycle_stage": "COMPLETE",
+      "confidence": 0.73,
+      "evidence_domains_found": [
+        "Literature",
+        "Ethnomedicine",
+        "RWE",
+        "Serendipity",
+        "Mechanism",
+        "TxGNN",
+        "DeepChem"
+      ],
+      "mechanism_plausibility": "LOW \u2014 limited or indirect evidence",
+      "safety_score": 0.85,
+      "contradictions_count": 37,
+      "recommendation": "EXPERT_REVIEW_RECOMMENDED",
+      "error": ""
+    }
+  ],
+  "generated_at": "2026-07-10T18:04:30.146894"
+}

@@ -1,0 +1,85 @@
+{
+  "study_id": "REAL-STUDY-014",
+  "het_mission": "HET-002",
+  "target": "GLP-1 Receptor Agonists \u2192 Neurodegenerative Disease Prevention (AD + PD)",
+  "mission_type": "Drug Repurposing Investigation",
+  "start_time": "2026-07-12T12:00:51.731302+00:00",
+  "completion_time": "2026-07-12T12:00:51.741405+00:00",
+  "executive_summary": {
+    "decision": "ADVANCE WITH RESERVATIONS",
+    "confidence": "MODERATE (0.58)",
+    "summary": "GLP-1 RAs show a consistent observational signal for 15-20% reduced dementia risk across multiple independent registries. Preclinical neuroprotection data is robust in animal models. However: (1) ALL human evidence is observational \u2014 no Phase III confirmation, (2) ELAD trial missed primary endpoint, (3) BBB penetration for currently approved GLP-1 RAs is poor (~1-2% brain/plasma), (4) EVOKE results are pending and gate-determining, (5) sarcopenia risk in elderly is a safety concern. ADVANCE WITH RESERVATIONS \u2014 4 conditions attached."
+  },
+  "evidence_by_domain": {
+    "EPIDEMIOLOGY": {
+      "confidence": 0.62,
+      "tier": 2,
+      "findings_for": 4,
+      "findings_against": 4
+    },
+    "MECHANISM": {
+      "confidence": 0.55,
+      "tier": 3,
+      "findings_for": 6,
+      "findings_against": 5
+    },
+    "CLINICAL_TRIALS": {
+      "confidence": 0.4,
+      "tier": 3,
+      "findings_for": 3,
+      "findings_against": 5
+    },
+    "SAFETY": {
+      "confidence": 0.75,
+      "tier": 2,
+      "findings_for": 3,
+      "findings_against": 4
+    },
+    "REGULATORY": {
+      "confidence": 0.55,
+      "tier": 3,
+      "findings_for": 2,
+      "findings_against": 4
+    },
+    "COMMERCIAL": {
+      "confidence": 0.65,
+      "tier": 4,
+      "findings_for": 3,
+      "findings_against": 5
+    }
+  },
+  "committee": {
+    "decision": "APPROVE_WITH_RESERVATIONS",
+    "confidence": "MODERATE",
+    "dissent": "MECHANISM_REP voted LOW confidence \u2014 BBB penetration concern preserved"
+  },
+  "organizational_behavior": {
+    "layers_active": 10,
+    "specialists_deployed": 6,
+    "review_boards": 4,
+    "review_findings": 9,
+    "translational_conditions": 3,
+    "quality_gates": 6,
+    "governance_violations": 0,
+    "committee_dissent": true,
+    "dissent_preserved": true,
+    "provenance_intact": true
+  },
+  "conditions": [
+    "Major resource commitment contingent on EVOKE trial results",
+    "CSF pharmacokinetic data confirming therapeutic brain exposure before Phase III",
+    "Body composition monitoring mandatory in all neuroprotection trials",
+    "Resistance exercise co-intervention to mitigate sarcopenia risk"
+  ],
+  "contingencies": {
+    "if_evoke_positive": "UPGRADE to ADVANCE \u2014 confirmatory Phase III evidence supports full development",
+    "if_evoke_negative": "DOWNGRADE to DEFER or REJECT \u2014 mechanism may still be viable with brain-penetrant agonists but currently approved drugs lack evidence",
+    "if_csf_pk_no_penetration": "DOWNGRADE \u2014 mechanism becomes indirect-only, fundamentally changing development strategy"
+  },
+  "applied_skills": [
+    "SYNTHERA-COMMITTEE-DISAGREEMENT",
+    "SYNTHERA-SCIENTIFIC-CONTRADICTION-PRESERVATION",
+    "SYNTHERA-TRANSLATIONAL-TRIAL-PROTECTION"
+  ],
+  "primary_finding": "GLP-1 RAs show a genuine but unproven signal for neurodegenerative disease prevention. The strongest observational signal in the world does not substitute for a randomized trial. EVOKE results are the gate-determining event."
+}

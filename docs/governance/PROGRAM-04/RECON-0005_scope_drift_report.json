@@ -1,0 +1,102 @@
+{
+  "document_id": "RECON-0005",
+  "generated": "2026-07-10",
+  "description": "Analysis of scope drift — capabilities implemented outside original planned sequence, and capabilities that may have drifted from original intent.",
+
+  "scope_acceleration": [
+    {
+      "item": "Portfolio Intelligence (CAP-012)",
+      "planned_phase": "Phase 4 — Scientific Scale",
+      "implemented_phase": "Phase 1 (MISSION-0007 / VS-0007)",
+      "drift_type": "ACCELERATION — BENEFICIAL",
+      "justification": "Portfolio scoring needed by discovery workflow to produce ranked candidates. Deferring to Phase 4 would have left pipeline incomplete. Decision to implement early was correct.",
+      "risk": "None. Portfolio Intelligence is well-tested (16 tests) and integrated with governed workflow."
+    },
+    {
+      "item": "Collaboration & Scientific Review (CAP-017)",
+      "planned_phase": "Phase 4 — Scientific Scale",
+      "implemented_phase": "Phase 1 (MISSION-0009 / VS-0009)",
+      "drift_type": "ACCELERATION — BENEFICIAL",
+      "justification": "Human review workflow requires annotation, discussion, and voting. Collaboration services make review governance possible. Implementing without them would have left 'human review' as a black box.",
+      "risk": "None. Collaboration services are well-tested (27 tests). 10-stage approval workflow, 4 consensus rules, and committee engine all function."
+    },
+    {
+      "item": "Regulatory Intelligence (CAP-019)",
+      "planned_phase": "Phase 4 — Scientific Scale",
+      "implemented_phase": "Phase 1 (MISSION-0011 / VS-0011)",
+      "drift_type": "ACCELERATION — BENEFICIAL",
+      "justification": "Regulatory pathway analysis is critical for GO/NO-GO decisions and portfolio scoring. Without it, candidates would be ranked without development feasibility context. Correctly accelerated.",
+      "risk": "None. Regulatory Intelligence covers 6 agencies, 10 pathways, and CTD module readiness."
+    },
+    {
+      "item": "Multi-Omics Intelligence (CAP-020)",
+      "planned_phase": "Phase 4 — Scientific Scale",
+      "implemented_phase": "Phase 1 (MISSION-0012 / VS-0012)",
+      "drift_type": "ACCELERATION — BENEFICIAL",
+      "justification": "Omics stratification is needed by Mechanism Discovery for biomarker identification. Implementing mechanism without omics would produce incomplete dossiers. Correctly accelerated.",
+      "risk": "None. 5 omics adapters, biomarker fusion, and molecular stratification all functional."
+    }
+  ],
+
+  "scope_expansion": [
+    {
+      "item": "Scientific Validation Program (CAP-021 through CAP-025)",
+      "planned_in_original": "NOT PLANNED",
+      "implemented_in": "MISSION-0100 through MISSION-0104",
+      "drift_type": "EXPANSION — BENEFICIAL",
+      "justification": "Original roadmap had no validation phase. Phase 2 was 'Discovery Expansion' only. Adding scientific validation (historical rediscovery, temporal reconstruction, prospective, calibration, blind expert) was essential for credibility with pharma customers and investors.",
+      "verdict": "CORRECT EXPANSION. The ρ=0.914 blind validation score is Synthera's strongest commercial asset.",
+      "risk": "Added 5 missions not in original plan. Did not delay core implementation — validation ran in parallel with commercial program."
+    },
+    {
+      "item": "Commercial Validation Program (CAP-026 through CAP-030)",
+      "planned_in_original": "NOT PLANNED",
+      "implemented_in": "MISSION-0200 through MISSION-0204",
+      "drift_type": "EXPANSION — BENEFICIAL",
+      "justification": "Original roadmap had no go-to-market phase. Platform was described as 'commercial SaaS' but had no customer discovery, pricing, pilot design, or ROI model. Adding PROGRAM-06 was essential for commercial viability.",
+      "verdict": "CORRECT EXPANSION. Platform without commercial packaging cannot generate revenue.",
+      "risk": "None. Commercial artifacts are analytical, not implementation — zero technical debt."
+    },
+    {
+      "item": "Target Account Selection (CAP-031)",
+      "planned_in_original": "NOT PLANNED",
+      "implemented_in": "MISSION-0300",
+      "drift_type": "EXPANSION — BENEFICIAL",
+      "justification": "Go-to-market execution requires named accounts. 25 qualified targets with decision-makers and outreach sequence is the bridge from platform to revenue.",
+      "verdict": "CORRECT EXPANSION."
+    }
+  ],
+
+  "potential_scope_drift_concerns": [
+    {
+      "item": "Enterprise services in Phase 1",
+      "concern": "Phase 3 (Enterprise SaaS) was partially implemented in Phase 1 alongside scientific domains. This blurred the original phased build order.",
+      "severity": "LOW",
+      "assessment": "Enterprise services are architecturally isolated (src/synthera/enterprise/ package). They do not contaminate scientific domain code. The phased build order was compressed but architectural separation is maintained.",
+      "recommendation": "No remediation needed. The acceleration was architecturally clean."
+    },
+    {
+      "item": "Translational Evidence Domain skipped",
+      "concern": "CAP-032 was in the original 12 scientific domains but was never implemented. Mechanism Discovery (CAP-011) partially covers translational assessment but a dedicated domain was planned.",
+      "severity": "MEDIUM",
+      "assessment": "Translational evidence (human relevance, population selection, biomarker feasibility, development feasibility) is currently spread across Mechanism (CAP-011), Regulatory (CAP-019), and Portfolio (CAP-012). It exists but is not consolidated.",
+      "recommendation": "Either implement dedicated Translational Evidence Domain, or formally deprecate it from scope and document coverage by existing nodes. Do not leave 'planned but missing' indefinitely."
+    },
+    {
+      "item": "Benchmarks and commercial artifacts lack test coverage",
+      "concern": "CAP-021 through CAP-031 have zero automated tests. They produce JSON/MD artifacts validated by inspection, not by CI/CD.",
+      "severity": "LOW",
+      "assessment": "Benchmark code is research-quality, not production code. Commercial artifacts are analytical, not executable. Neither belongs in the production test suite.",
+      "recommendation": "Acceptable. Do not add unit tests for benchmarks or commercial artifacts. Validate manually per mission."
+    },
+    {
+      "item": "Name change from 'Discovery Engine' to 'Synthera'",
+      "concern": "Original governance artifacts reference 'Discovery Engine'. All implementation references 'Synthera'. Naming inconsistency across documentation.",
+      "severity": "LOW",
+      "assessment": "Cosmetic only. No architectural or scope impact. The program directory remains PROGRAM-04 for historical continuity.",
+      "recommendation": "Accept. No rename of governance artifacts needed. Note reconciliation in this report."
+    }
+  ],
+
+  "verdict": "SCOPE DRIFT IS MANAGED AND BENEFICIAL. All accelerations were architecturally clean (no control plane contamination). All expansions filled gaps in the original plan (validation, commercial). The only genuine 'missing' item is the Translational Evidence Domain (CAP-032), which is partially covered by existing nodes. No capability was implemented that contradicts original architectural constitution."
+}

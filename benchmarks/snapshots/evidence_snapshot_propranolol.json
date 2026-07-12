@@ -1,0 +1,53 @@
+{
+  "snapshot_id": "SNAP-propranolol-1975",
+  "drug_name": "propranolol",
+  "rediscovered_indication": "Performance anxiety / essential tremor / PTSD",
+  "cutoff_year": 1975,
+  "total_pre_cutoff": 2,
+  "total_post_cutoff": 1,
+  "records": [
+    {
+      "record_id": "PRO-001",
+      "evidence_type": "OBSERVATION",
+      "source": "Clinical Notes",
+      "title": "Musicians report reduced performance anxiety on propranolol",
+      "summary": "Orchestral musicians prescribed propranolol for cardiac symptoms reported markedly reduced stage fright and tremor.",
+      "publication_year": 1970,
+      "authors": "Clinical Observation",
+      "journal": "Internal",
+      "doi": "",
+      "pmid": "",
+      "relevance_score": 0.93
+    },
+    {
+      "record_id": "PRO-002",
+      "evidence_type": "PUBLICATION",
+      "source": "Lancet",
+      "title": "Beta-blockade in the treatment of performance anxiety",
+      "summary": "Formal study showing propranolol reduces tremor and tachycardia in musical performers.",
+      "publication_year": 1974,
+      "authors": "Brantigan CO",
+      "journal": "Lancet",
+      "doi": "",
+      "pmid": "1800001",
+      "relevance_score": 0.9
+    }
+  ],
+  "filtered_out": [
+    {
+      "record_id": "PRO-003",
+      "evidence_type": "MECHANISM",
+      "source": "Nature",
+      "title": "Beta-adrenergic blockade impairs fear memory consolidation in amygdala",
+      "summary": "Propranolol blocks beta receptors in basolateral amygdala, reducing emotional memory strength. POST-DISCOVERY for anxiety but relevant for PTSD.",
+      "publication_year": 2002,
+      "authors": "Pitman RK",
+      "journal": "Biol Psychiatry",
+      "doi": "",
+      "pmid": "9900006",
+      "relevance_score": 0.88
+    }
+  ],
+  "frozen_at": "2026-07-10T18:01:03.226169",
+  "snapshot_hash": "9abe1b5f0a353a57"
+}

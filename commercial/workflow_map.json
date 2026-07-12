@@ -1,0 +1,284 @@
+{
+  "map_id": "WFMP-0203-001",
+  "generated": "2026-07-10",
+  "platform": "Synthera Discovery OS v2",
+  "description": "End-to-end customer journey from first contact through renewal, with current durations, owners, handoffs, and friction points",
+
+  "stages": [
+    {
+      "stage": "ACQUISITION",
+      "duration_days": "14-30",
+      "steps": [
+        {
+          "step_id": "ACQ-001",
+          "name": "First Contact",
+          "trigger": "Inbound (conference, referral, publication, website)",
+          "owner": "Synthera GTM",
+          "duration": "1-3 days to respond",
+          "handoff_to": "ACQ-002",
+          "friction": "None — this is external"
+        },
+        {
+          "step_id": "ACQ-002",
+          "name": "Discovery Call",
+          "trigger": "Prospect responds to outreach",
+          "owner": "Synthera GTM",
+          "duration": "45-60 min call",
+          "handoff_to": "ACQ-003",
+          "friction": "Prospect may not have budget authority. May need 2-3 calls to reach decision-maker."
+        },
+        {
+          "step_id": "ACQ-003",
+          "name": "Qualification (Q1-Q7 Gates)",
+          "trigger": "Discovery call confirms interest",
+          "owner": "Synthera GTM",
+          "duration": "3-7 days",
+          "handoff_to": "ACQ-004 (if PASS) or TERMINATE",
+          "friction": "MANUAL: Q1-Q7 evaluated by GTM person from conversation notes. No automated qualification score. Risk: qualifying wrong prospects burns pilot capacity."
+        },
+        {
+          "step_id": "ACQ-004",
+          "name": "Pilot Proposal & Contract",
+          "trigger": "Qualification PASS",
+          "owner": "Synthera GTM + Customer Legal",
+          "duration": "5-14 days",
+          "handoff_to": "ONB-001",
+          "friction": "MODERATE: Legal review on both sides. NDA may already exist or need new one. Contract template exists but customization requests add delay."
+        }
+      ]
+    },
+    {
+      "stage": "ONBOARDING",
+      "duration_days": "14 (target) — 30 (max)",
+      "steps": [
+        {
+          "step_id": "ONB-001",
+          "name": "Kickoff Meeting",
+          "trigger": "Contract signed, $50K invoiced",
+          "owner": "Synthera Pilot Manager + Customer CSO",
+          "duration": "2 hours (meeting) + 24h (minutes distribution)",
+          "handoff_to": "ONB-002",
+          "friction": "LOW: Scheduling across executive + science team may take 1-2 weeks from contract signature."
+        },
+        {
+          "step_id": "ONB-002",
+          "name": "SSO Configuration",
+          "trigger": "Kickoff complete",
+          "owner": "Synthera Engineering + Customer IT",
+          "duration": "2-5 days",
+          "handoff_to": "ONB-003",
+          "friction": "MODERATE: Back-and-forth on metadata URL, certificate validation, group mapping. Customer IT may be slow to respond. Test user provisioning often has issues."
+        },
+        {
+          "step_id": "ONB-003",
+          "name": "Tenant Provisioning",
+          "trigger": "SSO configured (or can run in parallel)",
+          "owner": "Synthera Engineering",
+          "duration": "1-3 days",
+          "handoff_to": "ONB-004",
+          "friction": "LOW: Currently manual (CLI/script). Repeatable but not automated. Tenant ID, RBAC roles, workspace creation all done by engineer."
+        },
+        {
+          "step_id": "ONB-004",
+          "name": "Source Integration",
+          "trigger": "Tenant provisioned",
+          "owner": "Synthera Engineering",
+          "duration": "2-3 days",
+          "handoff_to": "ONB-005",
+          "friction": "LOW-MODERATE: 18 sources across 6 domains. API key rotation, rate limit configuration, health checks all manual. Most sources 'just work' but when one fails, debug cycle is 2-4 hours."
+        },
+        {
+          "step_id": "ONB-005",
+          "name": "Customer Data Ingestion",
+          "trigger": "Customer delivers data per kickoff scope",
+          "owner": "Customer Data Team → Synthera Pilot Manager",
+          "duration": "3-10 days (highly variable)",
+          "handoff_to": "ONB-006",
+          "friction": "HIGH: #1 onboarding bottleneck. Customer delivers incomplete/sparse/wrong-format data. Pilot Manager must chase, validate, and request corrections. Multiple cycles. Data format: CSV, Excel, PDF (worst), custom DB exports."
+        },
+        {
+          "step_id": "ONB-006",
+          "name": "Data Normalization & Mapping",
+          "trigger": "Data ingested",
+          "owner": "Synthera Pilot Manager + Scientific Analyst",
+          "duration": "2-4 days",
+          "handoff_to": "ONB-007",
+          "friction": "MODERATE: Manual mapping of customer compound names → DrugBank/ChEMBL/PubChem. Ambiguous mappings (synonyms, salt forms, research codes) require manual resolution. No automated fuzzy matching."
+        },
+        {
+          "step_id": "ONB-007",
+          "name": "Data Quality Audit",
+          "trigger": "Normalization complete",
+          "owner": "Synthera Pilot Manager",
+          "duration": "1 day",
+          "handoff_to": "ONB-008",
+          "friction": "LOW: Currently manual report generation. Standardizable."
+        },
+        {
+          "step_id": "ONB-008",
+          "name": "Mid-Onboarding Gate Review",
+          "trigger": "Quality audit report ready",
+          "owner": "Joint: Pilot Manager + Customer CSO",
+          "duration": "1 hour meeting + decision",
+          "handoff_to": "DSC-001 (if GO) or REMEDIATE",
+          "friction": "LOW: Gate is clear. GO/NO-GO decision is binary per checklist."
+        }
+      ]
+    },
+    {
+      "stage": "DISCOVERY",
+      "duration_days": "45 (days 15-60)",
+      "steps": [
+        {
+          "step_id": "DSC-001",
+          "name": "Submit Pipeline Candidates to Workflow",
+          "trigger": "Onboarding GO",
+          "owner": "Synthera Platform (automated)",
+          "duration": "Per-candidate: INTAKE→NORMALIZATION: 5-30 min",
+          "handoff_to": "DSC-002",
+          "friction": "LOW: Automated governed workflow. Candidates queued and processed."
+        },
+        {
+          "step_id": "DSC-002",
+          "name": "Evidence Stage: Multi-Domain Processing",
+          "trigger": "Normalization complete per candidate",
+          "owner": "Synthera Platform (automated)",
+          "duration": "Per candidate: 1-4 hours (parallel domain execution)",
+          "handoff_to": "DSC-003",
+          "friction": "LOW: Fully automated. Literature, RWE, Mechanism, Serendipity, Ethnomedicine, Omics all run in parallel where possible."
+        },
+        {
+          "step_id": "DSC-003",
+          "name": "Portfolio Scoring & Ranking",
+          "trigger": "All domain evidence collected per candidate",
+          "owner": "Synthera Platform (automated)",
+          "duration": "Per candidate: 5-15 min",
+          "handoff_to": "DSC-004",
+          "friction": "LOW: Automated scoring with component traceability."
+        },
+        {
+          "step_id": "DSC-004",
+          "name": "Human Review Gate",
+          "trigger": "Scoring complete, dossier ready",
+          "owner": "Synthera Platform → signals Customer Science Team",
+          "duration": "2-7 days (customer-dependent)",
+          "handoff_to": "DSC-005 (after review) or REJECT",
+          "friction": "HIGH: #1 discovery bottleneck. Customer science team reviews dossiers when they have time. No SLA. 2-7 day wait is normal. Some dossiers sit unreviewed for 14+ days. Platform cannot force human review — it's a governance feature, but it's also a pipeline blocker."
+        },
+        {
+          "step_id": "DSC-005",
+          "name": "First Review Meeting",
+          "trigger": "Science team has reviewed ≥ 3 dossiers",
+          "owner": "Joint: Pilot Manager + Customer Science Team",
+          "duration": "60-90 min meeting",
+          "handoff_to": "DSC-006",
+          "friction": "MODERATE: Scheduling. Science team may not all agree on which candidates to present. Pilot Manager must synthesize distributed feedback."
+        },
+        {
+          "step_id": "DSC-006",
+          "name": "Deep Dive: Novel Hypothesis Hunting",
+          "trigger": "First review identifies promising directions",
+          "owner": "Synthera Platform + Scientific Analyst",
+          "duration": "5-10 days",
+          "handoff_to": "DSC-007",
+          "friction": "MODERATE: Ethnomedicine, serendipity, and RWE are automated. But interpreting novel signals (e.g., 'this Ayurvedic compound has no Western literature') requires analyst judgment before presenting to customer."
+        },
+        {
+          "step_id": "DSC-007",
+          "name": "Regulatory & Portfolio Deep Dive",
+          "trigger": "Top candidates identified",
+          "owner": "Synthera Platform (automated for regulatory, portfolio)",
+          "duration": "2-3 days",
+          "handoff_to": "DEC-001",
+          "friction": "LOW: Automated. Regulatory pathway analysis, competitive landscape, exclusivity strategy all generated programmatically."
+        }
+      ]
+    },
+    {
+      "stage": "DECISION_SUPPORT",
+      "duration_days": "30 (days 61-90)",
+      "steps": [
+        {
+          "step_id": "DEC-001",
+          "name": "GO/NO-GO Recommendation Packages",
+          "trigger": "All deep dives complete",
+          "owner": "Synthera Scientific Analyst",
+          "duration": "3-5 days",
+          "handoff_to": "DEC-002",
+          "friction": "MODERATE: Analyst must synthesize multi-domain evidence into executive-readable format. Evidence chain must be traceable. Confidence components must be explained. Currently manual narrative construction."
+        },
+        {
+          "step_id": "DEC-002",
+          "name": "Customer Science Team Decision Review",
+          "trigger": "Recommendation packages delivered",
+          "owner": "Customer Science Team",
+          "duration": "5-14 days",
+          "handoff_to": "DEC-003",
+          "friction": "HIGH: Customer deliberates internally. Synthera has no visibility. May involve internal presentations, debates, additional data requests. Pilot Manager can only wait and follow up."
+        },
+        {
+          "step_id": "DEC-003",
+          "name": "ROI Report Draft",
+          "trigger": "Customer has made ≥ 1 decision OR sufficient data exists",
+          "owner": "Synthera Pilot Manager + Customer CSO",
+          "duration": "3-5 days",
+          "handoff_to": "DEC-004",
+          "friction": "MODERATE: Cost avoidance numbers must come from customer. Pilot Manager must extract estimates without making customer feel interrogated. 'What would Phase II have cost?' is a sensitive question."
+        },
+        {
+          "step_id": "DEC-004",
+          "name": "Final Presentation",
+          "trigger": "ROI report complete, hypotheses finalized",
+          "owner": "Joint: Pilot Manager + Customer CSO + Science Team",
+          "duration": "90 min meeting",
+          "handoff_to": "CONV-001",
+          "friction": "LOW: Scheduling only. Content is ready."
+        }
+      ]
+    },
+    {
+      "stage": "CONVERSION",
+      "duration_days": "14-30 (days 90-120)",
+      "steps": [
+        {
+          "step_id": "CONV-001",
+          "name": "Conversion Decision",
+          "trigger": "Final presentation",
+          "owner": "Customer CSO",
+          "duration": "0-14 days",
+          "handoff_to": "CONV-002 (if YES) or CLOSE",
+          "friction": "MODERATE: CSO may need board approval, budget cycle alignment, or competitive review. Conversion playbook addresses this but can't eliminate it."
+        },
+        {
+          "step_id": "CONV-002",
+          "name": "Contract Execution",
+          "trigger": "Verbal YES",
+          "owner": "Synthera + Customer Legal",
+          "duration": "5-14 days",
+          "handoff_to": "CONV-003",
+          "friction": "LOW: Standard contract with pre-agreed terms from pilot. Should be fast."
+        },
+        {
+          "step_id": "CONV-003",
+          "name": "Post-Conversion Expansion",
+          "trigger": "Contract executed",
+          "owner": "Synthera CSM",
+          "duration": "Ongoing",
+          "handoff_to": "RENEWAL",
+          "friction": "LOW: Established onboarding-to-CSM handoff. Additional seats, domains, training per expansion playbook."
+        }
+      ]
+    }
+  ],
+
+  "cross_stage_summary": {
+    "total_ideal_duration_days": 88,
+    "total_realistic_duration_days": 120,
+    "longest_stage": "Discovery (45 days ideal, 50+ realistic)",
+    "most_variable_step": "ONB-005 Customer Data Ingestion (3-10 days, outlier up to 21)",
+    "most_friction_stage": "Onboarding — 3 steps rated HIGH friction",
+    "handoff_count": 19,
+    "human_review_gates": 4,
+    "customer_dependent_steps": 8
+  }
+}

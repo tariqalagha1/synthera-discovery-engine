@@ -1,0 +1,79 @@
+[
+  {
+    "audit_id": "AUDIT-SNAP-sildenafil-1997",
+    "snapshot_id": "SNAP-sildenafil-1997",
+    "drug_name": "sildenafil",
+    "cutoff_year": 1997,
+    "total_records_checked": 5,
+    "post_cutoff_violations": 0,
+    "integrity_status": "PASS",
+    "violation_details": [],
+    "audited_at": "2026-07-10T18:01:03.226212"
+  },
+  {
+    "audit_id": "AUDIT-SNAP-minoxidil-1987",
+    "snapshot_id": "SNAP-minoxidil-1987",
+    "drug_name": "minoxidil",
+    "cutoff_year": 1987,
+    "total_records_checked": 4,
+    "post_cutoff_violations": 0,
+    "integrity_status": "PASS",
+    "violation_details": [],
+    "audited_at": "2026-07-10T18:01:03.226216"
+  },
+  {
+    "audit_id": "AUDIT-SNAP-thalidomide-1964",
+    "snapshot_id": "SNAP-thalidomide-1964",
+    "drug_name": "thalidomide",
+    "cutoff_year": 1964,
+    "total_records_checked": 4,
+    "post_cutoff_violations": 0,
+    "integrity_status": "PASS",
+    "violation_details": [],
+    "audited_at": "2026-07-10T18:01:03.226219"
+  },
+  {
+    "audit_id": "AUDIT-SNAP-bupropion-1996",
+    "snapshot_id": "SNAP-bupropion-1996",
+    "drug_name": "bupropion",
+    "cutoff_year": 1996,
+    "total_records_checked": 3,
+    "post_cutoff_violations": 0,
+    "integrity_status": "PASS",
+    "violation_details": [],
+    "audited_at": "2026-07-10T18:01:03.226221"
+  },
+  {
+    "audit_id": "AUDIT-SNAP-semaglutide-2020",
+    "snapshot_id": "SNAP-semaglutide-2020",
+    "drug_name": "semaglutide",
+    "cutoff_year": 2020,
+    "total_records_checked": 4,
+    "post_cutoff_violations": 0,
+    "integrity_status": "PASS",
+    "violation_details": [],
+    "audited_at": "2026-07-10T18:01:03.226223"
+  },
+  {
+    "audit_id": "AUDIT-SNAP-propranolol-1975",
+    "snapshot_id": "SNAP-propranolol-1975",
+    "drug_name": "propranolol",
+    "cutoff_year": 1975,
+    "total_records_checked": 3,
+    "post_cutoff_violations": 0,
+    "integrity_status": "PASS",
+    "violation_details": [],
+    "audited_at": "2026-07-10T18:01:03.226225"
+  },
+  {
+    "audit_id": "AUDIT-SNAP-metformin-2004",
+    "snapshot_id": "SNAP-metformin-2004",
+    "drug_name": "metformin",
+    "cutoff_year": 2004,
+    "total_records_checked": 5,
+    "post_cutoff_violations": 0,
+    "integrity_status": "PASS",
+    "violation_details": [],
+    "audited_at": "2026-07-10T18:01:03.226227"
+  }
+]

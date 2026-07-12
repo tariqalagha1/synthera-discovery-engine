@@ -1,0 +1,89 @@
+{
+  "mission": "BL-013",
+  "name": "Knowledge Registries",
+  "pattern": "Infrastructure Domain (Pattern I variant) \u2014 wraps scientific_state, builds institutional memory",
+  "package": "src/synthera/enterprise/registries/",
+  "files": [
+    "__init__.py",
+    "registry_types.py",
+    "evidence_registry.py",
+    "mechanism_registry.py",
+    "discovery_registry.py",
+    "contradiction_registry.py",
+    "registry_service.py"
+  ],
+  "architecture_constraints": {
+    "no_control_plane_changes": true,
+    "no_schema_changes": true,
+    "no_architecture_redesign": true,
+    "tenant_isolation_preserved": true,
+    "governance_preserved": true,
+    "negative_evidence_preserved": true,
+    "contradictions_preserved": true
+  },
+  "registries": {
+    "evidence_registry": "Cross-candidate drug-disease, biomarker, target indexing with deduplication and enrichment",
+    "mechanism_registry": "Mechanism-disease-target-pathway graph with bidirectional lookup",
+    "discovery_registry": "Hypothesis preservation \u2014 success AND failure, never suppressed",
+    "contradiction_registry": "Cross-candidate contradiction accumulation and ranking"
+  },
+  "certification_run": {
+    "tenant_id": "cert-registry-001",
+    "workflows_ingested": 2,
+    "evidence_entries": 7,
+    "unique_drugs": 2,
+    "unique_diseases": 3,
+    "unique_mechanisms": 2,
+    "unique_targets": 1,
+    "cross_referenced_entries": 2,
+    "reuse_rate": 0.2857,
+    "hypotheses_archived": 2,
+    "contradictions": 2,
+    "similar_queries_working": true,
+    "audit_chain_intact": true,
+    "by_category": {
+      "DRUG_DISEASE_PAIR": 3,
+      "MECHANISM": 3,
+      "TARGET": 1
+    },
+    "by_source_domain": {
+      "LITERATURE": 4,
+      "RWE": 2,
+      "MECHANISM": 2
+    },
+    "timestamp": "2026-07-11T09:56:48.218400+00:00"
+  },
+  "test_results": {
+    "registry_tests": 45,
+    "registry_passed": 45,
+    "registry_failed": 0,
+    "full_regression": 811,
+    "full_regression_passed": 811,
+    "full_regression_failed": 0
+  },
+  "regression_delta": {
+    "previous_total": 766,
+    "new_total": 811,
+    "new_tests": 45,
+    "zero_regressions": true
+  },
+  "contamination_analysis": {
+    "data_plane_modules": "ALL CLEAN \u2014 10/10 no registry imports",
+    "control_plane": "CLEAN \u2014 services.py unchanged",
+    "schema": "CLEAN \u2014 schema.py unchanged",
+    "cross_package": "CLEAN \u2014 registries does not import billing, sso_wizard, admin, onboarding, operations, identity, or data_plane"
+  },
+  "capabilities": {
+    "evidence_ingestion": "PASS",
+    "deduplication_and_enrichment": "PASS",
+    "cross_candidate_queries": "PASS",
+    "similar_evidence_search": "PASS",
+    "mechanism_target_graph": "PASS",
+    "hypothesis_preservation": "PASS",
+    "failed_hypothesis_never_lost": "PASS",
+    "contradiction_accumulation": "PASS",
+    "institutional_memory_analytics": "PASS",
+    "multi_tenant_isolation": "PASS",
+    "audit_trail_sha256": "PASS"
+  }
+}

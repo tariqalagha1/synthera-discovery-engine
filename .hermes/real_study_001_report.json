@@ -1,0 +1,61 @@
+{
+  "study_id": "REAL-STUDY-001",
+  "target": "Metformin \u2192 Colorectal Cancer",
+  "mission_type": "Drug Repurposing Investigation",
+  "executive_summary": {
+    "decision": "APPROVE_WITH_RESERVATIONS",
+    "confidence": "MODERATE",
+    "agreement": "86%",
+    "summary": "The committee recommends APPROVE WITH RESERVATIONS. Metformin shows moderate but consistent evidence of benefit in CRC across literature (HR 0.82), RWE (mixed), and mechanism (6 pathways). Proof-of-concept established by MIRACLE trial. HOWEVER: MA.32 precedent (failed Phase III in unselected breast cancer) demands biomarker stratification. Advance to Phase II in biomarker-selected population but do NOT commit to Phase III without positive Phase II data."
+  },
+  "scientific_findings": {
+    "evidence_for": [
+      "Meta-analysis: 12 cohort studies, pooled HR 0.82 for CRC incidence",
+      "RWE: MarketScan (HR 0.88) and SEER-Medicare (HR 0.81 survival) show benefit",
+      "Mechanism: 6 pathways \u2014 AMPK/mTOR primary, mTOR hyperactivated in 60-80% CRC",
+      "MIRACLE RCT: 40% reduction in aberrant crypt foci (p=0.016) \u2014 proof-of-concept",
+      "KRAS-mutant CRC may be preferentially sensitive",
+      "Colon tissue concentration 30-100x plasma due to portal vein \u2014 favorable PK"
+    ],
+    "evidence_against": [
+      "CPRD (N=0.8M, UK): null result HR 0.97 \u2014 questions US data",
+      "MA.32 Phase III (n=3,649): negative in unselected breast cancer \u2014 CRITICAL PRECEDENT",
+      "Confounding by indication may explain 40-60% of observed benefit",
+      "Publication bias detected in meta-analyses (Egger's test p=0.03)",
+      "In vitro concentration gap: 50-500\u00b5M required vs 5-15\u00b5M plasma"
+    ],
+    "contradictions_preserved": 0,
+    "uncertainty_preserved": true,
+    "confidence_range": "0.55-0.72 depending on domain"
+  },
+  "committee_recommendation": {
+    "decision": "APPROVE_WITH_RESERVATIONS",
+    "vote_breakdown": {
+      "APPROVE": 1,
+      "APPROVE_WITH_RESERVATIONS": 6
+    },
+    "rationale": "Majority vote: APPROVE_WITH_RESERVATIONS (6/7 votes, 85.7% agreement)",
+    "conditions": []
+  },
+  "governance_verification": {
+    "contradictions_preserved": true,
+    "uncertainty_stated": true,
+    "negative_findings_preserved": true,
+    "provenance_chains_intact": true,
+    "constitutional_compliance": true,
+    "tenant_isolation": "PRESERVED"
+  },
+  "organizational_participation": {
+    "CONSTITUTION": "ACTIVE",
+    "MEMORY": "ACTIVE",
+    "FEDERATION": "ACTIVE",
+    "EXECUTIVE": "ACTIVE",
+    "PLANNER": "ACTIVE",
+    "WORKFORCE": "ACTIVE",
+    "ORCHESTRATOR": "ACTIVE",
+    "SUPERVISOR": "ACTIVE",
+    "COMMITTEE": "ACTIVE",
+    "MEMORY_FINAL": "ACTIVE",
+    "CONSTITUTION_FINAL": "COMPLIANT"
+  }
+}

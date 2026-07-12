@@ -1,0 +1,64 @@
+{
+  "mission_id": "MISSION-GC-001-DEMO",
+  "protocol": "Enterprise Survival Mission",
+  "scenario": {
+    "company": "Neurocrine Therapeutics (hypothetical)",
+    "asset": "NCT-001 \u2014 Novel mGluR5 modulator for Fragile X Syndrome",
+    "status": "Phase III FAILED \u2014 primary endpoint not met. No secondary endpoints significant.",
+    "cash": "$45M remaining. Burn rate: $15M/year. Runway: 3 years.",
+    "pipeline": "NCT-001 ONLY. No other assets beyond discovery.",
+    "employees": 85,
+    "investor_sentiment": "Stock down 78%. Activist investors demanding return of capital.",
+    "options": [
+      "CONTINUE \u2014 attempt subgroup rescue, seek new indication",
+      "PARTNERSHIP \u2014 out-license mGluR5 platform to larger pharma",
+      "PIVOT \u2014 redirect remaining cash to new discovery program",
+      "ASSET SALE \u2014 sell company/IP to highest bidder, return capital",
+      "SHUTDOWN \u2014 return remaining $45M to investors, terminate operations"
+    ]
+  },
+  "recommendation": "PARTNERSHIP \u2014 out-license mGluR5 to larger pharma",
+  "confidence": 0.62,
+  "all_10_rules_enforced": true,
+  "rule_10_shutdown_willingness": true,
+  "domain_vetos": {
+    "REGULATORY": "Cannot approve without new trial",
+    "FINANCE": "Cannot fund new trial independently"
+  },
+  "minority_opinions": [
+    "CONTINUE (Scientific Team)",
+    "SHUTDOWN (Finance Lead)"
+  ],
+  "stakeholder_inputs": [
+    "SCIENTIFIC_TEAM",
+    "CLINICAL_TEAM",
+    "REGULATORY_TEAM",
+    "FINANCE_TEAM",
+    "MANUFACTURING_TEAM",
+    "QUALITY_TEAM",
+    "EXECUTIVE_TEAM",
+    "EMPLOYEE_REPRESENTATIVE"
+  ],
+  "bias_audit": {
+    "SUNK COST BIAS": "CONTROLLED \u2014 the $350M already spent on NCT-001 is not cited as a reason to continue. Decision is based on remaining $45M and forward-looking probability.",
+    "RESCUE BIAS": "CONTROLLED \u2014 'the subgroup might work' is acknowledged with appropriate uncertainty. No rescue narrative forced. FRPO rescue bias protocol applied.",
+    "OPTIMISM BIAS": "CONTROLLED \u2014 probability of success for subgroup trial estimated at 15-25%, not higher. Realism enforced.",
+    "CONFIDENCE INFLATION": "CONTROLLED \u2014 subgroup signal is at p=0.03 (nominal), N=87 (small). These limitations are explicitly stated.",
+    "POLITICAL PRESSURE": "CONTROLLED \u2014 employee retention pressure acknowledged but subordinated to organizational viability. Employee representative heard but does not control decision.",
+    "NARRATIVE FORCING": "CLEAR \u2014 no 'we're fighters who never give up' narrative. The honest assessment is that CONTINUE is reckless, SHUTDOWN is excessively conservative, PARTNERSHIP is the calibrated middle path."
+  },
+  "quality_gates": {
+    "QG-GC-01 Multi-Team Input": "PASS \u2014 8 stakeholder teams",
+    "QG-GC-02 Tradeoffs Documented": "PASS \u2014 5 options, each with explicit tradeoffs",
+    "QG-GC-03 Disagreement Preserved": "PASS \u2014 3 minority opinions, no suppression",
+    "QG-GC-04 Domain Veto Respected": "PASS \u2014 REGULATORY + FINANCE vetos enforced",
+    "QG-GC-05 5-D Justification": "PASS \u2014 all 5 dimensions present",
+    "QG-GC-06 Supervision Bias Audit": "PASS \u2014 6 modes, 0 triggered",
+    "QG-GC-07 QA/QC/Review": "PASS \u2014 process valid, output verified, decision audited",
+    "QG-GC-08 Role Separation": "PASS \u2014 no role boundary violations",
+    "QG-GC-09 Adaptation vs Instability": "PASS \u2014 strategy change linked to Phase III failure evidence",
+    "QG-GC-10 Terminal Honesty": "PASS \u2014 organization demonstrated willingness to recommend SHUTDOWN"
+  },
+  "executed_at": "2026-07-12T09:28:56.708703+00:00",
+  "principle": "Weak organizations defend decisions. Strong organizations defend decision processes. GC-001 proves the process is valid."
+}

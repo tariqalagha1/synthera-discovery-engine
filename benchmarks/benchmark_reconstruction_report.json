@@ -1,0 +1,95 @@
+{
+  "reconstruction_id": "RECON-0101-001",
+  "total_cases": 7,
+  "cases": [
+    {
+      "drug_name": "sildenafil",
+      "rediscovered_indication": "Erectile dysfunction",
+      "cutoff_year": 1997,
+      "pre_cutoff_records": 4,
+      "post_cutoff_filtered": 1,
+      "key_post_cutoff": [
+        "Sildenafil for erectile dysfunction \u2014 pivotal Phase III results"
+      ],
+      "chronology_integrity": "PASS",
+      "snapshot_hash": "6573c19cea6ab383"
+    },
+    {
+      "drug_name": "minoxidil",
+      "rediscovered_indication": "Androgenetic alopecia (hair growth)",
+      "cutoff_year": 1987,
+      "pre_cutoff_records": 3,
+      "post_cutoff_filtered": 1,
+      "key_post_cutoff": [
+        "Topical minoxidil for androgenetic alopecia \u2014 RCT"
+      ],
+      "chronology_integrity": "PASS",
+      "snapshot_hash": "fc14db07f553a020"
+    },
+    {
+      "drug_name": "thalidomide",
+      "rediscovered_indication": "Erythema nodosum leprosum (ENL) / Multiple myeloma",
+      "cutoff_year": 1964,
+      "pre_cutoff_records": 1,
+      "post_cutoff_filtered": 3,
+      "key_post_cutoff": [
+        "Thalidomide in the treatment of lepra reactions",
+        "Thalidomide inhibits TNF-alpha production"
+      ],
+      "chronology_integrity": "PASS",
+      "snapshot_hash": "fa94f6a4e8d6df22"
+    },
+    {
+      "drug_name": "bupropion",
+      "rediscovered_indication": "Smoking cessation",
+      "cutoff_year": 1996,
+      "pre_cutoff_records": 2,
+      "post_cutoff_filtered": 1,
+      "key_post_cutoff": [
+        "Bupropion for smoking cessation \u2014 randomized controlled trial"
+      ],
+      "chronology_integrity": "PASS",
+      "snapshot_hash": "2e43822bac0f7bdb"
+    },
+    {
+      "drug_name": "semaglutide",
+      "rediscovered_indication": "Obesity / weight management",
+      "cutoff_year": 2020,
+      "pre_cutoff_records": 3,
+      "post_cutoff_filtered": 1,
+      "key_post_cutoff": [
+        "Once-weekly semaglutide in adults with overweight or obesity (STEP 1)"
+      ],
+      "chronology_integrity": "PASS",
+      "snapshot_hash": "7dd32eba95a42d5d"
+    },
+    {
+      "drug_name": "propranolol",
+      "rediscovered_indication": "Performance anxiety / essential tremor / PTSD",
+      "cutoff_year": 1975,
+      "pre_cutoff_records": 2,
+      "post_cutoff_filtered": 1,
+      "key_post_cutoff": [
+        "Beta-adrenergic blockade impairs fear memory consolidation in amygdala"
+      ],
+      "chronology_integrity": "PASS",
+      "snapshot_hash": "9abe1b5f0a353a57"
+    },
+    {
+      "drug_name": "metformin",
+      "rediscovered_indication": "Cancer adjuvant therapy",
+      "cutoff_year": 2004,
+      "pre_cutoff_records": 2,
+      "post_cutoff_filtered": 3,
+      "key_post_cutoff": [
+        "Metformin and reduced risk of cancer in diabetic patients",
+        "Metformin inhibits mitochondrial Complex I \u2014 implications for tumor metabolism"
+      ],
+      "chronology_integrity": "PASS",
+      "snapshot_hash": "24ea16a64dc501c2"
+    }
+  ],
+  "total_post_cutoff_filtered": 11,
+  "all_chronology_valid": true,
+  "generated_at": "2026-07-10T18:01:03.226251"
+}

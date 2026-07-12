@@ -1,0 +1,87 @@
+{
+  "analysis_id": "TIER-0300-001",
+  "generated": "2026-07-10",
+
+  "tiers": {
+    "tier_1": {
+      "name": "Immediate Outreach",
+      "description": "Highest probability of pilot conversion within 90 days. Outreach this week. Expected to generate first paying customer.",
+      "criteria": "Score ≥ 77. Fit ≥ 80. Pain ≥ 78. Budget ≥ 55. Decision speed ≥ 70.",
+      "count": 10,
+      "accounts": [
+        {"rank": 1, "id": "TGT-002", "company": "Apellis Pharmaceuticals", "score": 88.2, "est_acv": 500000, "est_cycle_days": 45},
+        {"rank": 2, "id": "TGT-005", "company": "Intra-Cellular Therapies", "score": 86.1, "est_acv": 500000, "est_cycle_days": 60},
+        {"rank": 3, "id": "TGT-015", "company": "Pliant Therapeutics", "score": 81.0, "est_acv": 500000, "est_cycle_days": 45},
+        {"rank": 4, "id": "TGT-023", "company": "Xenon Pharmaceuticals", "score": 80.7, "est_acv": 500000, "est_cycle_days": 45},
+        {"rank": 5, "id": "TGT-009", "company": "Amylyx Pharmaceuticals", "score": 78.1, "est_acv": 250000, "est_cycle_days": 30},
+        {"rank": 6, "id": "TGT-001", "company": "Blueprint Medicines", "score": 84.9, "est_acv": 500000, "est_cycle_days": 75},
+        {"rank": 7, "id": "TGT-003", "company": "Arvinas", "score": 79.0, "est_acv": 500000, "est_cycle_days": 75},
+        {"rank": 8, "id": "TGT-016", "company": "Day One Biopharmaceuticals", "score": 78.6, "est_acv": 500000, "est_cycle_days": 50},
+        {"rank": 9, "id": "TGT-012", "company": "SpringWorks Therapeutics", "score": 79.0, "est_acv": 500000, "est_cycle_days": 60},
+        {"rank": 10, "id": "TGT-020", "company": "Ventyx Biosciences", "score": 77.6, "est_acv": 500000, "est_cycle_days": 35}
+      ],
+      "aggregate_metrics": {
+        "total_arr_potential": 4750000,
+        "avg_score": 81.3,
+        "avg_sales_cycle": 52,
+        "expected_conversions_12mo": 5,
+        "expected_arr_12mo": 2250000,
+        "therapeutic_areas": ["Complement Disease", "Neuroscience", "Fibrosis", "Ion Channels", "Neurodegeneration", "Oncology", "Protein Degradation", "Immunology"]
+      }
+    },
+    "tier_2": {
+      "name": "Nurture Within 6 Months",
+      "description": "Strong fit but lower urgency or longer decision cycle. Nurture with content, relationship building, and event-triggered outreach. Target pilot within 6 months.",
+      "criteria": "Score 69-76. Fit ≥ 70. May have budget constraints, decision velocity concerns, or ICP boundary issues (employee count, subsidiary status).",
+      "count": 12,
+      "accounts": [
+        {"rank": 11, "id": "TGT-019", "company": "Madrigal Pharmaceuticals", "score": 76.3, "trigger": "Post-Rezdiffra launch stabilization (Q2 2026)"},
+        {"rank": 12, "id": "TGT-024", "company": "TG Therapeutics", "score": 76.0, "trigger": "Briumvi market share milestone"},
+        {"rank": 13, "id": "TGT-004", "company": "Kymera Therapeutics", "score": 76.1, "trigger": "Next partnership announcement"},
+        {"rank": 14, "id": "TGT-008", "company": "Krystal Biotech", "score": 75.2, "trigger": "Vyjuvek revenue report / pipeline update"},
+        {"rank": 15, "id": "TGT-014", "company": "Crinetics Pharmaceuticals", "score": 75.0, "trigger": "60 days before first launch"},
+        {"rank": 16, "id": "TGT-021", "company": "Arcutis Biotherapeutics", "score": 74.9, "trigger": "Zoryve revenue milestone"},
+        {"rank": 17, "id": "TGT-017", "company": "Insmed", "score": 74.3, "trigger": "Brensocatib Phase III data"},
+        {"rank": 18, "id": "TGT-007", "company": "Ascendis Pharma", "score": 74.1, "trigger": "Pipeline update / new indication announcement"},
+        {"rank": 19, "id": "TGT-010", "company": "Nurix Therapeutics", "score": 73.8, "trigger": "Pipeline update / partnership milestone"},
+        {"rank": 20, "id": "TGT-011", "company": "Ultragenyx Pharmaceutical", "score": 69.9, "trigger": "Rare disease gene therapy program advancement"},
+        {"rank": 21, "id": "TGT-018", "company": "Akero Therapeutics", "score": 69.9, "trigger": "Phase III MASH data readout"},
+        {"rank": 22, "id": "TGT-022", "company": "Prothena Corporation", "score": 69.6, "trigger": "Partnership milestone or pipeline expansion"}
+      ],
+      "aggregate_metrics": {
+        "total_arr_potential": 5500000,
+        "avg_score": 73.8,
+        "expected_conversions_12mo": 3,
+        "expected_arr_12mo": 1500000,
+        "nurture_strategy": "Content marketing via white papers, conference presentations, and targeted LinkedIn outreach. No cold calls. Warm introductions through investor/advisor networks."
+      }
+    },
+    "tier_3": {
+      "name": "Monitor for Trigger Events",
+      "description": "Currently unsuitable for outreach due to competitive positioning, procurement barriers, or low urgency. Monitor for trigger events that change their status.",
+      "criteria": "Score < 55 OR competitive conflict OR subsidiary procurement barriers.",
+      "count": 3,
+      "accounts": [
+        {"rank": 23, "id": "TGT-006", "company": "Recursion Pharmaceuticals", "score": 54.8, "blocker": "AI drug discovery competitor — would see Synthera as competitive threat. Position as complement/governance layer. Monitor for: public statement seeking external validation, partnership for ethnomedicine/serendipity domains, Recursion OS governance gap acknowledged."},
+        {"rank": 24, "id": "TGT-013", "company": "Relay Therapeutics", "score": 50.9, "blocker": "AI drug discovery company — similar positioning challenge to Recursion. Monitor for: Dynamo platform limitation acknowledged, external validation need, indication selection bottleneck."},
+        {"rank": 25, "id": "TGT-025", "company": "Reata Pharmaceuticals (Biogen)", "score": 49.6, "blocker": "Biogen subsidiary — procurement routes through parent. Monitor for: increased subsidiary autonomy, new R&D leadership, Biogen restructuring that delegates tooling decisions to subsidiary level."}
+      ],
+      "monitoring_triggers": [
+        "Executive departure / new CSO or VP R&D hire",
+        "Major funding event (IPO, large private round, partnership)",
+        "Pipeline failure that creates urgency for repurposing",
+        "New indication announcement signaling repurposing openness",
+        "Partnership/collaboration announcement with AI/ML platform",
+        "Public statement about repurposing or lifecycle management strategy",
+        "Acquisition or restructuring that changes procurement dynamics"
+      ]
+    }
+  },
+
+  "tier_migration_rules": {
+    "t3_to_t2": "Tier 3 account hits a monitoring trigger → re-evaluate. If score improves to ≥ 69, promote to Tier 2.",
+    "t2_to_t1": "Tier 2 account hits a trigger event and urgency is HIGH → promote to Tier 1 for immediate outreach.",
+    "t1_to_t2": "Tier 1 account is unresponsive after 3 outreach attempts or has a major organizational change → demote to Tier 2 for re-nurturing.",
+    "offboard": "Account is acquired, exits pipeline-relevant therapeutic area, or explicitly declines → remove from target list."
+  }
+}

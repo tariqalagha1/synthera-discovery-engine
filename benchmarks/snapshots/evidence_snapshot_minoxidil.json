@@ -1,0 +1,66 @@
+{
+  "snapshot_id": "SNAP-minoxidil-1987",
+  "drug_name": "minoxidil",
+  "rediscovered_indication": "Androgenetic alopecia (hair growth)",
+  "cutoff_year": 1987,
+  "total_pre_cutoff": 3,
+  "total_post_cutoff": 1,
+  "records": [
+    {
+      "record_id": "MIN-001",
+      "evidence_type": "OBSERVATION",
+      "source": "Clinical Notes",
+      "title": "Hypertrichosis in hypertensive patients on minoxidil",
+      "summary": "Patients on oral minoxidil for refractory hypertension reported excessive hair growth on face, arms, and scalp.",
+      "publication_year": 1975,
+      "authors": "Upjohn Internal",
+      "journal": "Internal Safety Report",
+      "doi": "",
+      "pmid": "",
+      "relevance_score": 0.95
+    },
+    {
+      "record_id": "MIN-002",
+      "evidence_type": "PUBLICATION",
+      "source": "Lancet",
+      "title": "Minoxidil stimulates hair follicle proliferation in vitro",
+      "summary": "Topical minoxidil promotes dermal papilla cell proliferation and prolongs anagen phase.",
+      "publication_year": 1983,
+      "authors": "Headington JT",
+      "journal": "Lancet",
+      "doi": "",
+      "pmid": "1400001",
+      "relevance_score": 0.88
+    },
+    {
+      "record_id": "MIN-003",
+      "evidence_type": "MECHANISM",
+      "source": "J Invest Dermatol",
+      "title": "K+ channel opening and VEGF upregulation by minoxidil",
+      "summary": "Minoxidil activates ATP-sensitive K+ channels in hair follicle dermal papilla, inducing VEGF.",
+      "publication_year": 1986,
+      "authors": "Lachgar S",
+      "journal": "J Invest Dermatol",
+      "doi": "",
+      "pmid": "1400002",
+      "relevance_score": 0.85
+    }
+  ],
+  "filtered_out": [
+    {
+      "record_id": "MIN-004",
+      "evidence_type": "PUBLICATION",
+      "source": "NEJM",
+      "title": "Topical minoxidil for androgenetic alopecia \u2014 RCT",
+      "summary": "Phase III results. This is POST-DISCOVERY and should be filtered.",
+      "publication_year": 1989,
+      "authors": "DeVillez RL",
+      "journal": "NEJM",
+      "doi": "",
+      "pmid": "9900001",
+      "relevance_score": 0.99
+    }
+  ],
+  "frozen_at": "2026-07-10T18:01:03.226074",
+  "snapshot_hash": "fc14db07f553a020"
+}

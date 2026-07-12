@@ -1,0 +1,132 @@
+{
+  "validation_id": "CAL-VAL-0103-001",
+  "acceptance_criteria": {
+    "similar_candidates_different_scores": true,
+    "sparse_evidence_lowers_confidence": true,
+    "contradictions_lower_confidence": true,
+    "domain_contributions_traceable": true,
+    "confidence_range_meaningful": true
+  },
+  "results": [
+    {
+      "candidate_id": "HIST-sildenafil",
+      "adjusted_confidence": 0.82,
+      "confidence_tier": "HIGH",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.0,
+      "novelty_bonus": 0.025
+    },
+    {
+      "candidate_id": "HIST-minoxidil",
+      "adjusted_confidence": 0.715,
+      "confidence_tier": "HIGH",
+      "is_differentiated": false,
+      "contradiction_penalty": 0.0,
+      "novelty_bonus": 0.015
+    },
+    {
+      "candidate_id": "HIST-thalidomide",
+      "adjusted_confidence": 0.0,
+      "confidence_tier": "SPECULATIVE",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.24,
+      "novelty_bonus": 0.01
+    },
+    {
+      "candidate_id": "HIST-bupropion",
+      "adjusted_confidence": 0.7025,
+      "confidence_tier": "HIGH",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.0,
+      "novelty_bonus": 0.02
+    },
+    {
+      "candidate_id": "HIST-semaglutide",
+      "adjusted_confidence": 0.785,
+      "confidence_tier": "HIGH",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.0,
+      "novelty_bonus": 0.0
+    },
+    {
+      "candidate_id": "HIST-propranolol",
+      "adjusted_confidence": 0.755,
+      "confidence_tier": "HIGH",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.03,
+      "novelty_bonus": 0.015
+    },
+    {
+      "candidate_id": "HIST-metformin",
+      "adjusted_confidence": 0.7175,
+      "confidence_tier": "HIGH",
+      "is_differentiated": false,
+      "contradiction_penalty": 0.08,
+      "novelty_bonus": 0.0
+    },
+    {
+      "candidate_id": "PROS-001",
+      "adjusted_confidence": 0.675,
+      "confidence_tier": "MODERATE",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.02,
+      "novelty_bonus": 0.1
+    },
+    {
+      "candidate_id": "PROS-002",
+      "adjusted_confidence": 0.6625,
+      "confidence_tier": "MODERATE",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.025,
+      "novelty_bonus": 0.0
+    },
+    {
+      "candidate_id": "PROS-003",
+      "adjusted_confidence": 0.305,
+      "confidence_tier": "LOW",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.195,
+      "novelty_bonus": 0.08
+    },
+    {
+      "candidate_id": "PROS-004",
+      "adjusted_confidence": 0.725,
+      "confidence_tier": "HIGH",
+      "is_differentiated": false,
+      "contradiction_penalty": 0.07,
+      "novelty_bonus": 0.08
+    },
+    {
+      "candidate_id": "PROS-005",
+      "adjusted_confidence": 0.7625,
+      "confidence_tier": "HIGH",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.0,
+      "novelty_bonus": 0.005
+    },
+    {
+      "candidate_id": "PROS-006",
+      "adjusted_confidence": 0.335,
+      "confidence_tier": "LOW",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.1,
+      "novelty_bonus": 0.08
+    },
+    {
+      "candidate_id": "PROS-007",
+      "adjusted_confidence": 0.6275,
+      "confidence_tier": "MODERATE",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.03,
+      "novelty_bonus": 0.01
+    },
+    {
+      "candidate_id": "PROS-008",
+      "adjusted_confidence": 0.485,
+      "confidence_tier": "LOW",
+      "is_differentiated": true,
+      "contradiction_penalty": 0.015,
+      "novelty_bonus": 0.1
+    }
+  ]
+}

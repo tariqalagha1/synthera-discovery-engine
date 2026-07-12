@@ -1,0 +1,164 @@
+{
+  "tenant_id": "demo_biotech_001",
+  "generated_at": "2026-07-10T21:29:12.443831+00:00",
+  "queue_summary": {
+    "total_items": 7,
+    "active": 6,
+    "completed": 1,
+    "escalated": 1,
+    "breached_sla": 0
+  },
+  "by_state": {
+    "NEW": 3,
+    "ASSIGNED": 1,
+    "WAITING_FOR_INPUT": 1,
+    "ESCALATED": 1,
+    "COMPLETED": 1
+  },
+  "by_priority": {
+    "CRITICAL": 1,
+    "HIGH": 2,
+    "NORMAL": 2,
+    "LOW": 1
+  },
+  "sla": {
+    "checked_at": "2026-07-10T21:29:12.443928+00:00",
+    "tenant_id": "demo_biotech_001",
+    "total_active": 6,
+    "sla_ok": 6,
+    "sla_warning": 0,
+    "sla_breached": 0,
+    "warning_ids": [],
+    "breached_ids": [],
+    "sla_compliance_pct": 100.0
+  },
+  "timing": {
+    "avg_completion_hours": 0.0,
+    "fastest_completion_hours": 0.0,
+    "slowest_completion_hours": 0.0
+  },
+  "reviewers": {
+    "total_reviewers": 3,
+    "available_reviewers": 3,
+    "total_active_items": 3,
+    "total_capacity": 15,
+    "capacity_utilization_pct": 20.0,
+    "avg_load_per_reviewer": 1.0,
+    "reviewers": [
+      {
+        "reviewer_id": "rev-alice",
+        "name": "Dr. Alice Chen",
+        "role": "lead",
+        "current_load": 1,
+        "max_concurrent": 5,
+        "load_pct": 0.2,
+        "completed_items": 1,
+        "is_available": true
+      },
+      {
+        "reviewer_id": "rev-bob",
+        "name": "Dr. Bob Kim",
+        "role": "reviewer",
+        "current_load": 1,
+        "max_concurrent": 5,
+        "load_pct": 0.2,
+        "completed_items": 0,
+        "is_available": true
+      },
+      {
+        "reviewer_id": "rev-carol",
+        "name": "Dr. Carol Singh",
+        "role": "reviewer",
+        "current_load": 1,
+        "max_concurrent": 5,
+        "load_pct": 0.2,
+        "completed_items": 0,
+        "is_available": true
+      }
+    ]
+  },
+  "oldest_active_hours": 0.0,
+  "reviewer_queues": {
+    "rev-alice": [
+      {
+        "item_id": "87dbcc06-1ac7-476c-a68b-7b4dc3fcb7ad",
+        "tenant_id": "demo_biotech_001",
+        "candidate_id": "CAND-007",
+        "dossier_id": "DOS-CAND-007",
+        "title": "Thalidomide analog \u2192 ENL \u2014 safety concern",
+        "priority": "CRITICAL",
+        "state": "ESCALATED",
+        "assigned_reviewer": "rev-alice",
+        "created_at": "2026-07-10T21:29:12.442284+00:00",
+        "state_changed_at": "2026-07-10T21:29:12.442490+00:00",
+        "completed_at": null,
+        "age_hours": 0.0,
+        "state_age_hours": 0.0,
+        "sla_target": {
+          "priority": "CRITICAL",
+          "response_hours": 24,
+          "completion_hours": 72,
+          "warning_at_hours": 54.0,
+          "warning_threshold_pct": 0.75
+        },
+        "sla_breached": false,
+        "escalation_level": 1,
+        "reminders_sent": 0
+      }
+    ],
+    "rev-bob": [
+      {
+        "item_id": "6d69fe15-c0c5-49af-b02a-9282cd8e2aeb",
+        "tenant_id": "demo_biotech_001",
+        "candidate_id": "CAND-002",
+        "dossier_id": "DOS-CAND-002",
+        "title": "Sildenafil \u2192 Raynaud \u2014 strong serendipity signal",
+        "priority": "HIGH",
+        "state": "ASSIGNED",
+        "assigned_reviewer": "rev-bob",
+        "created_at": "2026-07-10T21:29:12.442175+00:00",
+        "state_changed_at": "2026-07-10T21:29:12.442333+00:00",
+        "completed_at": null,
+        "age_hours": 0.0,
+        "state_age_hours": 0.0,
+        "sla_target": {
+          "priority": "HIGH",
+          "response_hours": 48,
+          "completion_hours": 120,
+          "warning_at_hours": 90.0,
+          "warning_threshold_pct": 0.75
+        },
+        "sla_breached": false,
+        "escalation_level": 0,
+        "reminders_sent": 0
+      }
+    ],
+    "rev-carol": [
+      {
+        "item_id": "770ce32d-fe3b-494c-b751-2fc95a2161b2",
+        "tenant_id": "demo_biotech_001",
+        "candidate_id": "CAND-003",
+        "dossier_id": "DOS-CAND-003",
+        "title": "Colchicine \u2192 CVD \u2014 RWE signal weak",
+        "priority": "HIGH",
+        "state": "WAITING_FOR_INPUT",
+        "assigned_reviewer": "rev-carol",
+        "created_at": "2026-07-10T21:29:12.442205+00:00",
+        "state_changed_at": "2026-07-10T21:29:12.442371+00:00",
+        "completed_at": null,
+        "age_hours": 0.0,
+        "state_age_hours": 0.0,
+        "sla_target": {
+          "priority": "HIGH",
+          "response_hours": 48,
+          "completion_hours": 120,
+          "warning_at_hours": 90.0,
+          "warning_threshold_pct": 0.75
+        },
+        "sla_breached": false,
+        "escalation_level": 0,
+        "reminders_sent": 0
+      }
+    ]
+  }
+}

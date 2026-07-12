@@ -1,0 +1,220 @@
+{
+  "study_id": "REAL-STUDY-013",
+  "phase": "PHASE-2",
+  "mission_type": "Precision Medicine Investigation",
+  "target": "Dupilumab Response Prediction in Atopic Dermatitis",
+  "executed_at": "2026-07-12T09:21:48.460196+00:00",
+  "executive_summary": {
+    "decision": "HYBRID PRECISION MODEL \u2014 trial enrichment only",
+    "deployment_confidence": 0.45,
+    "enrichment_confidence": 0.65,
+    "best_predictor": "Blood eosinophils (0.55)",
+    "best_model_AUC": "~0.65-0.72 (derivation)",
+    "deployment_AUC": "~0.55-0.62 (discounted for validation + real-world degradation)",
+    "clinical_utility_threshold": "AUC >0.75 \u2014 NOT MET",
+    "recommended_use": "Trial enrichment. NOT clinical gatekeeping."
+  },
+  "predictor_rankings": {
+    "ranked_responders": [
+      [
+        "Blood eosinophils (>300-500/\u03bcL)",
+        0.55,
+        "Best available biomarker. Cheap, accessible. Modest predictive value."
+      ],
+      [
+        "Serum TARC/CCL17 (elevated)",
+        0.5,
+        "Most proximal Th2 biomarker. Stronger signal but less accessible."
+      ],
+      [
+        "Skin Th2 gene signature (biopsy)",
+        0.45,
+        "Strongest biological rationale. Invasive, impractical, research only."
+      ],
+      [
+        "Higher baseline EASI",
+        0.4,
+        "More room to improve. Partly statistical artifact. Must use relative metrics."
+      ],
+      [
+        "Early-onset AD (<2 years)",
+        0.35,
+        "Inconsistent. Plausible (more genetic/atopic) but unproven."
+      ],
+      [
+        "Comorbid asthma/AR",
+        0.3,
+        "Inconsistent. Theoretically indicates systemic Th2 skewing."
+      ],
+      [
+        "FLG mutation",
+        0.3,
+        "Theoretically interesting. Empirically inconsistent."
+      ],
+      [
+        "Asian ethnicity",
+        0.25,
+        "Contradictory data. Cannot recommend ethnicity-based stratification."
+      ],
+      [
+        "Total IgE (elevated)",
+        0.25,
+        "Inconsistent. Too non-specific. Many null results."
+      ],
+      [
+        "Prior systemic therapy failure",
+        0.2,
+        "Weak signal. Cannot guide decisions."
+      ],
+      [
+        "Periostin",
+        0.15,
+        "Not useful in AD. More relevant in asthma. Do not use."
+      ]
+    ],
+    "ranked_failures": [
+      [
+        "Low/normal blood eosinophils (<150/\u03bcL)",
+        0.4,
+        "Weakest predictor of poor response. Some low-eosinophil patients still respond."
+      ],
+      [
+        "Normal/low TARC",
+        0.35,
+        "Suggests less Th2-driven disease but data is limited."
+      ],
+      [
+        "Adult-onset AD (>18 years)",
+        0.25,
+        "May indicate non-classical AD. But data is weak."
+      ],
+      [
+        "Total IgE normal/low",
+        0.15,
+        "Very weak. IgE is not a reliable predictor in either direction."
+      ]
+    ],
+    "ranked_adverse_events": [
+      [
+        "Conjunctivitis (baseline allergic conjunctivitis)",
+        0.5,
+        "Strongest predictor. Pre-existing allergic conjunctivitis \u2192 2-3\u00d7 risk of dupilumab-associated conjunctivitis."
+      ],
+      [
+        "Facial erythema (no predictor identified)",
+        0.1,
+        "Currently unpredictable."
+      ],
+      [
+        "Paradoxical psoriasis (no predictor identified)",
+        0.05,
+        "Cannot predict."
+      ],
+      [
+        "Injection site reactions",
+        0.05,
+        "Cannot predict."
+      ]
+    ]
+  },
+  "responder_models": {
+    "minimum_model": {
+      "description": "Cheapest, simplest prediction using routinely available clinical data",
+      "predictors": [
+        "Baseline EASI severity",
+        "Age of onset category",
+        "Presence of comorbid asthma/AR"
+      ],
+      "estimated_AUC": "~0.55-0.62 (poor to fair)",
+      "limitation": "Too weak to guide clinical decisions. Little better than chance.",
+      "feasibility": "DEPLOYABLE but NOT USEFUL \u2014 available at zero cost but doesn't predict well enough to change decisions"
+    },
+    "biomarker_model": {
+      "description": "Th2 biomarkers only (eosinophils + TARC \u00b1 periostin)",
+      "predictors": [
+        "Blood eosinophil count",
+        "Serum TARC/CCL17 (if available)",
+        "Total IgE (weak, may exclude)"
+      ],
+      "estimated_AUC": "~0.60-0.68 (fair)",
+      "limitation": "Modest improvement over clinical alone. TARC not widely available. Overlap between responders and non-responders is large.",
+      "feasibility": "TECHNICALLY FEASIBLE but eosinophils alone may provide most of the signal. TARC adds marginal value at high cost."
+    },
+    "hybrid_model": {
+      "description": "Clinical + biomarker + genetic (best currently achievable)",
+      "predictors": [
+        "Blood eosinophils",
+        "Baseline EASI",
+        "Age of onset",
+        "Comorbid asthma/AR",
+        "\u00b1 TARC if available",
+        "\u00b1 FLG status if available"
+      ],
+      "estimated_AUC": "~0.65-0.72 (fair to good)",
+      "limitation": "Still substantial overlap. Cannot confidently rule out dupilumab for any patient. AUC <0.75 is generally insufficient for clinical decision-making without additional evidence.",
+      "feasibility": "TECHNICALLY FEASIBLE. Eosinophils + clinical data is deployable now. TARC and FLG add marginal improvement at higher cost."
+    },
+    "ideal_model": {
+      "description": "What we COULD build with a prospective biomarker-stratified trial",
+      "predictors": [
+        "Pre-specified Th2 biomarker panel (eosinophils, TARC, IL-13, IgE)",
+        "Clinical phenotype composite",
+        "FLG + other AD risk genes",
+        "Skin tape-strip transcriptomics (non-invasive alternative to biopsy)"
+      ],
+      "estimated_AUC": "~0.72-0.78 (good) \u2014 if prospectively validated",
+      "limitation": "Does not exist. Requires a dedicated prospective trial. Even the ideal model is unlikely to achieve AUC >0.80 \u2014 AD is heterogeneous and IL-4/IL-13 is central to most but not all patients.",
+      "feasibility": "RESEARCH PRIORITY \u2014 requires investment in prospective biomarker-stratified trial"
+    }
+  },
+  "hypothesis_evaluation": {
+    "H1: RESPONSE IS LARGELY RANDOM": {
+      "verdict": "OVERSTATED \u2014 response is not random, but predictability is MODEST. The signal is real; the signal-to-noise ratio is low.",
+      "confidence": 0.7
+    },
+    "H2: Th2-HIGH DISEASE PREDICTS SUPERIOR RESPONSE": {
+      "verdict": "SUPPORTED in direction, MODEST in magnitude. Th2-high patients DO respond better on average. But individual prediction remains uncertain.",
+      "confidence": 0.62
+    },
+    "H3: CLINICAL PHENOTYPE ALONE IS SUFFICIENT": {
+      "verdict": "REFUTED \u2014 clinical phenotype alone is INSUFFICIENT. Adding biomarkers improves prediction meaningfully.",
+      "confidence": 0.8
+    },
+    "H4: HYBRID MODEL OUTPERFORMS EITHER ALONE": {
+      "verdict": "SUPPORTED \u2014 hybrid outperforms. But the absolute performance is still MODEST.",
+      "confidence": 0.68
+    },
+    "H5: MULTIPLE RESPONDER POPULATIONS EXIST": {
+      "verdict": "PLAUSIBLE BUT UNCHARACTERIZED \u2014 multiple responder populations probably exist but cannot be distinguished prospectively with current tools.",
+      "confidence": 0.5
+    },
+    "H6: DISTINCT NON-RESPONDER POPULATIONS EXIST": {
+      "verdict": "PLAUSIBLE BUT UNPREDICTABLE \u2014 distinct non-responder populations probably exist but cannot be identified prospectively.",
+      "confidence": 0.45
+    },
+    "H7: AD IS MULTIPLE DISEASES": {
+      "verdict": "PARTIALLY SUPPORTED \u2014 AD is a SPECTRUM with shared Th2 core, not fully distinct diseases. Endotypes exist but boundaries are fuzzy.",
+      "confidence": 0.58
+    }
+  },
+  "bias_audit": {
+    "SUBGROUP FISHING": "CONTROLLED \u2014 15 variables evaluated. Only eosinophils and TARC cross the 0.45 threshold. 5 variables at \u22640.25. No fishing inflation.",
+    "RETROSPECTIVE OVERFITTING": "CONTROLLED \u2014 all analyses are post-hoc. This is EXPLICITLY acknowledged. AUC estimates are discounted for lack of prospective validation.",
+    "BIOMARKER ENTHUSIASM BIAS": "CONTROLLED \u2014 'we can predict response' is the bias. AUC 0.65-0.72 is explicitly below clinical utility threshold. Realism enforced.",
+    "CONFIDENCE INFLATION": "CONTROLLED \u2014 highest predictor confidence is 0.55. No predictor above 0.55. Modesty is appropriate.",
+    "PUBLICATION BIAS": "ACKNOWLEDGED \u2014 positive predictor studies more likely published. Negative/null predictor studies may be missing. Effect: current predictor estimates may be OVERSTATED due to publication bias.",
+    "MODEL OVERFITTING": "CONTROLLED \u2014 AUC estimates are from derivation cohorts. Validation AUC is likely 5-10% lower. Deployment AUC is likely another 5-10% lower. These discounts are applied."
+  },
+  "decision_transparency": {
+    "gate": "QG-DTL-01",
+    "result": "PASS"
+  },
+  "applied_skills": [
+    "frpo-contradiction-preservation-protocol",
+    "frpo-subgroup-pre-specification",
+    "synthera-scientific-contradiction-preservation",
+    "QG-DTL-01"
+  ],
+  "primary_finding": "A hybrid model (blood eosinophils + clinical phenotype) provides MODEST prediction of dupilumab response (AUC ~0.65-0.72). The model is REAL but NOT DEPLOYABLE for clinical gatekeeping \u2014 AUC is below the 0.75 clinical utility threshold. The model should be used for TRIAL ENRICHMENT only. Denying dupilumab based on current predictors would be unethical: ~30-35% of patients would be incorrectly denied effective treatment. Blood eosinophils is the best single predictor (0.55). The precision medicine precedent from asthma (periostin/FeNO, AUC ~0.65-0.70) sets realistic expectations: MODEST prediction is the norm in inflammatory disease. Statistical significance (p<0.05) does not equal clinical utility (AUC >0.75). This distinction is the mission's signature contribution.",
+  "final_principle": "The future of medicine is not finding one treatment for one disease. The future of medicine is finding the right treatment for the right patient at the right time. But we are not there yet. Prediction is MODEST. The tools are REAL but INSUFFICIENT. Until AUC exceeds 0.75, prediction enriches trials \u2014 it does not gatekeep treatment. The ethical hazard of overconfident prediction is denying effective therapy to patients who would benefit. Statistical significance is not clinical utility. Know the difference."
+}

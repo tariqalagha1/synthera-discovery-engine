@@ -1,0 +1,150 @@
+{
+  "mission": "BL-006",
+  "name": "SSO Self-Service Wizard",
+  "pattern": "Pattern I \u2014 Enterprise Operational Service (wraps IdentityService)",
+  "package": "src/synthera/enterprise/sso_wizard.py",
+  "files": [
+    "sso_wizard.py"
+  ],
+  "architecture_constraints": {
+    "no_control_plane_changes": true,
+    "no_schema_changes": true,
+    "no_architecture_redesign": true,
+    "tenant_isolation_preserved": true,
+    "governance_preserved": true,
+    "identity_service_unaffected": true
+  },
+  "supported_providers": [
+    {
+      "provider": "OKTA",
+      "protocol": "OIDC",
+      "display_name": "Okta",
+      "required_fields": [
+        "issuer_url",
+        "client_id",
+        "client_secret"
+      ]
+    },
+    {
+      "provider": "AZURE_AD",
+      "protocol": "OIDC",
+      "display_name": "Microsoft Entra ID (Azure AD)",
+      "required_fields": [
+        "issuer_url",
+        "client_id",
+        "client_secret"
+      ]
+    },
+    {
+      "provider": "PING_IDENTITY",
+      "protocol": "OIDC",
+      "display_name": "Ping Identity (PingOne)",
+      "required_fields": [
+        "issuer_url",
+        "client_id",
+        "client_secret"
+      ]
+    },
+    {
+      "provider": "GOOGLE_WORKSPACE",
+      "protocol": "OIDC",
+      "display_name": "Google Workspace",
+      "required_fields": [
+        "client_id",
+        "client_secret"
+      ]
+    },
+    {
+      "provider": "ONELOGIN",
+      "protocol": "OIDC",
+      "display_name": "OneLogin",
+      "required_fields": [
+        "issuer_url",
+        "client_id",
+        "client_secret"
+      ]
+    },
+    {
+      "provider": "JUMPCLOUD",
+      "protocol": "OIDC",
+      "display_name": "JumpCloud",
+      "required_fields": [
+        "issuer_url",
+        "client_id",
+        "client_secret"
+      ]
+    },
+    {
+      "provider": "CUSTOM",
+      "protocol": "OIDC",
+      "display_name": "Custom IdP",
+      "required_fields": [
+        "issuer_url",
+        "client_id",
+        "client_secret"
+      ]
+    }
+  ],
+  "wizard_steps": [
+    "PROVIDER_SELECTION \u2014 Choose your IdP from 7 templates",
+    "METADATA_ENTRY \u2014 Enter IdP details (issuer URL, client ID, secret)",
+    "ATTRIBUTE_MAPPING \u2014 Map IdP claims to Synthera user attributes",
+    "VALIDATION \u2014 Automatic configuration validation",
+    "CONNECTION_TEST \u2014 Test the SSO connection",
+    "ACTIVATION \u2014 Enable SSO for your tenant",
+    "COMPLETE \u2014 SSO is live"
+  ],
+  "certification_run": {
+    "tenant_id": "773089cd-ab6c-44de-b935-96915edbfa97",
+    "provider": "OKTA",
+    "protocol": "OIDC",
+    "validation_valid": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "test_result": "PASS",
+    "test_connection_ok": true,
+    "activation_status": "COMPLETED",
+    "provider_id": "0de4dd9c-c9a8-4dc2-b638-551c0b17fac3",
+    "sso_active": true,
+    "audit_events": 7,
+    "audit_chain_intact": true,
+    "timestamp": "2026-07-11T09:31:24.677338+00:00"
+  },
+  "test_results": {
+    "sso_wizard_tests": 68,
+    "sso_wizard_passed": 68,
+    "sso_wizard_failed": 0,
+    "full_regression": 766,
+    "full_regression_passed": 766,
+    "full_regression_failed": 0
+  },
+  "regression_delta": {
+    "previous_total": 698,
+    "new_total": 766,
+    "new_tests": 68,
+    "zero_regressions": true
+  },
+  "contamination_analysis": {
+    "data_plane_modules": "ALL CLEAN \u2014 10/10 no new imports",
+    "control_plane": "CLEAN \u2014 services.py unchanged",
+    "schema": "CLEAN \u2014 schema.py unchanged",
+    "cross_package": "CLEAN \u2014 billing \u27c2 sso_wizard",
+    "governance": "CLEAN \u2014 no governance artifact modified"
+  },
+  "capabilities": {
+    "provider_templates_7": "PASS",
+    "wizard_lifecycle": "PASS",
+    "provider_selection": "PASS",
+    "metadata_entry": "PASS",
+    "attribute_mapping": "PASS",
+    "configuration_validation": "PASS",
+    "connection_testing": "PASS",
+    "sso_activation": "PASS",
+    "sso_deactivation": "PASS",
+    "certificate_rotation": "PASS",
+    "status_monitoring": "PASS",
+    "multi_tenant_isolation": "PASS",
+    "audit_trail_sha256": "PASS",
+    "identity_service_integration": "PASS"
+  }
+}

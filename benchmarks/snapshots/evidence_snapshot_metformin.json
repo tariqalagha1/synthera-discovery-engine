@@ -1,0 +1,79 @@
+{
+  "snapshot_id": "SNAP-metformin-2004",
+  "drug_name": "metformin",
+  "rediscovered_indication": "Cancer adjuvant therapy",
+  "cutoff_year": 2004,
+  "total_pre_cutoff": 2,
+  "total_post_cutoff": 3,
+  "records": [
+    {
+      "record_id": "MET-002",
+      "evidence_type": "MECHANISM",
+      "source": "J Clin Invest",
+      "title": "AMPK-mediated mTOR inhibition by metformin",
+      "summary": "Metformin activates AMPK which phosphorylates TSC2, inhibiting mTOR \u2014 key pathway for cell proliferation.",
+      "publication_year": 2001,
+      "authors": "Zhou G",
+      "journal": "J Clin Invest",
+      "doi": "",
+      "pmid": "1900002",
+      "relevance_score": 0.9
+    },
+    {
+      "record_id": "MET-003",
+      "evidence_type": "PUBLICATION",
+      "source": "Diabetologia",
+      "title": "Metformin use and cancer mortality \u2014 meta-analysis",
+      "summary": "Meta-analysis confirming lower cancer mortality in metformin users.",
+      "publication_year": 2003,
+      "authors": "Bowker SL",
+      "journal": "Diabetologia",
+      "doi": "",
+      "pmid": "1900003",
+      "relevance_score": 0.85
+    }
+  ],
+  "filtered_out": [
+    {
+      "record_id": "MET-001",
+      "evidence_type": "PUBLICATION",
+      "source": "BMJ",
+      "title": "Metformin and reduced risk of cancer in diabetic patients",
+      "summary": "Retrospective cohort study \u2014 diabetic patients on metformin had 23% lower cancer incidence than those on sulfonylureas or insulin.",
+      "publication_year": 2005,
+      "authors": "Evans JMM",
+      "journal": "BMJ",
+      "doi": "",
+      "pmid": "1900001",
+      "relevance_score": 0.95
+    },
+    {
+      "record_id": "MET-004",
+      "evidence_type": "MECHANISM",
+      "source": "Nature",
+      "title": "Metformin inhibits mitochondrial Complex I \u2014 implications for tumor metabolism",
+      "summary": "Complex I inhibition reduces NADH oxidation, altering tumor cell energy metabolism.",
+      "publication_year": 2014,
+      "authors": "Wheaton WW",
+      "journal": "eLife",
+      "doi": "",
+      "pmid": "9900007",
+      "relevance_score": 0.88
+    },
+    {
+      "record_id": "MET-005",
+      "evidence_type": "MECHANISM",
+      "source": "Immunity",
+      "title": "Metformin enhances anti-tumor CD8+ T cell function",
+      "summary": "AMPK-mediated metabolic reprogramming of T cells in tumor microenvironment. POST-2004-CUTOFF.",
+      "publication_year": 2016,
+      "authors": "Eikawa S",
+      "journal": "Immunity",
+      "doi": "",
+      "pmid": "9900008",
+      "relevance_score": 0.9
+    }
+  ],
+  "frozen_at": "2026-07-10T18:01:03.226199",
+  "snapshot_hash": "24ea16a64dc501c2"
+}

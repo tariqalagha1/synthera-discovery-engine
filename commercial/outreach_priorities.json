@@ -1,0 +1,179 @@
+{
+  "analysis_id": "OUTR-0300-001",
+  "generated": "2026-07-10",
+  "methodology": "Accounts ranked by combined score: qualification_score * 0.60 + urgency_score * 0.25 + strategic_fit * 0.15. Tier 1 accounts listed with outreach sequence and expected timeline.",
+  "constraints": "Prioritize mid-size biotech first. Avoid large pharma procurement cycles. Avoid organizations lacking active pipeline decisions. Prioritize organizations capable of completing pilot within 90 days.",
+
+  "tier_1_immediate_outreach": [
+    {
+      "rank": 1,
+      "id": "TGT-002",
+      "company": "Apellis Pharmaceuticals",
+      "qualification_score": 88.2,
+      "urgency": "HIGH — actively expanding pegcetacoplan across complement diseases. Multiple indication decisions pending.",
+      "strategic_fit": "PERFECT — single mechanism (complement inhibition) across 60+ diseases. Evidence-fusion use case could not be more aligned.",
+      "estimated_acv": 500000,
+      "expected_sales_cycle_days": 45,
+      "expected_pilot_conversion_pct": 85,
+      "why_first": "Highest qualification score. Perfect product-market fit. Commercial revenue funds pilot easily. Decision-maker accessible (co-founder CSO). Single mechanism → rapid time-to-value proof.",
+      "outreach_sequence": "Week 1",
+      "pitch_angle": "Pegcetacoplan is applicable to 60+ complement-mediated diseases. You're currently in 5. Synthera maps complement biology across all 60, ranks them by evidence strength, and surfaces the ones you're missing — with multi-domain evidence and audit trail."
+    },
+    {
+      "rank": 2,
+      "id": "TGT-005",
+      "company": "Intra-Cellular Therapies",
+      "qualification_score": 86.1,
+      "urgency": "HIGH — Caplyta indication expansion beyond schizophrenia/bipolar. MDD, Alzheimer's agitation, other neuropsych.",
+      "strategic_fit": "EXCELLENT — CNS multi-indication portfolio. 5+ potential indications per compound. Literature-heavy evidence domain that Synthera excels at.",
+      "estimated_acv": 500000,
+      "expected_sales_cycle_days": 60,
+      "expected_pilot_conversion_pct": 82,
+      "why_second": "Strong commercial revenue. Multi-indication CNS portfolio is evidence-heavy — Synthera's literature intelligence and mechanism analysis directly addresses their pain point.",
+      "outreach_sequence": "Week 1",
+      "pitch_angle": "Caplyta has 5+ potential neuropsych indications. Your team reviews literature manually. Synthera automates evidence synthesis across all CNS indications, ranks them by confidence, and surfaces contradictions — in 2 weeks instead of 4 months."
+    },
+    {
+      "rank": 3,
+      "id": "TGT-015",
+      "company": "Pliant Therapeutics",
+      "qualification_score": 81.0,
+      "urgency": "HIGH — Bexotegrast in Phase IIb for IPF. Integrin biology spans fibrosis across organs. Indication expansion is existential for pipeline value.",
+      "strategic_fit": "PERFECT — one mechanism (integrin inhibition), dozens of fibrotic diseases. Resource-constrained (200 employees). Exactly the repurposing use case Synthera was built for.",
+      "estimated_acv": 500000,
+      "expected_sales_cycle_days": 45,
+      "expected_pilot_conversion_pct": 82,
+      "why_third": "Perfect product fit. Single mechanism → rapid time-to-value. Resource-constrained → high dependency on external evidence synthesis. 200 employees → fast decisions.",
+      "outreach_sequence": "Week 1",
+      "pitch_angle": "Integrin inhibition treats fibrosis across the body. Synthera maps integrin biology across IPF, PSC, liver fibrosis, kidney fibrosis, and more — ranking evidence, surfacing contradictions, and prioritizing indications your 200-person team doesn't have bandwidth to evaluate."
+    },
+    {
+      "rank": 4,
+      "id": "TGT-023",
+      "company": "Xenon Pharmaceuticals",
+      "qualification_score": 80.7,
+      "urgency": "HIGH — Kv7 opener platform has dozens of potential neuropsych indications. Need systematic prioritization.",
+      "strategic_fit": "PERFECT — single ion channel mechanism across epilepsy, pain, depression, tinnitus, and more. Literature + mechanism evidence fusion is exactly right.",
+      "estimated_acv": 500000,
+      "expected_sales_cycle_days": 45,
+      "expected_pilot_conversion_pct": 80,
+      "why_fourth": "Perfect mechanism-fit. Kv7 biology is incredibly broad → Synthera's multi-domain evidence fusion is the exact tool needed. 250 employees → agile. Neurocrine partnership provides budget stability.",
+      "outreach_sequence": "Week 2",
+      "pitch_angle": "Kv7 openers have potential across 20+ neuropsych indications. Your team manually prioritizes. Synthera maps all 20 in parallel across literature, RWE, mechanism, and ethnomedicine — delivering a ranked evidence dossier in weeks."
+    },
+    {
+      "rank": 5,
+      "id": "TGT-009",
+      "company": "Amylyx Pharmaceuticals",
+      "qualification_score": 78.1,
+      "urgency": "CRITICAL — RELYVRIO withdrawn. Stock down 90%. Pipeline decisions are existential. Must find value.",
+      "strategic_fit": "HIGH — neurodegeneration pipeline needs evidence-based prioritization. Company in crisis → motivated buyer. Low budget but extreme urgency.",
+      "estimated_acv": 250000,
+      "expected_sales_cycle_days": 30,
+      "expected_pilot_conversion_pct": 75,
+      "why_fifth": "Highest urgency (existential). Fastest expected sales cycle (30 days). Pilot at $50K is within reach. Budget concern mitigated by pilot pricing. Conversion risk if they run out of cash — structure deal quickly.",
+      "outreach_sequence": "Week 2",
+      "pitch_angle": "Your pipeline decisions are existential. Synthera delivers evidence-based indication prioritization for your remaining assets in 90 days. $50K pilot. If we don't find at least one high-confidence opportunity, don't convert. You risk $50K to potentially save the company.",
+      "risk_flag": "Cash runway concern — confirm ≥ 12 months runway before pilot commitment."
+    },
+    {
+      "rank": 6,
+      "id": "TGT-001",
+      "company": "Blueprint Medicines",
+      "qualification_score": 84.9,
+      "urgency": "MODERATE — commercial revenue stable. Pipeline advancing. Repurposing interest present but not urgent.",
+      "strategic_fit": "EXCELLENT — kinase inhibitor multi-indication portfolio. Ayvakit repurposing precedent. Strong cultural fit for evidence-based decisions.",
+      "estimated_acv": 500000,
+      "expected_sales_cycle_days": 75,
+      "expected_pilot_conversion_pct": 78,
+      "why_sixth": "Excellent fit but lower urgency. Commercial stability means they can take their time. Longer sales cycle expected. Use as reference account candidate after conversion.",
+      "outreach_sequence": "Week 3",
+      "pitch_angle": "You repurposed Ayvakit from GIST to mastocytosis — you understand the value. Synthera systematizes what you did manually. Your kinase inhibitor portfolio has 10+ potential indication-indication overlaps. We find them."
+    },
+    {
+      "rank": 7,
+      "id": "TGT-003",
+      "company": "Arvinas",
+      "qualification_score": 79.0,
+      "urgency": "MODERATE — Pfizer partnership provides stability. PROTAC platform generating candidates. Indication decisions pending but not urgent.",
+      "strategic_fit": "EXCELLENT — PROTAC platform creates multi-indication opportunities. Well-funded. Long-term enterprise potential.",
+      "estimated_acv": 500000,
+      "expected_sales_cycle_days": 75,
+      "expected_pilot_conversion_pct": 75,
+      "why_seventh": "Excellent fit. Budget strong. Longer cycle due to partnership complexity. Enterprise potential is high — expand to Enterprise tier if pilot succeeds.",
+      "outreach_sequence": "Week 3",
+      "pitch_angle": "Your PROTACs hit targets with known biology across multiple indications. Synthera maps all evidence per target, per indication, across 7 domains — turning your PROTAC pipeline into a systematic opportunity map."
+    },
+    {
+      "rank": 8,
+      "id": "TGT-016",
+      "company": "Day One Biopharmaceuticals",
+      "qualification_score": 78.6,
+      "urgency": "HIGH — just launched Ojemda. Pipeline decisions urgent. Need to demonstrate pipeline breadth to investors.",
+      "strategic_fit": "EXCELLENT — RAF inhibitor multi-indication potential. Small team (200). Resource-constrained. Fast decisions.",
+      "estimated_acv": 500000,
+      "expected_sales_cycle_days": 50,
+      "expected_pilot_conversion_pct": 78,
+      "why_eighth": "Recently commercial with pipeline urgency. Small team → fast decisions. RAF biology is broad — perfect evidence-fusion use case.",
+      "outreach_sequence": "Week 3",
+      "pitch_angle": "Tovorafenib's RAF inhibition has potential across pediatric and adult cancers. Your 200-person team can't systematically evaluate all of them. Synthera does it in 90 days."
+    },
+    {
+      "rank": 9,
+      "id": "TGT-012",
+      "company": "SpringWorks Therapeutics",
+      "qualification_score": 79.0,
+      "urgency": "MODERATE — just launched Ogsiveo. Pipeline expansion needed. MEK + gamma secretase inhibitor programs.",
+      "strategic_fit": "EXCELLENT — multi-mechanism oncology/rare disease pipeline. Recently commercial → investor pressure for pipeline breadth.",
+      "estimated_acv": 500000,
+      "expected_sales_cycle_days": 60,
+      "expected_pilot_conversion_pct": 78,
+      "why_ninth": "Strong fit. Recently commercial with pipeline urgency. MEK + gamma secretase biology is broad. 300 employees → agile.",
+      "outreach_sequence": "Week 3",
+      "pitch_angle": "Your MEK inhibitor and gamma secretase inhibitor each have multi-indication potential. Synthera maps evidence across all RAF/RAS pathway cancers and rare diseases — systematically."
+    },
+    {
+      "rank": 10,
+      "id": "TGT-020",
+      "company": "Ventyx Biosciences",
+      "qualification_score": 77.6,
+      "urgency": "CRITICAL — stock under pressure. Cash runway concern. Multi-asset immunology pipeline needs prioritization.",
+      "strategic_fit": "HIGH — TYK2, S1P1, NLRP3 each have dozens of potential immunology indications. Resource-constrained (150 employees).",
+      "estimated_acv": 500000,
+      "expected_sales_cycle_days": 35,
+      "expected_pilot_conversion_pct": 72,
+      "why_tenth": "High urgency, fast decisions. Budget concern (confirm cash runway). Multi-asset immunology pipeline is perfect for evidence fusion.",
+      "outreach_sequence": "Week 2",
+      "pitch_angle": "Three mechanisms, dozens of immunology indications. Synthera prioritizes across all of them in 90 days. $50K pilot. Your pipeline decisions can't wait.",
+      "risk_flag": "Cash runway concern — confirm ≥ 12 months runway before pilot commitment."
+    }
+  ],
+
+  "tier_2_nurture_sequence": [
+    {"rank": 11, "id": "TGT-019", "company": "Madrigal Pharmaceuticals", "nurture_approach": "Content marketing: NASH/MASH metabolic disease evidence synthesis. Reach out after Rezdiffra launch stabilizes (Q2 2025)."},
+    {"rank": 12, "id": "TGT-024", "company": "TG Therapeutics", "nurture_approach": "Anti-CD20 indication expansion white paper. Reach out when MS market share stabilizes."},
+    {"rank": 13, "id": "TGT-004", "company": "Kymera Therapeutics", "nurture_approach": "TPD indication selection webinar. Reach out after next partnership announcement."},
+    {"rank": 14, "id": "TGT-008", "company": "Krystal Biotech", "nurture_approach": "Gene therapy rare disease prioritization content. Reach out after next Vyjuvek revenue report."},
+    {"rank": 15, "id": "TGT-014", "company": "Crinetics Pharmaceuticals", "nurture_approach": "SST receptor biology multi-indication content. Reach out 60 days before first launch."},
+    {"rank": 16, "id": "TGT-021", "company": "Arcutis Biotherapeutics", "nurture_approach": "PDE4 dermatology indication expansion content. Reach out after Zoryve revenue milestone."},
+    {"rank": 17, "id": "TGT-017", "company": "Insmed", "nurture_approach": "DPP1 inhibitor multi-indication evidence package. Reach out after brensocatib Phase III data."},
+    {"rank": 18, "id": "TGT-007", "company": "Ascendis Pharma", "nurture_approach": "TransCon platform indication strategy content. European outreach — time zone consideration."},
+    {"rank": 19, "id": "TGT-010", "company": "Nurix Therapeutics", "nurture_approach": "TPD indication selection content. Reach out after next pipeline update."},
+    {"rank": 20, "id": "TGT-011", "company": "Ultragenyx Pharmaceutical", "nurture_approach": "Rare disease gene therapy evidence synthesis. Nurture — 800 employees is upper ICP bound."},
+    {"rank": 21, "id": "TGT-018", "company": "Akero Therapeutics", "nurture_approach": "FGF21 biology multi-indication content. Reach out after Phase III MASH data."},
+    {"rank": 22, "id": "TGT-022", "company": "Prothena Corporation", "nurture_approach": "Proteinopathy multi-disease content. European base. Partnership-dependent."}
+  ],
+
+  "tier_3_monitor": [
+    {"rank": 23, "id": "TGT-006", "company": "Recursion Pharmaceuticals", "trigger_event": "When Recursion publicly states need for independent validation or governance layer. Or when they seek partnerships for ethnomedicine/serendipity. Do not cold-outreach — they see Synthera as potential competitor."},
+    {"rank": 24, "id": "TGT-013", "company": "Relay Therapeutics", "trigger_event": "When Relay seeks external evidence validation or regulatory intelligence augmentation. Position as complement to Dynamo."},
+    {"rank": 25, "id": "TGT-025", "company": "Reata Pharmaceuticals (Biogen)", "trigger_event": "If Reata gains more autonomy from Biogen. Or if Biogen R&D leadership changes and seeks external innovation tools."}
+  ],
+
+  "revenue_forecast": {
+    "tier_1_pipeline": {"accounts": 10, "expected_conversions_12mo": 5, "expected_arr": 2250000},
+    "tier_2_pipeline": {"accounts": 12, "expected_conversions_12mo": 3, "expected_arr": 1500000},
+    "total_expected_arr_12mo": 3750000,
+    "confidence": "MEDIUM — outreach execution and pilot delivery will determine actual conversion rate"
+  }
+}

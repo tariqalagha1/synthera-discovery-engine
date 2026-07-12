@@ -1,0 +1,480 @@
+{
+  "report_id": "BLIND-0104-001",
+  "metrics": {
+    "total_predictions": 45,
+    "total_expert_scores": 315,
+    "overall_agreement": "STRONG_AGREEMENT",
+    "spearman_rho": 0.9143,
+    "mean_absolute_error": 0.0339,
+    "calibration_stability": "STABLE"
+  },
+  "rounds": [
+    {
+      "round_number": 1,
+      "predictions_frozen": 15,
+      "expert_scores_collected": 105,
+      "agreement_metrics": {
+        "spearman_rho": 0.9571,
+        "mean_absolute_error": 0.0304,
+        "agreement_level": "STRONG_AGREEMENT",
+        "expert_count": 7,
+        "candidates_evaluated": 15,
+        "per_candidate": [
+          {
+            "candidate_id": "HIST-sildenafil",
+            "drug": "sildenafil",
+            "indication": "Erectile dysfunction",
+            "synthera_confidence": 0.82,
+            "expert_avg_score": 0.8192,
+            "expert_count": 7,
+            "absolute_error": 0.0008
+          },
+          {
+            "candidate_id": "HIST-semaglutide",
+            "drug": "semaglutide",
+            "indication": "Obesity / weight management",
+            "synthera_confidence": 0.785,
+            "expert_avg_score": 0.7629,
+            "expert_count": 7,
+            "absolute_error": 0.0221
+          },
+          {
+            "candidate_id": "PROS-005",
+            "drug": "colchicine",
+            "indication": "CV event prevention",
+            "synthera_confidence": 0.763,
+            "expert_avg_score": 0.7508,
+            "expert_count": 7,
+            "absolute_error": 0.0122
+          },
+          {
+            "candidate_id": "HIST-propranolol",
+            "drug": "propranolol",
+            "indication": "Performance anxiety",
+            "synthera_confidence": 0.755,
+            "expert_avg_score": 0.7449,
+            "expert_count": 7,
+            "absolute_error": 0.0101
+          },
+          {
+            "candidate_id": "PROS-004",
+            "drug": "metformin",
+            "indication": "COVID-19 severity reduction",
+            "synthera_confidence": 0.725,
+            "expert_avg_score": 0.7221,
+            "expert_count": 7,
+            "absolute_error": 0.0029
+          },
+          {
+            "candidate_id": "HIST-metformin",
+            "drug": "metformin",
+            "indication": "Cancer adjuvant therapy",
+            "synthera_confidence": 0.718,
+            "expert_avg_score": 0.6764,
+            "expert_count": 7,
+            "absolute_error": 0.0416
+          },
+          {
+            "candidate_id": "HIST-minoxidil",
+            "drug": "minoxidil",
+            "indication": "Androgenetic alopecia",
+            "synthera_confidence": 0.715,
+            "expert_avg_score": 0.7118,
+            "expert_count": 7,
+            "absolute_error": 0.0032
+          },
+          {
+            "candidate_id": "HIST-bupropion",
+            "drug": "bupropion",
+            "indication": "Smoking cessation",
+            "synthera_confidence": 0.703,
+            "expert_avg_score": 0.6794,
+            "expert_count": 7,
+            "absolute_error": 0.0236
+          },
+          {
+            "candidate_id": "PROS-001",
+            "drug": "metformin",
+            "indication": "Frailty prevention in elderly",
+            "synthera_confidence": 0.675,
+            "expert_avg_score": 0.5652,
+            "expert_count": 7,
+            "absolute_error": 0.1098
+          },
+          {
+            "candidate_id": "PROS-002",
+            "drug": "propranolol",
+            "indication": "Infantile hemangioma",
+            "synthera_confidence": 0.663,
+            "expert_avg_score": 0.6878,
+            "expert_count": 7,
+            "absolute_error": 0.0248
+          },
+          {
+            "candidate_id": "PROS-007",
+            "drug": "sildenafil",
+            "indication": "Raynaud's phenomenon",
+            "synthera_confidence": 0.628,
+            "expert_avg_score": 0.6479,
+            "expert_count": 7,
+            "absolute_error": 0.0199
+          },
+          {
+            "candidate_id": "PROS-008",
+            "drug": "metformin",
+            "indication": "Chemotherapy-induced CIPN",
+            "synthera_confidence": 0.485,
+            "expert_avg_score": 0.4571,
+            "expert_count": 7,
+            "absolute_error": 0.0279
+          },
+          {
+            "candidate_id": "PROS-006",
+            "drug": "donepezil",
+            "indication": "Postoperative delirium prevention",
+            "synthera_confidence": 0.335,
+            "expert_avg_score": 0.4039,
+            "expert_count": 7,
+            "absolute_error": 0.0689
+          },
+          {
+            "candidate_id": "PROS-003",
+            "drug": "naltrexone",
+            "indication": "Fibromyalgia (LDN)",
+            "synthera_confidence": 0.305,
+            "expert_avg_score": 0.2971,
+            "expert_count": 7,
+            "absolute_error": 0.0079
+          },
+          {
+            "candidate_id": "HIST-thalidomide",
+            "drug": "thalidomide",
+            "indication": "Erythema nodosum leprosum",
+            "synthera_confidence": 0.0,
+            "expert_avg_score": 0.0798,
+            "expert_count": 7,
+            "absolute_error": 0.0798
+          }
+        ]
+      },
+      "calibration_drift": {
+        "drift_detected": false,
+        "drift_magnitude": 0.0,
+        "status": "BASELINE"
+      }
+    },
+    {
+      "round_number": 2,
+      "predictions_frozen": 15,
+      "expert_scores_collected": 105,
+      "agreement_metrics": {
+        "spearman_rho": 0.8893,
+        "mean_absolute_error": 0.0459,
+        "agreement_level": "STRONG_AGREEMENT",
+        "expert_count": 7,
+        "candidates_evaluated": 15,
+        "per_candidate": [
+          {
+            "candidate_id": "HIST-sildenafil",
+            "drug": "sildenafil",
+            "indication": "Erectile dysfunction",
+            "synthera_confidence": 0.82,
+            "expert_avg_score": 0.897,
+            "expert_count": 7,
+            "absolute_error": 0.077
+          },
+          {
+            "candidate_id": "HIST-semaglutide",
+            "drug": "semaglutide",
+            "indication": "Obesity / weight management",
+            "synthera_confidence": 0.785,
+            "expert_avg_score": 0.7833,
+            "expert_count": 7,
+            "absolute_error": 0.0017
+          },
+          {
+            "candidate_id": "PROS-005",
+            "drug": "colchicine",
+            "indication": "CV event prevention",
+            "synthera_confidence": 0.763,
+            "expert_avg_score": 0.7189,
+            "expert_count": 7,
+            "absolute_error": 0.0441
+          },
+          {
+            "candidate_id": "HIST-propranolol",
+            "drug": "propranolol",
+            "indication": "Performance anxiety",
+            "synthera_confidence": 0.755,
+            "expert_avg_score": 0.7072,
+            "expert_count": 7,
+            "absolute_error": 0.0478
+          },
+          {
+            "candidate_id": "PROS-004",
+            "drug": "metformin",
+            "indication": "COVID-19 severity reduction",
+            "synthera_confidence": 0.725,
+            "expert_avg_score": 0.6994,
+            "expert_count": 7,
+            "absolute_error": 0.0256
+          },
+          {
+            "candidate_id": "HIST-metformin",
+            "drug": "metformin",
+            "indication": "Cancer adjuvant therapy",
+            "synthera_confidence": 0.718,
+            "expert_avg_score": 0.6803,
+            "expert_count": 7,
+            "absolute_error": 0.0377
+          },
+          {
+            "candidate_id": "HIST-minoxidil",
+            "drug": "minoxidil",
+            "indication": "Androgenetic alopecia",
+            "synthera_confidence": 0.715,
+            "expert_avg_score": 0.7112,
+            "expert_count": 7,
+            "absolute_error": 0.0038
+          },
+          {
+            "candidate_id": "HIST-bupropion",
+            "drug": "bupropion",
+            "indication": "Smoking cessation",
+            "synthera_confidence": 0.703,
+            "expert_avg_score": 0.7111,
+            "expert_count": 7,
+            "absolute_error": 0.0081
+          },
+          {
+            "candidate_id": "PROS-001",
+            "drug": "metformin",
+            "indication": "Frailty prevention in elderly",
+            "synthera_confidence": 0.675,
+            "expert_avg_score": 0.6622,
+            "expert_count": 7,
+            "absolute_error": 0.0128
+          },
+          {
+            "candidate_id": "PROS-002",
+            "drug": "propranolol",
+            "indication": "Infantile hemangioma",
+            "synthera_confidence": 0.663,
+            "expert_avg_score": 0.7093,
+            "expert_count": 7,
+            "absolute_error": 0.0463
+          },
+          {
+            "candidate_id": "PROS-007",
+            "drug": "sildenafil",
+            "indication": "Raynaud's phenomenon",
+            "synthera_confidence": 0.628,
+            "expert_avg_score": 0.5522,
+            "expert_count": 7,
+            "absolute_error": 0.0758
+          },
+          {
+            "candidate_id": "PROS-008",
+            "drug": "metformin",
+            "indication": "Chemotherapy-induced CIPN",
+            "synthera_confidence": 0.485,
+            "expert_avg_score": 0.482,
+            "expert_count": 7,
+            "absolute_error": 0.003
+          },
+          {
+            "candidate_id": "PROS-006",
+            "drug": "donepezil",
+            "indication": "Postoperative delirium prevention",
+            "synthera_confidence": 0.335,
+            "expert_avg_score": 0.4265,
+            "expert_count": 7,
+            "absolute_error": 0.0915
+          },
+          {
+            "candidate_id": "PROS-003",
+            "drug": "naltrexone",
+            "indication": "Fibromyalgia (LDN)",
+            "synthera_confidence": 0.305,
+            "expert_avg_score": 0.3975,
+            "expert_count": 7,
+            "absolute_error": 0.0925
+          },
+          {
+            "candidate_id": "HIST-thalidomide",
+            "drug": "thalidomide",
+            "indication": "Erythema nodosum leprosum",
+            "synthera_confidence": 0.0,
+            "expert_avg_score": 0.1217,
+            "expert_count": 7,
+            "absolute_error": 0.1217
+          }
+        ]
+      },
+      "calibration_drift": {
+        "drift_detected": false,
+        "drift_magnitude": 0.0155,
+        "previous_round_mae": 0.0304,
+        "current_round_mae": 0.0459,
+        "status": "STABLE"
+      }
+    },
+    {
+      "round_number": 3,
+      "predictions_frozen": 15,
+      "expert_scores_collected": 105,
+      "agreement_metrics": {
+        "spearman_rho": 0.9143,
+        "mean_absolute_error": 0.0339,
+        "agreement_level": "STRONG_AGREEMENT",
+        "expert_count": 7,
+        "candidates_evaluated": 15,
+        "per_candidate": [
+          {
+            "candidate_id": "HIST-sildenafil",
+            "drug": "sildenafil",
+            "indication": "Erectile dysfunction",
+            "synthera_confidence": 0.82,
+            "expert_avg_score": 0.8079,
+            "expert_count": 7,
+            "absolute_error": 0.0121
+          },
+          {
+            "candidate_id": "HIST-semaglutide",
+            "drug": "semaglutide",
+            "indication": "Obesity / weight management",
+            "synthera_confidence": 0.785,
+            "expert_avg_score": 0.7509,
+            "expert_count": 7,
+            "absolute_error": 0.0341
+          },
+          {
+            "candidate_id": "PROS-005",
+            "drug": "colchicine",
+            "indication": "CV event prevention",
+            "synthera_confidence": 0.763,
+            "expert_avg_score": 0.7622,
+            "expert_count": 7,
+            "absolute_error": 0.0008
+          },
+          {
+            "candidate_id": "HIST-propranolol",
+            "drug": "propranolol",
+            "indication": "Performance anxiety",
+            "synthera_confidence": 0.755,
+            "expert_avg_score": 0.7345,
+            "expert_count": 7,
+            "absolute_error": 0.0205
+          },
+          {
+            "candidate_id": "PROS-004",
+            "drug": "metformin",
+            "indication": "COVID-19 severity reduction",
+            "synthera_confidence": 0.725,
+            "expert_avg_score": 0.7735,
+            "expert_count": 7,
+            "absolute_error": 0.0485
+          },
+          {
+            "candidate_id": "HIST-metformin",
+            "drug": "metformin",
+            "indication": "Cancer adjuvant therapy",
+            "synthera_confidence": 0.718,
+            "expert_avg_score": 0.6551,
+            "expert_count": 7,
+            "absolute_error": 0.0629
+          },
+          {
+            "candidate_id": "HIST-minoxidil",
+            "drug": "minoxidil",
+            "indication": "Androgenetic alopecia",
+            "synthera_confidence": 0.715,
+            "expert_avg_score": 0.6842,
+            "expert_count": 7,
+            "absolute_error": 0.0308
+          },
+          {
+            "candidate_id": "HIST-bupropion",
+            "drug": "bupropion",
+            "indication": "Smoking cessation",
+            "synthera_confidence": 0.703,
+            "expert_avg_score": 0.7184,
+            "expert_count": 7,
+            "absolute_error": 0.0154
+          },
+          {
+            "candidate_id": "PROS-001",
+            "drug": "metformin",
+            "indication": "Frailty prevention in elderly",
+            "synthera_confidence": 0.675,
+            "expert_avg_score": 0.6702,
+            "expert_count": 7,
+            "absolute_error": 0.0048
+          },
+          {
+            "candidate_id": "PROS-002",
+            "drug": "propranolol",
+            "indication": "Infantile hemangioma",
+            "synthera_confidence": 0.663,
+            "expert_avg_score": 0.6792,
+            "expert_count": 7,
+            "absolute_error": 0.0162
+          },
+          {
+            "candidate_id": "PROS-007",
+            "drug": "sildenafil",
+            "indication": "Raynaud's phenomenon",
+            "synthera_confidence": 0.628,
+            "expert_avg_score": 0.6678,
+            "expert_count": 7,
+            "absolute_error": 0.0398
+          },
+          {
+            "candidate_id": "PROS-008",
+            "drug": "metformin",
+            "indication": "Chemotherapy-induced CIPN",
+            "synthera_confidence": 0.485,
+            "expert_avg_score": 0.5047,
+            "expert_count": 7,
+            "absolute_error": 0.0197
+          },
+          {
+            "candidate_id": "PROS-006",
+            "drug": "donepezil",
+            "indication": "Postoperative delirium prevention",
+            "synthera_confidence": 0.335,
+            "expert_avg_score": 0.368,
+            "expert_count": 7,
+            "absolute_error": 0.033
+          },
+          {
+            "candidate_id": "PROS-003",
+            "drug": "naltrexone",
+            "indication": "Fibromyalgia (LDN)",
+            "synthera_confidence": 0.305,
+            "expert_avg_score": 0.3425,
+            "expert_count": 7,
+            "absolute_error": 0.0375
+          },
+          {
+            "candidate_id": "HIST-thalidomide",
+            "drug": "thalidomide",
+            "indication": "Erythema nodosum leprosum",
+            "synthera_confidence": 0.0,
+            "expert_avg_score": 0.1326,
+            "expert_count": 7,
+            "absolute_error": 0.1326
+          }
+        ]
+      },
+      "calibration_drift": {
+        "drift_detected": false,
+        "drift_magnitude": 0.012,
+        "previous_round_mae": 0.0459,
+        "current_round_mae": 0.0339,
+        "status": "STABLE"
+      }
+    }
+  ],
+  "generated_at": "2026-07-10T18:28:31.913336"
+}

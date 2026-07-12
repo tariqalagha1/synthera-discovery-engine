@@ -1,0 +1,51 @@
+{
+  "document_id": "RECON-0003",
+  "generated": "2026-07-10",
+  "description": "Every implemented capability traced to its mission, source files, tests, and validation artifacts.",
+
+  "traceability_matrix": [
+    {"capability_id": "CAP-001", "capability": "LangGraph State & Schema", "mission": "MISSION-0001 (VS-0001)", "phase": "Phase 1", "source": "src/synthera/state/schema.py", "test": "tests/test_e2e_workflow.py", "tests_passing": 209, "validation": "VS-0001_CERTIFICATION.md"},
+    {"capability_id": "CAP-002", "capability": "Control Plane Services", "mission": "MISSION-0001 (VS-0001)", "phase": "Phase 1", "source": "src/synthera/control_plane/services.py", "test": "tests/test_e2e_workflow.py", "tests_passing": 209, "validation": "VS-0001_CERTIFICATION.md"},
+    {"capability_id": "CAP-003", "capability": "Data Plane Core Nodes", "mission": "MISSION-0001 (VS-0001)", "phase": "Phase 1", "source": "src/synthera/data_plane/nodes.py", "test": "tests/test_e2e_workflow.py", "tests_passing": 209, "validation": "VS-0001_CERTIFICATION.md"},
+    {"capability_id": "CAP-004", "capability": "Artifact Validation", "mission": "MISSION-0001 (VS-0001)", "phase": "Phase 1", "source": "src/synthera/artifacts/validation.py", "test": "tests/test_e2e_workflow.py", "tests_passing": 209, "validation": "VS-0001_CERTIFICATION.md"},
+    {"capability_id": "CAP-005", "capability": "Audit Service", "mission": "MISSION-0001 (VS-0001)", "phase": "Phase 1", "source": "src/synthera/audit/service.py", "test": "tests/test_e2e_workflow.py", "tests_passing": 209, "validation": "VS-0001_CERTIFICATION.md"},
+    {"capability_id": "CAP-006", "capability": "LangGraph Workflow Graph", "mission": "MISSION-0001 (VS-0001)", "phase": "Phase 1", "source": "src/synthera/workflow.py", "test": "tests/test_e2e_workflow.py", "tests_passing": 209, "validation": "VS-0001_CERTIFICATION.md"},
+    {"capability_id": "CAP-007", "capability": "Literature Intelligence", "mission": "MISSION-0002 (VS-0002)", "phase": "Phase 2", "source": "src/synthera/data_plane/literature.py", "test": "tests/test_vs0002_literature.py", "tests_passing": 10, "validation": "16/16 tests (VS-0002 + regression)"},
+    {"capability_id": "CAP-008", "capability": "Ethnomedicine", "mission": "MISSION-0003 (VS-0003)", "phase": "Phase 2", "source": "src/synthera/data_plane/ethnomedicine.py", "test": "tests/test_vs0003_ethnomedicine.py", "tests_passing": 12, "validation": "28/28 tests (VS-0003 + regression)"},
+    {"capability_id": "CAP-009", "capability": "Real-World Evidence", "mission": "MISSION-0004 (VS-0004)", "phase": "Phase 2", "source": "src/synthera/data_plane/rwe.py", "test": "tests/test_vs0004_rwe.py", "tests_passing": 11, "validation": "39/39 tests"},
+    {"capability_id": "CAP-010", "capability": "Serendipity Discovery", "mission": "MISSION-0005 (VS-0005)", "phase": "Phase 2", "source": "src/synthera/data_plane/serendipity.py", "test": "tests/test_vs0005_serendipity.py", "tests_passing": 15, "validation": "54/54 tests"},
+    {"capability_id": "CAP-011", "capability": "Mechanism Discovery", "mission": "MISSION-0006 (VS-0006)", "phase": "Phase 2", "source": "src/synthera/data_plane/mechanism.py", "test": "tests/test_vs0006_mechanism.py", "tests_passing": 12, "validation": "66/66 tests"},
+    {"capability_id": "CAP-012", "capability": "Portfolio Intelligence", "mission": "MISSION-0007 (VS-0007)", "phase": "Phase 4 (accelerated)", "source": "src/synthera/enterprise/portfolio.py", "test": "tests/test_vs0007_portfolio.py", "tests_passing": 16, "validation": "82/82 tests"},
+    {"capability_id": "CAP-013", "capability": "Enterprise — Tenant", "mission": "MISSION-0008 (VS-0008)", "phase": "Phase 3", "source": "src/synthera/enterprise/tenant.py", "test": "tests/test_vs0008_enterprise.py", "tests_passing": 50, "validation": "132/132 tests"},
+    {"capability_id": "CAP-014", "capability": "Enterprise — RBAC/Auth", "mission": "MISSION-0008 (VS-0008)", "phase": "Phase 3", "source": "src/synthera/enterprise/rbac.py", "test": "tests/test_vs0008_enterprise.py", "tests_passing": 50, "validation": "132/132 tests"},
+    {"capability_id": "CAP-015", "capability": "Enterprise — API/Metering/Secrets", "mission": "MISSION-0008 (VS-0008)", "phase": "Phase 3", "source": "src/synthera/enterprise/apikey.py", "test": "tests/test_vs0008_enterprise.py", "tests_passing": 50, "validation": "132/132 tests"},
+    {"capability_id": "CAP-016", "capability": "Enterprise — Org/Audit", "mission": "MISSION-0008 (VS-0008)", "phase": "Phase 3", "source": "src/synthera/enterprise/organization.py", "test": "tests/test_vs0008_enterprise.py", "tests_passing": 50, "validation": "132/132 tests"},
+    {"capability_id": "CAP-017", "capability": "Collaboration", "mission": "MISSION-0009 (VS-0009)", "phase": "Phase 4 (accelerated)", "source": "src/synthera/enterprise/collaboration/", "test": "tests/test_vs0009_collaboration.py", "tests_passing": 27, "validation": "159/159 tests"},
+    {"capability_id": "CAP-018", "capability": "External Integration", "mission": "MISSION-0010 (VS-0010)", "phase": "Phase 2", "source": "src/synthera/enterprise/integration/", "test": "tests/test_vs0010_integration.py", "tests_passing": 29, "validation": "188/188 tests"},
+    {"capability_id": "CAP-019", "capability": "Regulatory Intelligence", "mission": "MISSION-0011 (VS-0011)", "phase": "Phase 4 (accelerated)", "source": "src/synthera/enterprise/regulatory.py", "test": "tests/test_vs0011_regulatory.py", "tests_passing": 12, "validation": "200/200 tests"},
+    {"capability_id": "CAP-020", "capability": "Multi-Omics", "mission": "MISSION-0012 (VS-0012)", "phase": "Phase 4 (accelerated)", "source": "src/synthera/data_plane/omics.py", "test": "tests/test_vs0012_omics.py", "tests_passing": 9, "validation": "209/209 tests"},
+    {"capability_id": "CAP-021", "capability": "Historical Benchmark", "mission": "MISSION-0100", "phase": "Phase 2 Validation", "source": "src/synthera/benchmarks/__init__.py", "test": null, "tests_passing": 0, "validation": "benchmarks/benchmark_report.json"},
+    {"capability_id": "CAP-022", "capability": "Temporal Reconstruction", "mission": "MISSION-0101", "phase": "Phase 2 Validation", "source": "src/synthera/benchmarks/temporal.py", "test": null, "tests_passing": 0, "validation": "benchmarks/temporal_validation_report.json"},
+    {"capability_id": "CAP-023", "capability": "Prospective Validation", "mission": "MISSION-0102", "phase": "Phase 2 Validation", "source": "src/synthera/benchmarks/prospective.py", "test": null, "tests_passing": 0, "validation": "benchmarks/prospective_hypotheses.json"},
+    {"capability_id": "CAP-024", "capability": "Confidence Calibration", "mission": "MISSION-0103", "phase": "Phase 2 Validation", "source": "src/synthera/benchmarks/calibration.py", "test": null, "tests_passing": 0, "validation": "benchmarks/confidence_calibration_model.json"},
+    {"capability_id": "CAP-025", "capability": "Blind Validation", "mission": "MISSION-0104", "phase": "Phase 2 Validation", "source": "src/synthera/benchmarks/blind_validation.py", "test": null, "tests_passing": 0, "validation": "benchmarks/expert_agreement_report.json"},
+    {"capability_id": "CAP-026", "capability": "Customer Discovery", "mission": "MISSION-0200", "phase": "PROGRAM-06", "source": null, "test": null, "tests_passing": 0, "validation": "commercial/customer_segments.json"},
+    {"capability_id": "CAP-027", "capability": "Pilot Program Design", "mission": "MISSION-0201", "phase": "PROGRAM-06", "source": null, "test": null, "tests_passing": 0, "validation": "commercial/pilot_program.md"},
+    {"capability_id": "CAP-028", "capability": "Pricing Validation", "mission": "MISSION-0202", "phase": "PROGRAM-06", "source": null, "test": null, "tests_passing": 0, "validation": "commercial/pricing_model.json"},
+    {"capability_id": "CAP-029", "capability": "Workflow Optimization", "mission": "MISSION-0203", "phase": "PROGRAM-06", "source": null, "test": null, "tests_passing": 0, "validation": "commercial/optimization_plan.md"},
+    {"capability_id": "CAP-030", "capability": "ROI Quantification", "mission": "MISSION-0204", "phase": "PROGRAM-06", "source": null, "test": null, "tests_passing": 0, "validation": "commercial/roi_model_cfo.json"},
+    {"capability_id": "CAP-031", "capability": "Target Account Selection", "mission": "MISSION-0300", "phase": "PROGRAM-07", "source": null, "test": null, "tests_passing": 0, "validation": "commercial/target_accounts.json"}
+  ],
+
+  "implementation_statistics": {
+    "total_missions_completed": 31,
+    "source_modules": 49,
+    "test_files": 12,
+    "total_tests_passing": 209,
+    "benchmark_artifacts": 31,
+    "commercial_artifacts": 30,
+    "governance_artifacts": 39,
+    "phases_completed": ["Phase 0 — Governance Baseline", "Phase 1 — Core Runtime MVP", "Phase 2 — Discovery Expansion", "Phase 3 — Enterprise SaaS (80%)", "Phase 4 — Scientific Scale (60%)"],
+    "phases_accelerated": ["Phase 3 and Phase 4 capabilities were partially implemented during Phase 1 as scope acceleration (VS-0007 through VS-0012)"]
+  }
+}

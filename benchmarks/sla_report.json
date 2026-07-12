@@ -1,0 +1,73 @@
+{
+  "checked_at": "2026-07-10T21:29:12.444681+00:00",
+  "tenant_id": "demo_biotech_001",
+  "total_active": 6,
+  "sla_ok": 6,
+  "sla_warning": 0,
+  "sla_breached": 0,
+  "warning_ids": [],
+  "breached_ids": [],
+  "sla_compliance_pct": 100.0,
+  "item_sla_status": [
+    {
+      "item_id": "87dbcc06-1ac7-476c-a68b-7b4dc3fcb7ad",
+      "title": "Thalidomide analog \u2192 ENL \u2014 safety concern",
+      "priority": "CRITICAL",
+      "state": "ESCALATED",
+      "age_hours": 0.0,
+      "sla_status": "OK",
+      "hours_until_breach": 72.0,
+      "assigned_reviewer": "rev-alice"
+    },
+    {
+      "item_id": "6d69fe15-c0c5-49af-b02a-9282cd8e2aeb",
+      "title": "Sildenafil \u2192 Raynaud \u2014 strong serendipity signal",
+      "priority": "HIGH",
+      "state": "ASSIGNED",
+      "age_hours": 0.0,
+      "sla_status": "OK",
+      "hours_until_breach": 120.0,
+      "assigned_reviewer": "rev-bob"
+    },
+    {
+      "item_id": "770ce32d-fe3b-494c-b751-2fc95a2161b2",
+      "title": "Colchicine \u2192 CVD \u2014 RWE signal weak",
+      "priority": "HIGH",
+      "state": "WAITING_FOR_INPUT",
+      "age_hours": 0.0,
+      "sla_status": "OK",
+      "hours_until_breach": 120.0,
+      "assigned_reviewer": "rev-carol"
+    },
+    {
+      "item_id": "2dca6c2c-98a0-4433-8d35-3e649a53da27",
+      "title": "Bupropion \u2192 obesity \u2014 literature moderate",
+      "priority": "NORMAL",
+      "state": "NEW",
+      "age_hours": 0.0,
+      "sla_status": "OK",
+      "hours_until_breach": 168.0,
+      "assigned_reviewer": "unassigned"
+    },
+    {
+      "item_id": "a4564e34-2cc6-4052-b27b-5639ae91e862",
+      "title": "Propranolol \u2192 hemangioma \u2014 mechanism plausible",
+      "priority": "NORMAL",
+      "state": "NEW",
+      "age_hours": 0.0,
+      "sla_status": "OK",
+      "hours_until_breach": 168.0,
+      "assigned_reviewer": "unassigned"
+    },
+    {
+      "item_id": "e5b88af7-54cd-43f8-a976-e6e305645ae2",
+      "title": "Aspirin \u2192 colorectal \u2014 RWE long-term",
+      "priority": "LOW",
+      "state": "NEW",
+      "age_hours": 0.0,
+      "sla_status": "OK",
+      "hours_until_breach": 336.0,
+      "assigned_reviewer": "unassigned"
+    }
+  ]
+}

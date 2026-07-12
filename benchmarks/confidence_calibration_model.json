@@ -1,0 +1,348 @@
+{
+  "report_id": "CAL-0103-001",
+  "metrics": {
+    "total_candidates": 15,
+    "differentiated_candidates": 12,
+    "uniform_candidates": 3,
+    "average_confidence": 0.6048,
+    "confidence_range": [
+      0.0,
+      0.82
+    ]
+  },
+  "results": [
+    {
+      "candidate_id": "HIST-sildenafil",
+      "drug_name": "sildenafil",
+      "proposed_indication": "Erectile dysfunction",
+      "novelty_tier": "REPURPOSED",
+      "raw_composite": 0.795,
+      "contradiction_penalty": 0.0,
+      "novelty_bonus": 0.025,
+      "sparse_evidence_penalty": 0.0,
+      "adjusted_confidence": 0.82,
+      "confidence_tier": "HIGH",
+      "component_scores": {
+        "Serendipity": 0.2375,
+        "Mechanism": 0.225,
+        "Clinical_Trials": 0.1,
+        "Literature": 0.1275,
+        "Safety": 0.105
+      },
+      "is_differentiated": true
+    },
+    {
+      "candidate_id": "HIST-minoxidil",
+      "drug_name": "minoxidil",
+      "proposed_indication": "Androgenetic alopecia",
+      "novelty_tier": "REPURPOSED",
+      "raw_composite": 0.75,
+      "contradiction_penalty": 0.0,
+      "novelty_bonus": 0.015,
+      "sparse_evidence_penalty": 0.05,
+      "adjusted_confidence": 0.715,
+      "confidence_tier": "HIGH",
+      "component_scores": {
+        "Serendipity": 0.285,
+        "Mechanism": 0.17,
+        "Literature": 0.105,
+        "Clinical_Trials": 0.06,
+        "Safety": 0.13
+      },
+      "is_differentiated": false
+    },
+    {
+      "candidate_id": "HIST-thalidomide",
+      "drug_name": "thalidomide",
+      "proposed_indication": "Erythema nodosum leprosum",
+      "novelty_tier": "REPURPOSED",
+      "raw_composite": 0.374,
+      "contradiction_penalty": 0.24,
+      "novelty_bonus": 0.01,
+      "sparse_evidence_penalty": 0.25,
+      "adjusted_confidence": 0.0,
+      "confidence_tier": "SPECULATIVE",
+      "component_scores": {
+        "Serendipity": 0.294,
+        "Literature": 0.02,
+        "Mechanism": 0.015,
+        "Safety": 0.045
+      },
+      "is_differentiated": true
+    },
+    {
+      "candidate_id": "HIST-bupropion",
+      "drug_name": "bupropion",
+      "proposed_indication": "Smoking cessation",
+      "novelty_tier": "REPURPOSED",
+      "raw_composite": 0.7325,
+      "contradiction_penalty": 0.0,
+      "novelty_bonus": 0.02,
+      "sparse_evidence_penalty": 0.05,
+      "adjusted_confidence": 0.7025,
+      "confidence_tier": "HIGH",
+      "component_scores": {
+        "Serendipity": 0.225,
+        "Mechanism": 0.17,
+        "Clinical_Trials": 0.15,
+        "Literature": 0.075,
+        "Safety": 0.1125
+      },
+      "is_differentiated": true
+    },
+    {
+      "candidate_id": "HIST-semaglutide",
+      "drug_name": "semaglutide",
+      "proposed_indication": "Obesity / weight management",
+      "novelty_tier": "EXPANDED_USE",
+      "raw_composite": 0.835,
+      "contradiction_penalty": 0.0,
+      "novelty_bonus": 0.0,
+      "sparse_evidence_penalty": 0.05,
+      "adjusted_confidence": 0.785,
+      "confidence_tier": "HIGH",
+      "component_scores": {
+        "Clinical_Trials": 0.255,
+        "Mechanism": 0.225,
+        "RWE": 0.105,
+        "Literature": 0.08,
+        "Safety": 0.17
+      },
+      "is_differentiated": true
+    },
+    {
+      "candidate_id": "HIST-propranolol",
+      "drug_name": "propranolol",
+      "proposed_indication": "Performance anxiety",
+      "novelty_tier": "REPURPOSED",
+      "raw_composite": 0.82,
+      "contradiction_penalty": 0.03,
+      "novelty_bonus": 0.015,
+      "sparse_evidence_penalty": 0.05,
+      "adjusted_confidence": 0.755,
+      "confidence_tier": "HIGH",
+      "component_scores": {
+        "Serendipity": 0.27,
+        "Mechanism": 0.16,
+        "Literature": 0.15,
+        "Safety": 0.24
+      },
+      "is_differentiated": true
+    },
+    {
+      "candidate_id": "HIST-metformin",
+      "drug_name": "metformin",
+      "proposed_indication": "Cancer adjuvant therapy",
+      "novelty_tier": "EXPANDED_USE",
+      "raw_composite": 0.7975,
+      "contradiction_penalty": 0.08,
+      "novelty_bonus": 0.0,
+      "sparse_evidence_penalty": 0.0,
+      "adjusted_confidence": 0.7175,
+      "confidence_tier": "HIGH",
+      "component_scores": {
+        "RWE": 0.2125,
+        "Mechanism": 0.22,
+        "Literature": 0.12,
+        "Clinical_Trials": 0.075,
+        "Safety": 0.17
+      },
+      "is_differentiated": false
+    },
+    {
+      "candidate_id": "PROS-001",
+      "drug_name": "metformin",
+      "proposed_indication": "Frailty prevention in elderly",
+      "novelty_tier": "TRULY_NOVEL",
+      "raw_composite": 0.645,
+      "contradiction_penalty": 0.02,
+      "novelty_bonus": 0.1,
+      "sparse_evidence_penalty": 0.05,
+      "adjusted_confidence": 0.675,
+      "confidence_tier": "MODERATE",
+      "component_scores": {
+        "Mechanism": 0.225,
+        "RWE": 0.11,
+        "Literature": 0.0675,
+        "Omics": 0.03,
+        "Safety": 0.2125
+      },
+      "is_differentiated": true
+    },
+    {
+      "candidate_id": "PROS-002",
+      "drug_name": "propranolol",
+      "proposed_indication": "Infantile hemangioma",
+      "novelty_tier": "EXPANDED_USE",
+      "raw_composite": 0.7375,
+      "contradiction_penalty": 0.025,
+      "novelty_bonus": 0.0,
+      "sparse_evidence_penalty": 0.05,
+      "adjusted_confidence": 0.6625,
+      "confidence_tier": "MODERATE",
+      "component_scores": {
+        "Mechanism": 0.255,
+        "Clinical_Trials": 0.175,
+        "Literature": 0.1125,
+        "Safety": 0.195
+      },
+      "is_differentiated": true
+    },
+    {
+      "candidate_id": "PROS-003",
+      "drug_name": "naltrexone",
+      "proposed_indication": "Fibromyalgia (LDN)",
+      "novelty_tier": "TRULY_NOVEL",
+      "raw_composite": 0.57,
+      "contradiction_penalty": 0.195,
+      "novelty_bonus": 0.08,
+      "sparse_evidence_penalty": 0.15,
+      "adjusted_confidence": 0.305,
+      "confidence_tier": "LOW",
+      "component_scores": {
+        "Serendipity": 0.175,
+        "Mechanism": 0.12,
+        "RWE": 0.07,
+        "Clinical_Trials": 0.045,
+        "Safety": 0.16
+      },
+      "is_differentiated": true
+    },
+    {
+      "candidate_id": "PROS-004",
+      "drug_name": "metformin",
+      "proposed_indication": "COVID-19 severity reduction",
+      "novelty_tier": "TRULY_NOVEL",
+      "raw_composite": 0.715,
+      "contradiction_penalty": 0.07,
+      "novelty_bonus": 0.08,
+      "sparse_evidence_penalty": 0.0,
+      "adjusted_confidence": 0.725,
+      "confidence_tier": "HIGH",
+      "component_scores": {
+        "RWE": 0.195,
+        "Mechanism": 0.175,
+        "Literature": 0.09,
+        "Safety": 0.255
+      },
+      "is_differentiated": false
+    },
+    {
+      "candidate_id": "PROS-005",
+      "drug_name": "colchicine",
+      "proposed_indication": "CV event prevention",
+      "novelty_tier": "REPURPOSED",
+      "raw_composite": 0.7575,
+      "contradiction_penalty": 0.0,
+      "novelty_bonus": 0.005,
+      "sparse_evidence_penalty": 0.0,
+      "adjusted_confidence": 0.7625,
+      "confidence_tier": "HIGH",
+      "component_scores": {
+        "Clinical_Trials": 0.2975,
+        "Mechanism": 0.16,
+        "RWE": 0.105,
+        "Literature": 0.075,
+        "Safety": 0.12
+      },
+      "is_differentiated": true
+    },
+    {
+      "candidate_id": "PROS-006",
+      "drug_name": "donepezil",
+      "proposed_indication": "Postoperative delirium prevention",
+      "novelty_tier": "TRULY_NOVEL",
+      "raw_composite": 0.505,
+      "contradiction_penalty": 0.1,
+      "novelty_bonus": 0.08,
+      "sparse_evidence_penalty": 0.15,
+      "adjusted_confidence": 0.335,
+      "confidence_tier": "LOW",
+      "component_scores": {
+        "Mechanism": 0.1375,
+        "Clinical_Trials": 0.1,
+        "Literature": 0.075,
+        "Safety": 0.1925
+      },
+      "is_differentiated": true
+    },
+    {
+      "candidate_id": "PROS-007",
+      "drug_name": "sildenafil",
+      "proposed_indication": "Raynaud's phenomenon",
+      "novelty_tier": "REPURPOSED",
+      "raw_composite": 0.6475,
+      "contradiction_penalty": 0.03,
+      "novelty_bonus": 0.01,
+      "sparse_evidence_penalty": 0.0,
+      "adjusted_confidence": 0.6275,
+      "confidence_tier": "MODERATE",
+      "component_scores": {
+        "Mechanism": 0.24,
+        "Clinical_Trials": 0.09,
+        "Literature": 0.0825,
+        "RWE": 0.04,
+        "Safety": 0.195
+      },
+      "is_differentiated": true
+    },
+    {
+      "candidate_id": "PROS-008",
+      "drug_name": "metformin",
+      "proposed_indication": "Chemotherapy-induced CIPN",
+      "novelty_tier": "TRULY_NOVEL",
+      "raw_composite": 0.55,
+      "contradiction_penalty": 0.015,
+      "novelty_bonus": 0.1,
+      "sparse_evidence_penalty": 0.15,
+      "adjusted_confidence": 0.485,
+      "confidence_tier": "LOW",
+      "component_scores": {
+        "Mechanism": 0.21,
+        "Literature": 0.0525,
+        "Serendipity": 0.06,
+        "Safety": 0.2125,
+        "Clinical_Trials": 0.015
+      },
+      "is_differentiated": true
+    }
+  ],
+  "domain_contribution_summary": {
+    "Mechanism": {
+      "total_contribution": 2.7075,
+      "average_contribution": 0.1805,
+      "candidates_with_domain": 15
+    },
+    "Safety": {
+      "total_contribution": 2.515,
+      "average_contribution": 0.1677,
+      "candidates_with_domain": 15
+    },
+    "Serendipity": {
+      "total_contribution": 1.5465,
+      "average_contribution": 0.2209,
+      "candidates_with_domain": 7
+    },
+    "Clinical_Trials": {
+      "total_contribution": 1.3625,
+      "average_contribution": 0.1239,
+      "candidates_with_domain": 11
+    },
+    "Literature": {
+      "total_contribution": 1.2325,
+      "average_contribution": 0.088,
+      "candidates_with_domain": 14
+    },
+    "RWE": {
+      "total_contribution": 0.8375,
+      "average_contribution": 0.1196,
+      "candidates_with_domain": 7
+    },
+    "Omics": {
+      "total_contribution": 0.03,
+      "average_contribution": 0.03,
+      "candidates_with_domain": 1
+    }
+  },
+  "generated_at": "2026-07-10T18:08:51.233508"
+}

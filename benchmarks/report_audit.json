@@ -1,0 +1,129 @@
+{
+  "audit_id": "ef516241bb3471d3",
+  "generated_at": "2026-07-11T07:11:10.258609+00:00",
+  "tenant_id": "demo_tenant",
+  "registry_summary": {
+    "tenant_id": "demo_tenant",
+    "total_reports": 1,
+    "total_versions": 1,
+    "total_exports": 3,
+    "total_publications": 2,
+    "total_accesses": 4,
+    "report_statuses": {
+      "DRAFT": 0,
+      "GENERATED": 0,
+      "IN_REVIEW": 0,
+      "PUBLISHED": 1,
+      "SUPERSEDED": 0,
+      "RETRACTED": 0
+    }
+  },
+  "export_history": [
+    {
+      "export_id": "bc624442-93e4-40d3-a3c8-d013ed696a82",
+      "report_id": "3de99ee6-0f68-4b9d-affa-351b4422d9e9",
+      "tenant_id": "demo_tenant",
+      "format": "PDF",
+      "status": "COMPLETE",
+      "file_path": "/tmp/report_deliverables/demo_tenant/exports/report_3de99ee60f68_20260711_071110_127994.pdf",
+      "file_hash": "9d6136ea3e8d190863679b18bdbd6723285ce3f9a197c64814c46cb449b2ea16",
+      "file_size_bytes": 3930,
+      "created_at": "2026-07-11T07:11:10.131200+00:00",
+      "completed_at": "2026-07-11T07:11:10.131187+00:00",
+      "error_message": "",
+      "exported_by": "system"
+    },
+    {
+      "export_id": "ed69eb74-708c-4724-aa5b-ee59cab99a03",
+      "report_id": "3de99ee6-0f68-4b9d-affa-351b4422d9e9",
+      "tenant_id": "demo_tenant",
+      "format": "DOCX",
+      "status": "COMPLETE",
+      "file_path": "/tmp/report_deliverables/demo_tenant/exports/report_3de99ee60f68_20260711_071110_240155.docx",
+      "file_hash": "b3cb37670c7e6018286e1e9770510e25697d1e464a845e97a624de8bb3615fee",
+      "file_size_bytes": 38259,
+      "created_at": "2026-07-11T07:11:10.254119+00:00",
+      "completed_at": "2026-07-11T07:11:10.254107+00:00",
+      "error_message": "",
+      "exported_by": "system"
+    },
+    {
+      "export_id": "7ff5f7dc-27b2-4893-8a72-3978c789855e",
+      "report_id": "3de99ee6-0f68-4b9d-affa-351b4422d9e9",
+      "tenant_id": "demo_tenant",
+      "format": "JSON",
+      "status": "COMPLETE",
+      "file_path": "/tmp/report_deliverables/demo_tenant/exports/report_3de99ee60f68_20260711_071110_254387.json",
+      "file_hash": "5e34b2840f8e0441b6f43cbbfa446a1d67dc94372a82dfb40849585d764aefba",
+      "file_size_bytes": 5815,
+      "created_at": "2026-07-11T07:11:10.255685+00:00",
+      "completed_at": "2026-07-11T07:11:10.255675+00:00",
+      "error_message": "",
+      "exported_by": "system"
+    }
+  ],
+  "publication_history": [
+    {
+      "publication_id": "5906dd46-8bc9-4bb6-92f0-b374cc5f1c42",
+      "report_id": "3de99ee6-0f68-4b9d-affa-351b4422d9e9",
+      "tenant_id": "demo_tenant",
+      "published_by": "system_reviewer",
+      "published_at": "2026-07-11T07:11:10.255753+00:00",
+      "version_published": 1,
+      "distribution": [],
+      "notes": ""
+    },
+    {
+      "publication_id": "71efa5c4-a5a1-4d8c-b95b-318a61b98a14",
+      "report_id": "3de99ee6-0f68-4b9d-affa-351b4422d9e9",
+      "tenant_id": "demo_tenant",
+      "published_by": "system_reviewer",
+      "published_at": "2026-07-11T07:11:10.255769+00:00",
+      "version_published": 1,
+      "distribution": [
+        "demo@company.com"
+      ],
+      "notes": ""
+    }
+  ],
+  "access_history": [
+    {
+      "access_id": "bcfde659-85dc-4eea-b5ce-3ff3b960d092",
+      "report_id": "3de99ee6-0f68-4b9d-affa-351b4422d9e9",
+      "tenant_id": "demo_tenant",
+      "accessed_by": "system",
+      "accessed_at": "2026-07-11T07:11:10.116256+00:00",
+      "action": "GENERATE"
+    },
+    {
+      "access_id": "091e12d7-04fb-4dab-b25e-8afedbd709f7",
+      "report_id": "3de99ee6-0f68-4b9d-affa-351b4422d9e9",
+      "tenant_id": "demo_tenant",
+      "accessed_by": "system",
+      "accessed_at": "2026-07-11T07:11:10.131219+00:00",
+      "action": "EXPORT_PDF"
+    },
+    {
+      "access_id": "32342f37-5146-4820-9023-7a7c8c0c7821",
+      "report_id": "3de99ee6-0f68-4b9d-affa-351b4422d9e9",
+      "tenant_id": "demo_tenant",
+      "accessed_by": "system",
+      "accessed_at": "2026-07-11T07:11:10.254143+00:00",
+      "action": "EXPORT_DOCX"
+    },
+    {
+      "access_id": "756ebfe5-99ab-4ce9-b933-8978f034e2b2",
+      "report_id": "3de99ee6-0f68-4b9d-affa-351b4422d9e9",
+      "tenant_id": "demo_tenant",
+      "accessed_by": "system",
+      "accessed_at": "2026-07-11T07:11:10.255700+00:00",
+      "action": "EXPORT_JSON"
+    }
+  ],
+  "chain_integrity": {
+    "tenant_id": "demo_tenant",
+    "chain_entries": 5,
+    "chain_hash": "fed4199357214dfb",
+    "integrity": "PASS"
+  }
+}

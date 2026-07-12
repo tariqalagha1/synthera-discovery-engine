@@ -1,0 +1,71 @@
+{
+  "project": "Discovery Engine",
+  "version": "1.0",
+  "status": "APPROVED BASELINE",
+  "files": [
+    {
+      "name": "00_MASTER_SYSTEM_PROMPT.md",
+      "bytes": 10004
+    },
+    {
+      "name": "01_PRD.md",
+      "bytes": 6488
+    },
+    {
+      "name": "02_SYSTEM_ARCHITECTURE.md",
+      "bytes": 3469
+    },
+    {
+      "name": "03_ORGANIZATION_AND_AGENT_ROLES.md",
+      "bytes": 3499
+    },
+    {
+      "name": "04_DATA_SCHEMA.md",
+      "bytes": 2989
+    },
+    {
+      "name": "05_WORKFLOW_STATE_MACHINE.md",
+      "bytes": 2346
+    },
+    {
+      "name": "06_QUALITY_GATES.md",
+      "bytes": 1748
+    },
+    {
+      "name": "07_ARTIFACT_CONTRACTS.md",
+      "bytes": 1569
+    },
+    {
+      "name": "08_API_CONTRACTS.md",
+      "bytes": 1606
+    },
+    {
+      "name": "09_GOVERNANCE_RULES.md",
+      "bytes": 1581
+    },
+    {
+      "name": "10_FAILURE_AND_REVISION_POLICY.md",
+      "bytes": 1212
+    },
+    {
+      "name": "11_KNOWLEDGE_REGISTRIES.md",
+      "bytes": 938
+    },
+    {
+      "name": "12_SECURITY_AND_SAAS_MODEL.md",
+      "bytes": 855
+    },
+    {
+      "name": "13_IMPLEMENTATION_ROADMAP.md",
+      "bytes": 1406
+    },
+    {
+      "name": "14_HERMES_EXECUTION_PROMPT.md",
+      "bytes": 1575
+    },
+    {
+      "name": "README.md",
+      "bytes": 951
+    }
+  ]
+}

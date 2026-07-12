@@ -1,0 +1,117 @@
+{
+  "model_id": "ROI-0201-001",
+  "generated": "2026-07-10",
+  "platform": "Synthera Discovery OS v2",
+  "target_customer": "Mid-Size Biotech (50-500 employees, $50M-$500M R&D budget)",
+
+  "pilot_investment": {
+    "customer_cost": 50000,
+    "duration_days": 90,
+    "seats_included": 15,
+    "synthera_internal_cost": 120000,
+    "synthera_cost_note": "Synthera's cost to deliver the pilot — staff time, compute, overhead — not passed to customer"
+  },
+
+  "value_drivers": [
+    {
+      "driver_id": "VD-001",
+      "name": "Repurposing Opportunity Identification",
+      "mechanism": "Multi-domain evidence fusion identifies existing compounds with unrecognized therapeutic potential",
+      "per_opportunity_value": {"min": 2000000, "typical": 5000000, "max": 10000000},
+      "value_basis": "Avoided licensing cost, accelerated development (Phase II-ready), patent extension potential",
+      "expected_pilot_yield": {"min": 0, "typical": 2, "max": 4},
+      "pilot_value_range": {"min": 0, "typical": 10000000, "max": 40000000},
+      "validation": "MISSION-0100: 7/7 historical rediscoveries; MISSION-0102: 8 novel hypotheses in 1 run"
+    },
+    {
+      "driver_id": "VD-002",
+      "name": "Failed Program Salvage / GO Decision Avoidance",
+      "mechanism": "Mechanism validation + regulatory gap analysis identifies what's actually broken vs. what looks broken",
+      "per_decision_value": {"min": 500000, "typical": 3000000, "max": 15000000},
+      "value_basis": "Avoided Phase II cost ($5M-$15M), avoided Phase III start ($20M-$50M), team reallocation",
+      "expected_pilot_yield": {"min": 0, "typical": 1, "max": 3},
+      "pilot_value_range": {"min": 0, "typical": 3000000, "max": 45000000},
+      "validation": "VS-0006 Mechanism Discovery identifies competing mechanisms and flags insufficient evidence"
+    },
+    {
+      "driver_id": "VD-003",
+      "name": "NO-GO Decision Acceleration",
+      "mechanism": "Early evidence synthesis identifies fatal flaws before expensive late-stage investment",
+      "per_decision_value": {"min": 1000000, "typical": 5000000, "max": 20000000},
+      "value_basis": "6-18 months saved per bad program, team reallocated to better candidates",
+      "expected_pilot_yield": {"min": 0, "typical": 1, "max": 2},
+      "pilot_value_range": {"min": 0, "typical": 5000000, "max": 40000000},
+      "validation": "VS-0011 Regulatory Intelligence + VS-0007 Portfolio Intelligence flag kill signals early"
+    },
+    {
+      "driver_id": "VD-004",
+      "name": "Regulatory Pathway Optimization",
+      "mechanism": "Multi-agency regulatory intelligence matches programs to optimal pathways, exclusivity strategies, and evidence gaps",
+      "per_decision_value": {"min": 1000000, "typical": 3000000, "max": 8000000},
+      "value_basis": "6-18 month acceleration, right-first-time submission, orphan/breakthrough designation capture",
+      "expected_pilot_yield": {"min": 0, "typical": 1, "max": 3},
+      "pilot_value_range": {"min": 0, "typical": 3000000, "max": 24000000},
+      "validation": "VS-0011 covers 6 agencies, 10 pathways, 6 exclusivity types, CTD module readiness"
+    },
+    {
+      "driver_id": "VD-005",
+      "name": "Scientific Team Productivity",
+      "mechanism": "Automated evidence synthesis replaces 3-6 months of manual literature review and data integration",
+      "per_team_value": {"min": 500000, "typical": 1500000, "max": 3000000},
+      "value_basis": "2-3 FTE bioinformaticians / data scientists reallocated, 2-4x faster candidate evaluation",
+      "expected_pilot_yield": {"min": 0, "typical": 1, "max": 1},
+      "pilot_value_range": {"min": 0, "typical": 1500000, "max": 3000000},
+      "validation": "VS-0010 integrates 18 external sources; VS-0002 automated literature intelligence"
+    }
+  ],
+
+  "pilot_roi_scenarios": {
+    "conservative": {
+      "description": "1 repurposing opportunity identified, no GO/NO-GO decisions, productivity gains only",
+      "total_value": 3500000,
+      "roi_multiple": 70.0,
+      "probability": "20%",
+      "conversion_likelihood": "Low — may need extended pilot or revised scope"
+    },
+    "base_case": {
+      "description": "2 repurposing opportunities + 1 GO/NO-GO decision + regulatory insight + productivity",
+      "total_value": 14000000,
+      "roi_multiple": 280.0,
+      "probability": "55%",
+      "conversion_likelihood": "High — customer sees clear value, converts"
+    },
+    "optimistic": {
+      "description": "3 repurposing opportunities + 2 GO/NO-GO decisions + regulatory optimization + productivity",
+      "total_value": 29000000,
+      "roi_multiple": 580.0,
+      "probability": "25%",
+      "conversion_likelihood": "Very High — customer becomes reference account"
+    }
+  },
+
+  "post_conversion_roi": {
+    "annual_subscription": 250000,
+    "year_1_value_estimate": {"min": 3500000, "typical": 14000000, "max": 29000000},
+    "year_1_roi_multiple": {"min": 14.0, "typical": 56.0, "max": 116.0},
+    "year_2_value_estimate": {"min": 5000000, "typical": 20000000, "max": 40000000},
+    "year_2_roi_multiple": {"min": 20.0, "typical": 80.0, "max": 160.0},
+    "note": "Year 2 value compounds — pipeline evolves, more hypotheses, more decisions, accumulated institutional knowledge"
+  },
+
+  "customer_roi_calculator": {
+    "inputs": [
+      {"field": "annual_rnd_budget_m", "label": "Annual R&D Budget ($M)", "default": 150, "min": 50, "max": 500},
+      {"field": "pipeline_programs", "label": "Active Pipeline Programs", "default": 8, "min": 3, "max": 15},
+      {"field": "repurposing_candidates", "label": "Repurposing-Interest Compounds", "default": 5, "min": 1, "max": 20},
+      {"field": "manual_review_fte", "label": "FTEs on Manual Literature/Data Review", "default": 3, "min": 1, "max": 10},
+      {"field": "decision_cycle_months", "label": "Average Evidence-to-Decision Cycle (months)", "default": 4, "min": 1, "max": 12}
+    ],
+    "formula": "roi = (repurposing_candidates * 0.4 * 5000000) + (pipeline_programs * 0.25 * 3000000) + (manual_review_fte * 1500000) + ((decision_cycle_months - 1) * pipeline_programs * 50000)"
+  },
+
+  "cost_avoidance_tracker": {
+    "description": "Tracked per pilot — each decision gets a line item",
+    "fields": ["decision_id", "drug", "indication", "decision", "cost_if_wrong", "synthera_contribution", "evidence_domains", "confidence"],
+    "required_for_conversion": "At least 1 entry with cost_if_wrong ≥ $2M"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "analysis_id": "FIT-0200-001",
+  "generated": "2026-07-10",
+  "workflow_fit_by_segment": {
+    "SEG-001 (Mid-Size Biotech)": {
+      "current_workflow": "Weekly pipeline meeting → CSO identifies repurposing candidates → manual literature review (1-2 weeks) → consultant engagement ($50K-$150K) → internal debate → decision (3-6 months total)",
+      "synthera_workflow": "CSO enters drug+disease hypothesis → Synthera runs automated evidence synthesis (minutes) → mechanism dossier + confidence score produced → portfolio recommendation generated → review board votes → committee decides (hours to days)",
+      "time_reduction": "3-6 months → hours/days (95%+ reduction)",
+      "workflow_disruption": "LOW — Synthera augments existing pipeline meeting, doesn't replace it",
+      "integration_points": [
+        "CSO dashboard replaces manual literature search",
+        "Portfolio review deck auto-generated from Synthera reports",
+        "Audit trail satisfies Board governance requirements",
+        "Exports to PowerPoint for existing communication channels"
+      ],
+      "adoption_barriers": [
+        "CSO must trust AI-generated confidence scores (mitigated by blind validation data)",
+        "IT team may resist new SaaS tool (mitigated by cloud deployment, zero maintenance)",
+        "Regulatory: all outputs must be labeled 'hypothesis-generating, not clinical recommendations' (already built into governance)"
+      ],
+      "fit_score": 95
+    },
+    "SEG-005 (Venture Capital)": {
+      "current_workflow": "Deal sourcing → initial screen (30 min per company) → deep dive with KOL call (1 week) → scientific advisor review (1-2 weeks) → investment committee memo → decision (3-4 weeks total)",
+      "synthera_workflow": "Deal enters pipeline → Synthera automated evidence evaluation (minutes) → mechanism credibility scored → competing mechanism analysis → confidence report → investment committee review (3-5 days total)",
+      "time_reduction": "3-4 weeks → 3-5 days (85% reduction)",
+      "workflow_disruption": "LOW — fits into existing deal review pipeline as an automated first pass",
+      "integration_points": [
+        "Deal memo auto-populated with Synthera evidence assessment",
+        "Confidence scores feed into investment committee scorecard",
+        "Mechanism credibility flags problematic deals before KOL call expense"
+      ],
+      "adoption_barriers": [
+        "GP must trust AI over KOL intuition (mitigated by ρ=0.914 validation)",
+        "VC analysts may feel threatened (mitigated: Synthera augments, doesn't replace)",
+        "SaaS pricing model unusual for VC (mitigated: fund-level license, not per-deal)"
+      ],
+      "fit_score": 88
+    },
+    "SEG-003 (Translational Centers)": {
+      "current_workflow": "PI identifies opportunity → grad student/postdoc does literature review (2-4 weeks) → preliminary data collection → grant writing (2-3 months) → submission → rejection → revise → resubmit (6-18 months)",
+      "synthera_workflow": "PI queries Synthera → evidence package generated (minutes) → mechanism dossier → confidence score → grant-ready evidence section → submission (2-3 months total, with stronger preliminary data)",
+      "time_reduction": "6-18 months → 2-3 months (50-70% reduction in grant cycle)",
+      "workflow_disruption": "MEDIUM — changes how preliminary data is generated for grants",
+      "integration_points": [
+        "Evidence diversity report → replaces 'Literature Review' section in grants",
+        "Mechanism dossier → replaces 'Preliminary Data' mechanistic rationale",
+        "Confidence calibration → strengthens 'Significance' section with quantitative support"
+      ],
+      "adoption_barriers": [
+        "Academic pricing sensitivity (mitigated: Academic tier at $100K-$200K)",
+        "PI autonomy preference — researchers want to 'do the science themselves' (mitigated: Synthera as augmentation tool, not replacement)",
+        "Grant reviewers may question AI-generated evidence (mitigated: provenance + audit trail)"
+      ],
+      "fit_score": 72
+    },
+    "SEG-002 (Pharma Innovation)": {
+      "current_workflow": "Complex enterprise workflow with multiple governance layers, IT security reviews, compliance sign-offs",
+      "synthera_workflow": "Dedicated instance, SSO integration, RBAC-mapped to corporate roles, compliance-ready audit trail",
+      "time_reduction": "Moderate — pharma workflows are gated by governance, not technology speed",
+      "workflow_disruption": "HIGH — enterprise pharma has deeply embedded workflows that are hard to change",
+      "integration_points": [
+        "SSO + corporate identity integration",
+        "RBAC mapping to corporate role hierarchies",
+        "VPC deployment for data sovereignty",
+        "SOC2/HIPAA/GxP compliance alignment"
+      ],
+      "adoption_barriers": [
+        "Long procurement cycle (6-18 months for enterprise pharma)",
+        "IT security review requirements",
+        "Data sovereignty concerns (mitigated: VPC deployment option)",
+        "Internal champions needed at VP+ level"
+      ],
+      "fit_score": 68
+    },
+    "SEG-004 (Small Biotech)": {
+      "current_workflow": "CSO does everything manually — no formal workflow, ad-hoc tools, fire-drill mode for investor meetings",
+      "synthera_workflow": "CSO self-serve — enter candidates, get evidence packages, export for investor decks",
+      "time_reduction": "Weeks → hours (for evidence package generation)",
+      "workflow_disruption": "LOW — no existing formal workflow to disrupt, Synthera creates one",
+      "integration_points": [
+        "Investor deck generation from Synthera reports",
+        "Board presentation-ready evidence packages",
+        "Zero IT overhead — browser-based SaaS"
+      ],
+      "adoption_barriers": [
+        "Budget sensitivity — $50K-$100K is material for pre-revenue company",
+        "CSO bandwidth — already overloaded, learning new tool is overhead",
+        "Key person risk — if CSO leaves, institutional knowledge in Synthera remains"
+      ],
+      "fit_score": 75
+    }
+  },
+  "best_fit": {
+    "segment": "Mid-Size Biotech (SEG-001)",
+    "fit_score": 95,
+    "reason": "Synthera's governed multi-domain evidence pipeline maps almost perfectly onto the mid-size biotech pipeline review workflow. The transition from 'manual literature review → consultant → debate → decision' to 'enter hypothesis → automated synthesis → confidence score → decision' represents the highest workflow efficiency gain with the lowest adoption friction."
+  }
+}

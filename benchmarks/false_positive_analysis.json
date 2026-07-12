@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "drug": "sildenafil",
+      "false_positives": 8,
+      "outcome": "CORRECT_REDISCOVERY"
+    },
+    {
+      "drug": "minoxidil",
+      "false_positives": 8,
+      "outcome": "CORRECT_REDISCOVERY"
+    },
+    {
+      "drug": "thalidomide",
+      "false_positives": 8,
+      "outcome": "CORRECT_REDISCOVERY"
+    },
+    {
+      "drug": "bupropion",
+      "false_positives": 8,
+      "outcome": "CORRECT_REDISCOVERY"
+    },
+    {
+      "drug": "semaglutide",
+      "false_positives": 8,
+      "outcome": "CORRECT_REDISCOVERY"
+    },
+    {
+      "drug": "propranolol",
+      "false_positives": 8,
+      "outcome": "CORRECT_REDISCOVERY"
+    },
+    {
+      "drug": "metformin",
+      "false_positives": 8,
+      "outcome": "CORRECT_REDISCOVERY"
+    }
+  ],
+  "total_false_positives": 56
+}

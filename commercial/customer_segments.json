@@ -1,0 +1,305 @@
+{
+  "analysis_id": "CUST-0200-001",
+  "generated": "2026-07-10",
+  "platform": "Synthera Discovery OS v2",
+  "segments": [
+    {
+      "segment_id": "SEG-001",
+      "segment_name": "Mid-Size Biotech (50-500 employees)",
+      "priority_rank": 1,
+      "profile": {
+        "typical_size": "50-500 employees",
+        "annual_rnd_budget": "$50M - $500M",
+        "pipeline_size": "3-15 programs",
+        "therapeutic_areas": "Oncology, Metabolic, Rare Disease, Immunology",
+        "decision_makers": "CSO, VP R&D, Head of Translational Medicine",
+        "current_tools": "Excel, internal databases, manual literature reviews, consultant reports"
+      },
+      "pain_points": [
+        {
+          "pain_point": "Missed repurposing opportunities",
+          "severity": "CRITICAL",
+          "quantified_cost": "$2M - $10M per missed opportunity",
+          "frequency": "2-5 missed opportunities per year",
+          "annual_impact": "$4M - $50M",
+          "synthera_capability": "Multi-domain evidence fusion + serendipity detection + mechanism validation"
+        },
+        {
+          "pain_point": "Slow literature-to-decision cycle",
+          "severity": "HIGH",
+          "quantified_cost": "3-6 months per candidate evaluation",
+          "frequency": "Continuous",
+          "annual_impact": "$1.5M - $3M in delayed decisions",
+          "synthera_capability": "External integration (PubMed, ClinicalTrials.gov) + automated evidence synthesis"
+        },
+        {
+          "pain_point": "Inability to evaluate natural medicine / traditional evidence",
+          "severity": "MODERATE",
+          "quantified_cost": "Missed ethnomedicine-derived leads",
+          "frequency": "2-3 times per year",
+          "annual_impact": "$500K - $2M",
+          "synthera_capability": "Ethnomedicine domain + cultural provenance + botanical normalization"
+        },
+        {
+          "pain_point": "Regulatory pathway uncertainty",
+          "severity": "HIGH",
+          "quantified_cost": "Wrong pathway → 6-18 month delay",
+          "frequency": "Per program",
+          "annual_impact": "$3M - $15M in delayed revenue",
+          "synthera_capability": "Regulatory Intelligence domain — 6 agencies, pathway analysis, exclusivity strategy"
+        }
+      ],
+      "total_annual_pain": "$9M - $70M",
+      "roi_analysis": {
+        "synthera_annual_cost": "$250K - $500K (Enterprise tier, 20-50 seats)",
+        "time_to_value": "3-6 months",
+        "expected_annual_savings": "$3M - $15M",
+        "roi_multiple": "6x - 60x",
+        "roi_timeline": "Year 1 payback typical"
+      },
+      "deployment_preference": "Cloud SaaS with optional VPC deployment",
+      "buying_triggers": [
+        "Failed Phase II program — need to find alternative indications fast",
+        "Portfolio gap — need to fill pipeline without new drug discovery",
+        "Investor pressure — need to show pipeline productivity",
+        "Regulatory meeting approaching — need evidence package"
+      ],
+      "first_customer_score": 92
+    },
+    {
+      "segment_id": "SEG-002",
+      "segment_name": "Pharma Innovation Groups (internal repurposing teams)",
+      "priority_rank": 2,
+      "profile": {
+        "typical_size": "10-30 person specialist team within large pharma",
+        "annual_rnd_budget": "Corporate-funded; team budget $5M - $20M",
+        "pipeline_size": "Evaluating 20-50 repurposing candidates at any time",
+        "therapeutic_areas": "All major areas — broad portfolio",
+        "decision_makers": "Head of Drug Repurposing, VP Innovation, Head of Search & Evaluation",
+        "current_tools": "Internal bioinformatics platforms, SciFinder, Cortellis, manual triage"
+      },
+      "pain_points": [
+        {
+          "pain_point": "Siloed data — genomics, literature, RWE in separate systems",
+          "severity": "CRITICAL",
+          "quantified_cost": "3-4 FTEs just integrating data sources",
+          "frequency": "Continuous",
+          "annual_impact": "$1.2M - $1.8M in FTE cost",
+          "synthera_capability": "Cross-domain evidence fusion — all domains in one governed pipeline"
+        },
+        {
+          "pain_point": "Slow portfolio decision-making",
+          "severity": "HIGH",
+          "quantified_cost": "Portfolio review cycles take 6-8 weeks per quarter",
+          "frequency": "Quarterly",
+          "annual_impact": "$2M - $5M in delayed decisions",
+          "synthera_capability": "Portfolio Intelligence domain + blind validation + expert agreement"
+        },
+        {
+          "pain_point": "Audit and compliance overhead",
+          "severity": "MODERATE",
+          "quantified_cost": "2-3 weeks per project for audit documentation",
+          "frequency": "Per project",
+          "annual_impact": "$500K - $1M",
+          "synthera_capability": "Append-only audit trail, provenance chain per artifact, tamper-evident hashing"
+        }
+      ],
+      "total_annual_pain": "$3.7M - $7.8M per team",
+      "roi_analysis": {
+        "synthera_annual_cost": "$500K - $1M (Enterprise tier, dedicated instance)",
+        "time_to_value": "6-9 months",
+        "expected_annual_savings": "$2M - $5M",
+        "roi_multiple": "2x - 10x",
+        "roi_timeline": "Year 1-2 payback"
+      },
+      "deployment_preference": "Private cloud / VPC with SSO integration",
+      "buying_triggers": [
+        "Corporate mandate to increase R&D productivity",
+        "M&A integration — need to evaluate acquired assets",
+        "Patent cliff approaching — need new indications for existing drugs",
+        "CEO mandate for AI-driven R&D transformation"
+      ],
+      "first_customer_score": 78
+    },
+    {
+      "segment_id": "SEG-003",
+      "segment_name": "Translational Medicine Centers (academic / hybrid)",
+      "priority_rank": 3,
+      "profile": {
+        "typical_size": "20-100 researchers",
+        "annual_rnd_budget": "$10M - $50M (grant/endowment funded)",
+        "pipeline_size": "5-15 active translational programs",
+        "therapeutic_areas": "Disease-specific — often rare disease, oncology, neuroscience",
+        "decision_makers": "Center Director, Principal Investigators, Clinical Research Director",
+        "current_tools": "PubMed, GEO, cBioPortal, custom R/Python scripts, manual pipeline"
+      },
+      "pain_points": [
+        {
+          "pain_point": "No systematic triage for translational opportunities",
+          "severity": "HIGH",
+          "quantified_cost": "Weeks of manual literature review per candidate",
+          "frequency": "Per program",
+          "annual_impact": "$500K - $1.5M in researcher time",
+          "synthera_capability": "Automated literature + mechanism + omics integration"
+        },
+        {
+          "pain_point": "Grant rejection due to insufficient preliminary evidence",
+          "severity": "HIGH",
+          "quantified_cost": "2-3 grant cycles lost per year → $2M - $10M missed funding",
+          "frequency": "Annual",
+          "annual_impact": "$2M - $10M",
+          "synthera_capability": "Evidence diversity reports + mechanism dossiers + confidence scoring"
+        }
+      ],
+      "total_annual_pain": "$2.5M - $11.5M",
+      "roi_analysis": {
+        "synthera_annual_cost": "$100K - $200K (Academic tier, volume pricing)",
+        "time_to_value": "3-6 months",
+        "expected_annual_savings": "$500K - $2M in researcher productivity + $2M-$10M in grant success",
+        "roi_multiple": "5x - 60x",
+        "roi_timeline": "Year 1 payback if grants secured"
+      },
+      "deployment_preference": "Cloud SaaS, multi-tenant",
+      "buying_triggers": [
+        "Major grant application deadline approaching",
+        "New center director wants technology platform",
+        "Collaboration with industry partner requires professional tooling",
+        "PhD student productivity bottleneck"
+      ],
+      "first_customer_score": 65
+    },
+    {
+      "segment_id": "SEG-004",
+      "segment_name": "Small Biotech (10-50 employees, pre-revenue)",
+      "priority_rank": 4,
+      "profile": {
+        "typical_size": "10-50 employees",
+        "annual_rnd_budget": "$5M - $30M (venture-funded)",
+        "pipeline_size": "1-3 programs",
+        "therapeutic_areas": "Single therapeutic focus — precision medicine, rare disease, platform biotech",
+        "decision_makers": "CEO, CSO (often same person), Board",
+        "current_tools": "Excel, Google Scholar, PubMed, whatever the CSO can script"
+      },
+      "pain_points": [
+        {
+          "pain_point": "Cannot afford dedicated bioinformatics / data science team",
+          "severity": "CRITICAL",
+          "quantified_cost": "$150K - $250K per FTE not hired",
+          "frequency": "Continuous",
+          "annual_impact": "$300K - $500K",
+          "synthera_capability": "Platform replaces need for dedicated data science hire"
+        },
+        {
+          "pain_point": "Investor due diligence requires evidence rigor they can't produce quickly",
+          "severity": "CRITICAL",
+          "quantified_cost": "Failed fundraising → company death",
+          "frequency": "Per fundraising round",
+          "annual_impact": "Existential",
+          "synthera_capability": "Blind validation, evidence packages, audit trail for investor confidence"
+        }
+      ],
+      "total_annual_pain": "$300K - $500K + existential fundraising risk",
+      "roi_analysis": {
+        "synthera_annual_cost": "$50K - $100K (Professional tier, 5-10 seats)",
+        "time_to_value": "1-3 months",
+        "expected_annual_savings": "$150K - $300K in avoided hires + improved fundraising odds",
+        "roi_multiple": "1.5x - 6x direct, existential value from fundraising success",
+        "roi_timeline": "Immediate if fundraising secured"
+      },
+      "deployment_preference": "Cloud SaaS, zero IT overhead required",
+      "buying_triggers": [
+        "Series A/B fundraising preparation — need credible evidence package",
+        "Board demands pipeline diversification",
+        "Key data scientist leaves — need to maintain capability",
+        "Partnership negotiation requires systematic evidence"
+      ],
+      "first_customer_score": 55
+    },
+    {
+      "segment_id": "SEG-005",
+      "segment_name": "Venture Capital — Life Sciences",
+      "priority_rank": 5,
+      "profile": {
+        "typical_size": "5-20 investment professionals",
+        "annual_deployment": "$50M - $500M fund size",
+        "pipeline_size": "Evaluating 50-200 companies per year",
+        "therapeutic_areas": "Broad — fund mandate dependent",
+        "decision_makers": "General Partner, Principal, Scientific Advisor",
+        "current_tools": "PubMed, analyst reports, KOL calls, gut instinct, Excel models"
+      },
+      "pain_points": [
+        {
+          "pain_point": "Scientific due diligence is slow and expertise-constrained",
+          "severity": "HIGH",
+          "quantified_cost": "2-4 weeks per deal → limit of 15-25 deals/year per partner",
+          "frequency": "Per deal",
+          "annual_impact": "Missed deals worth $50M - $200M in fund returns",
+          "synthera_capability": "Multi-domain evidence synthesis in hours, not weeks"
+        },
+        {
+          "pain_point": "Cannot evaluate mechanism credibility systematically",
+          "severity": "MODERATE",
+          "quantified_cost": "Investing in companies with weak mechanistic rationale",
+          "frequency": "2-3 bad deals per year",
+          "annual_impact": "$10M - $30M in write-offs",
+          "synthera_capability": "Mechanism Discovery domain + competing mechanism analysis"
+        }
+      ],
+      "total_annual_pain": "$60M - $230M in opportunity cost + write-offs",
+      "roi_analysis": {
+        "synthera_annual_cost": "$200K - $400K (Professional tier, fund-level license)",
+        "time_to_value": "1-3 months",
+        "expected_annual_savings": "1-2 avoided bad deals ($5M - $20M each) + 3-5 additional deals evaluated",
+        "roi_multiple": "12.5x - 100x (asymmetric — one avoided bad deal pays for years of Synthera)",
+        "roi_timeline": "Immediate on first avoided bad deal"
+      },
+      "deployment_preference": "Cloud SaaS, deal-flow integration",
+      "buying_triggers": [
+        "Portfolio company fails due to mechanism — GP wants systematic evaluation",
+        "New fund raised — need competitive differentiation for LP pitch",
+        "Too many deals, not enough scientific bandwidth",
+        "LP demands better due diligence process"
+      ],
+      "first_customer_score": 70
+    }
+  ],
+  "recommendation": {
+    "first_customer_segment": "Mid-Size Biotech (SEG-001)",
+    "rationale": [
+      "Highest pain point severity (CRITICAL: missed repurposing opportunities at $4M-$50M annual impact)",
+      "Fastest time-to-value (3-6 months to demonstrate ROI)",
+      "Strongest ROI multiple (6x-60x, Year 1 payback)",
+      "Decision-maker accessible (CSO/VP R&D, shorter sales cycle than large pharma)",
+      "Demonstratable in a pilot (3-6 programs, visible results in one quarter)",
+      "Synthera's historical validation data directly addresses their pain: 'we missed this' → 'Synthera would have caught it'",
+      "Reference customer for pharma enterprise sales later"
+    ],
+    "second_customer_segment": "Venture Capital — Life Sciences (SEG-005)",
+    "rationale_secondary": [
+      "Highest theoretical ROI (one avoided bad deal = infinite payback)",
+      "Shortest sales cycle (decision-maker = GP, single meeting can close)",
+      "Lowest support burden (few users, high value per user)",
+      "Asymmetric value — VC cares about avoiding $20M mistakes, not $200K software cost",
+      "VC as customer = built-in distribution channel (portfolio companies become Synthera customers)"
+    ],
+    "deployment_strategy": {
+      "phase_1": "Single-tenant SaaS for first 3 customers (build trust with data isolation)",
+      "phase_2": "Multi-tenant SaaS with optional VPC deployment for enterprise",
+      "phase_3": "Marketplace / API access for VC and academic tiers",
+      "never": "On-premise — Synthera requires cloud for continuous external data integration"
+    }
+  },
+  "first_pilot_design": {
+    "customer_profile": "Mid-size biotech with 3-7 active programs, at least one repurposing interest",
+    "pilot_duration": "90 days",
+    "pilot_scope": "Evaluate 3-5 existing pipeline candidates + 2-3 novel repurposing opportunities",
+    "success_metrics": [
+      "≥2 novel repurposing hypotheses generated that were not previously considered",
+      "≥1 existing program receives evidence-supported GO/NO-GO recommendation saving ≥$2M",
+      "Time-to-decision reduced by ≥50% for at least one program",
+      "CSO reports 'would recommend to peer' (qualitative Net Promoter threshold)"
+    ],
+    "pilot_pricing": "$50K for 90-day pilot (discounted from $250K annual)",
+    "conversion_target": "80% pilot-to-subscription conversion rate"
+  }
+}

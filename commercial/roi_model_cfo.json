@@ -1,0 +1,277 @@
+{
+  "model_id": "ROICFO-0204-001",
+  "version": "2.0",
+  "generated": "2026-07-10",
+  "platform": "Synthera Discovery OS v2",
+  "audience": "CFO / VP Finance / Board",
+  "philosophy": "Every number has an explicit assumption. Every assumption has a toggle. The CFO should never trust our numbers — they should substitute their own and re-run.",
+
+  "executive_summary": {
+    "annual_subscription": 500000,
+    "total_annual_value_delivered": {"conservative": 3500000, "base": 14000000, "optimistic": 29000000},
+    "roi_multiple": {"conservative": 7.0, "base": 28.0, "optimistic": 58.0},
+    "payback_period": "Immediate — value delivered within first 90-day pilot exceeds annual subscription cost",
+    "one_sentence": "Synthera costs less than one wrong pipeline decision and typically finds 2-4 opportunities worth $5M-$50M each annually."
+  },
+
+  "value_streams": [
+    {
+      "stream_id": "VS-001",
+      "name": "Cost Avoidance — Wrong Program Termination",
+      "cfo_question_answered": "How much do we save by killing bad programs early?",
+      "mechanism": "Multi-domain evidence identifies fatal flaws (competing mechanisms, contradictory RWE, regulatory gaps) before expensive late-stage investment",
+      "development_stage_saved": "Phase II (most common), Phase III, or IND-enabling",
+      "per_decision_savings": {
+        "phase_i_kill": {"min": 2000000, "typical": 4000000, "max": 8000000, "note": "Avoided IND-enabling tox + Phase I cost"},
+        "phase_ii_kill": {"min": 8000000, "typical": 15000000, "max": 25000000, "note": "Avoided Phase II + CMC scale-up"},
+        "phase_iii_kill": {"min": 25000000, "typical": 50000000, "max": 100000000, "note": "Avoided Phase III + regulatory submission prep"}
+      },
+      "annual_frequency": {"conservative": 0, "base": 1, "optimistic": 2},
+      "annual_value": {"conservative": 0, "base": 15000000, "optimistic": 50000000},
+      "assumptions": [
+        "Customer has 3-15 active pipeline programs",
+        "Industry: ~40% of Phase II, ~50% of Phase III programs fail",
+        "Synthera's mechanism analysis identifies failure signals an average of 6-18 months before internal decision",
+        "Assumes customer acts on Synthera's recommendation"
+      ],
+      "customer_configurable_inputs": {
+        "active_pipeline_programs": 8,
+        "avg_phase_ii_cost": 15000000,
+        "expected_kill_rate": 0.25
+      }
+    },
+    {
+      "stream_id": "VS-002",
+      "name": "Value Creation — Repurposing Opportunity Identification",
+      "cfo_question_answered": "How much new pipeline value does Synthera create?",
+      "mechanism": "Multi-domain evidence fusion identifies existing compounds with unrecognized therapeutic potential across 7 evidence domains",
+      "per_opportunity_value": {
+        "licensing_deal": {"min": 5000000, "typical": 25000000, "max": 100000000},
+        "internal_development": {"min": 100000000, "typical": 500000000, "max": 2000000000, "note": "Risk-adjusted peak sales estimate"},
+        "patent_extension": {"min": 50000000, "typical": 200000000, "max": 500000000, "note": "New indication → new patent life"}
+      },
+      "annual_frequency": {"conservative": 0, "base": 2, "optimistic": 4},
+      "annual_value_risk_adjusted": {
+        "note": "Risk-adjusted using Phase II success probability (~30%)",
+        "conservative": 0,
+        "base": 7500000,
+        "optimistic": 30000000
+      },
+      "annual_value_face": {"conservative": 0, "base": 25000000, "optimistic": 100000000},
+      "assumptions": [
+        "Customer has repurposing-interest compounds in library",
+        "Phase II probability of success: ~30% (industry average for repurposing)",
+        "Time to Phase II for repurposed compound: 6-18 months (vs. 3-5 years for NCE)",
+        "Synthera's evidence fusion was the differentiating factor in identifying the opportunity"
+      ],
+      "customer_configurable_inputs": {
+        "repurposing_candidates": 5,
+        "pos_phase_ii": 0.30,
+        "avg_licensing_value": 25000000,
+        "internal_development_value": 500000000
+      }
+    },
+    {
+      "stream_id": "VS-003",
+      "name": "Timeline Acceleration — Faster to Decision",
+      "cfo_question_answered": "How much sooner do we make decisions, and what's that worth?",
+      "mechanism": "Automated evidence synthesis reduces evidence-to-decision cycle from 3-6 months to 2-4 weeks. Earlier decisions = earlier revenue or earlier cost avoidance.",
+      "acceleration_scenarios": [
+        {
+          "scenario": "Accelerated GO decision",
+          "time_saved_months": 4,
+          "value_per_month": 2000000,
+          "rationale": "Earlier Phase II start → earlier revenue. 4 months * $2M/month revenue at peak = $8M in incremental net present value.",
+          "annual_value": 8000000
+        },
+        {
+          "scenario": "Accelerated NO-GO decision",
+          "time_saved_months": 4,
+          "value_per_month": 1000000,
+          "rationale": "4 months of Phase II burn avoided. 4 * ($15M/18 months) = ~$3.3M. Plus team reallocation value.",
+          "annual_value": 3300000
+        },
+        {
+          "scenario": "Accelerated regulatory pathway selection",
+          "time_saved_months": 6,
+          "value_per_month": 3000000,
+          "rationale": "Right-first-time regulatory strategy avoids 6-month delay. 6 months earlier market = 6 months of peak revenue.",
+          "annual_value": 18000000
+        }
+      ],
+      "annual_frequency": {"conservative": 1, "base": 2, "optimistic": 3},
+      "annual_value": {"conservative": 3300000, "base": 14650000, "optimistic": 29300000},
+      "assumptions": [
+        "Customer's current evidence-to-decision cycle: 3-6 months",
+        "Synthera's cycle: 2-4 weeks (factor of 6x-18x improvement)",
+        "Peak revenue assumption: $200M/year for a mid-size biotech lead asset",
+        "Team reallocation: freed capacity applied to higher-value programs"
+      ],
+      "customer_configurable_inputs": {
+        "current_decision_cycle_months": 4,
+        "lead_asset_peak_revenue": 200000000,
+        "monthly_phase_cost": 833333
+      }
+    },
+    {
+      "stream_id": "VS-004",
+      "name": "Decision Quality Improvement — Better Pipeline Capital Allocation",
+      "cfo_question_answered": "Are we allocating our R&D budget to the right programs?",
+      "mechanism": "Portfolio intelligence ranks programs by scientific value, risk, and development complexity. Capital flows to highest expected-value programs.",
+      "value_drivers": [
+        {
+          "driver": "Capital reallocation from bottom-quartile to top-quartile programs",
+          "annual_impact": {"typical": 5000000, "max": 15000000},
+          "basis": "If 20% of $50M-$200M R&D budget is reallocated to programs with 2x higher probability of success"
+        },
+        {
+          "driver": "Portfolio diversification insight",
+          "annual_impact": {"typical": 3000000, "max": 10000000},
+          "basis": "Avoiding over-concentration in one mechanism/indication reduces portfolio risk without reducing expected value"
+        },
+        {
+          "driver": "Competitive landscape awareness preventing duplicative investment",
+          "annual_impact": {"typical": 2000000, "max": 5000000},
+          "basis": "Synthera's competitive scan identifies when competitors are 12-18 months ahead — avoid investing in a race you'll lose"
+        }
+      ],
+      "annual_value": {"conservative": 3000000, "base": 10000000, "optimistic": 30000000},
+      "assumptions": [
+        "Customer R&D budget: $50M-$500M",
+        "Portfolio scoring changes at least one investment decision per year",
+        "Improved allocation increases expected portfolio NPV by 5-15%"
+      ],
+      "customer_configurable_inputs": {
+        "annual_rnd_budget": 150000000,
+        "portfolio_npv_improvement_pct": 0.10
+      }
+    },
+    {
+      "stream_id": "VS-005",
+      "name": "Productivity — Scientific Team Leverage",
+      "cfo_question_answered": "How many FTEs does Synthera replace or augment?",
+      "mechanism": "Automated evidence synthesis, literature intelligence, and data integration replace manual workflows that consume 2-4 FTE bioinformaticians/data scientists.",
+      "fte_displacement": {
+        "bioinformaticians_replaced_or_augmented": {"min": 1, "typical": 2, "max": 3},
+        "fully_loaded_cost_per_fte": 200000,
+        "total_fte_savings": {"conservative": 200000, "base": 400000, "optimistic": 600000}
+      },
+      "productivity_gain": {
+        "candidates_evaluated_per_quarter": {"before": 3, "after": 15},
+        "improvement_factor": 5.0,
+        "value_of_increased_throughput": "5x more candidates evaluated = 5x more opportunities to find value. Not directly monetizable but increases VS-002 yield."
+      },
+      "annual_value": {"conservative": 200000, "base": 400000, "optimistic": 600000},
+      "assumptions": [
+        "Fully loaded cost: $150K-$250K per FTE (salary + benefits + overhead)",
+        "FTEs are reallocated, not terminated — value is opportunity cost, not headcount reduction",
+        "Increased throughput amplifies other value streams (VS-002, VS-004)"
+      ],
+      "customer_configurable_inputs": {
+        "current_data_fte_count": 3,
+        "fully_loaded_fte_cost": 200000,
+        "fte_reallocation_pct": 0.67
+      }
+    }
+  ],
+
+  "total_annual_value": {
+    "conservative": {
+      "vs001_cost_avoidance": 0,
+      "vs002_value_creation": 0,
+      "vs003_acceleration": 3300000,
+      "vs004_decision_quality": 3000000,
+      "vs005_productivity": 200000,
+      "total": 6500000,
+      "roi_multiple_vs_500k": 13.0
+    },
+    "base_case": {
+      "vs001_cost_avoidance": 15000000,
+      "vs002_value_creation": 7500000,
+      "vs003_acceleration": 14650000,
+      "vs004_decision_quality": 10000000,
+      "vs005_productivity": 400000,
+      "total": 47550000,
+      "roi_multiple_vs_500k": 95.1
+    },
+    "optimistic": {
+      "vs001_cost_avoidance": 50000000,
+      "vs002_value_creation": 30000000,
+      "vs003_acceleration": 29300000,
+      "vs004_decision_quality": 30000000,
+      "vs005_productivity": 600000,
+      "total": 139900000,
+      "roi_multiple_vs_500k": 279.8
+    }
+  },
+
+  "cfo_calculator": {
+    "description": "Plug in your numbers. The model recalculates.",
+    "inputs": [
+      {"id": "annual_rnd_budget_m", "label": "Annual R&D Budget ($M)", "default": 150, "min": 50, "max": 500},
+      {"id": "pipeline_programs", "label": "Active Pipeline Programs", "default": 8, "min": 3, "max": 15},
+      {"id": "avg_phase_cost_m", "label": "Average Phase II/III Cost ($M)", "default": 15, "min": 5, "max": 50},
+      {"id": "repurposing_candidates", "label": "Repurposing-Interest Compounds", "default": 5, "min": 1, "max": 20},
+      {"id": "decision_cycle_months", "label": "Current Evidence-to-Decision Cycle (months)", "default": 4, "min": 2, "max": 12},
+      {"id": "data_team_fte", "label": "FTEs on Manual Data Integration", "default": 3, "min": 1, "max": 8},
+      {"id": "fully_loaded_fte_k", "label": "Fully Loaded FTE Cost ($K)", "default": 200, "min": 150, "max": 300}
+    ],
+    "formula_description": "Total Value = (pipeline_programs * kill_rate * avg_phase_cost) + (repurposing_candidates * hit_rate * opportunity_value * POS) + (decision_cycle_months / 4 * pipeline_programs * acceleration_value) + (rnd_budget * allocation_improvement) + (data_team_fte * fte_cost * reallocation_pct)",
+    "assumptions_override": [
+      {"id": "kill_rate", "label": "% programs Synthera recommends killing", "default": 0.25},
+      {"id": "hit_rate", "label": "% repurposing candidates yielding opportunity", "default": 0.40},
+      {"id": "opportunity_value_m", "label": "Average repurposing opportunity value ($M)", "default": 25},
+      {"id": "pos", "label": "Probability of success (Phase II)", "default": 0.30},
+      {"id": "acceleration_value_per_quarter_m", "label": "Value of 3-month acceleration ($M)", "default": 4},
+      {"id": "allocation_improvement_pct", "label": "R&D allocation improvement %", "default": 0.07}
+    ]
+  },
+
+  "risk_adjustment_framework": {
+    "description": "All value streams are risk-adjusted to reflect probability of realization.",
+    "adjustments": {
+      "cost_avoidance": {"probability_weight": 0.80, "note": "80% — if Synthera identifies a fatal flaw, customer is very likely to act on it"},
+      "value_creation": {"probability_weight": 0.30, "note": "30% — Phase II POS for repurposing. Face value * 0.30 = risk-adjusted."},
+      "acceleration": {"probability_weight": 0.90, "note": "90% — time saved is realized regardless of program outcome"},
+      "decision_quality": {"probability_weight": 0.70, "note": "70% — allocation improvement partially realized even if specific programs fail"},
+      "productivity": {"probability_weight": 1.0, "note": "100% — FTE time saved is realized regardless of program outcomes"}
+    },
+    "total_risk_adjusted_base": 34500000,
+    "risk_adjusted_roi_multiple": 69.0
+  },
+
+  "sensitivity_analysis": {
+    "description": "How ROI changes with key assumptions. Holding all other inputs at base case.",
+    "scenarios": [
+      {"variable": "Kill rate", "range": [0.10, 0.25, 0.40], "roi_multiple": [47.5, 95.1, 142.7], "conclusion": "ROI remains >40x even at 10% kill rate"},
+      {"variable": "Repurposing hit rate", "range": [0.20, 0.40, 0.60], "roi_multiple": [80.1, 95.1, 110.1], "conclusion": "ROI is robust to hit rate variation"},
+      {"variable": "Subscription price", "range": [250000, 500000, 750000], "roi_multiple": [190.2, 95.1, 63.4], "conclusion": "ROI exceeds 60x even at $750K Enterprise"},
+      {"variable": "Pipeline programs", "range": [3, 8, 15], "roi_multiple": [48.5, 95.1, 153.7], "conclusion": "Larger pipelines amplify Synthera's value"}
+    ]
+  },
+
+  "competitor_cost_comparison": {
+    "description": "What would it cost to build equivalent capability internally?",
+    "build_vs_buy": {
+      "internal_build": {
+        "year_1_cost": 2000000,
+        "breakdown": [
+          {"item": "3 senior ML engineers ($250K each fully loaded)", "cost": 750000},
+          {"item": "2 bioinformaticians ($200K each)", "cost": 400000},
+          {"item": "Cloud infrastructure (GPU, storage, APIs)", "cost": 350000},
+          {"item": "External data licenses (DrugBank, ChEMBL, PubMed API, FAERS)", "cost": 300000},
+          {"item": "Project management + governance implementation", "cost": 200000}
+        ],
+        "time_to_mvp": "12-18 months",
+        "scope": "Single domain (literature + basic mechanism). No governance pipeline. No blind validation. No serendipity. No ethnomedicine.",
+        "year_2_cost": 1200000
+      },
+      "synthera_buy": {
+        "year_1_cost": 500000,
+        "time_to_value": "14 days",
+        "scope": "7 evidence domains. Governed pipeline. Blind-validated (ρ=0.914). Enterprise SaaS. All included."
+      },
+      "verdict": "3-year TCO: Build $4.4M (partial scope) vs. Buy $1.5M (full scope). Buy saves $2.9M and delivers 18 months sooner."
+    }
+  }
+}

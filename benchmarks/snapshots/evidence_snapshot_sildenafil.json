@@ -1,0 +1,79 @@
+{
+  "snapshot_id": "SNAP-sildenafil-1997",
+  "drug_name": "sildenafil",
+  "rediscovered_indication": "Erectile dysfunction",
+  "cutoff_year": 1997,
+  "total_pre_cutoff": 4,
+  "total_post_cutoff": 1,
+  "records": [
+    {
+      "record_id": "SIL-001",
+      "evidence_type": "PUBLICATION",
+      "source": "NEJM",
+      "title": "Effects of sildenafil on coronary hemodynamics",
+      "summary": "Phase I study showed PDE5 inhibition in coronary arteries. No significant angina benefit.",
+      "publication_year": 1992,
+      "authors": "Jackson G",
+      "journal": "NEJM",
+      "doi": "",
+      "pmid": "1300001",
+      "relevance_score": 0.85
+    },
+    {
+      "record_id": "SIL-002",
+      "evidence_type": "OBSERVATION",
+      "source": "Clinical Notes",
+      "title": "Patient-reported erectile function improvement during angina trial",
+      "summary": "Multiple patients in the UK-92480 Phase II trial spontaneously reported improved erections as a side effect.",
+      "publication_year": 1995,
+      "authors": "Pfizer Internal",
+      "journal": "Internal Report",
+      "doi": "",
+      "pmid": "",
+      "relevance_score": 0.95
+    },
+    {
+      "record_id": "SIL-003",
+      "evidence_type": "MECHANISM",
+      "source": "Science",
+      "title": "Nitric oxide and cGMP in penile erection",
+      "summary": "NO-cGMP pathway identified as the primary mediator of corpus cavernosum smooth muscle relaxation.",
+      "publication_year": 1992,
+      "authors": "Burnett AL",
+      "journal": "Science",
+      "doi": "",
+      "pmid": "1300002",
+      "relevance_score": 0.9
+    },
+    {
+      "record_id": "SIL-004",
+      "evidence_type": "PUBLICATION",
+      "source": "J Urol",
+      "title": "PDE5 is highly expressed in human corpus cavernosum",
+      "summary": "Tissue distribution study showing PDE5 isoform enrichment in penile tissue.",
+      "publication_year": 1996,
+      "authors": "Boolell M",
+      "journal": "J Urology",
+      "doi": "",
+      "pmid": "1300003",
+      "relevance_score": 0.92
+    }
+  ],
+  "filtered_out": [
+    {
+      "record_id": "SIL-005",
+      "evidence_type": "PUBLICATION",
+      "source": "NEJM",
+      "title": "Sildenafil for erectile dysfunction \u2014 pivotal Phase III results",
+      "summary": "This paper POSTDATES the rediscovery and should be filtered out.",
+      "publication_year": 1998,
+      "authors": "Goldstein I",
+      "journal": "NEJM",
+      "doi": "",
+      "pmid": "9800001",
+      "relevance_score": 0.99
+    }
+  ],
+  "frozen_at": "2026-07-10T18:01:03.226021",
+  "snapshot_hash": "6573c19cea6ab383"
+}

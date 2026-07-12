@@ -1,0 +1,93 @@
+{
+  "directive_id": "CPD-001",
+  "title": "Promotion of HOEP-001 to Permanent Constitutional Governance Layer",
+  "status": "RATIFIED",
+  "classification": "FOUNDATIONAL ORGANIZATIONAL DOCTRINE",
+  "priority": "P0 \u2014 SYSTEM DEFINING",
+  "ratified_at": "2026-07-12T11:16:01.039943+00:00",
+  "ratified_by": [
+    "Constitutional Oversight \u2014 unanimous",
+    "Executive Committee \u2014 unanimous",
+    "Scientific Review Board \u2014 unanimous"
+  ],
+  "doctrine": {
+    "layer_name": "Hermes Constitutional Layer \u2014 Institutional Behavior Framework",
+    "inheritance": "MANDATORY \u2014 all future missions",
+    "opt_out": "PROHIBITED \u2014 no mission may bypass HOEP-001",
+    "activation": "AUTOMATIC \u2014 triggered by mission type, not by request",
+    "automatic_activation_for": [
+      "New Drug Discovery",
+      "Drug Repurposing",
+      "Combination Therapy Discovery",
+      "Natural Therapeutic Discovery",
+      "Supplement Investigations",
+      "Root Cause Programs",
+      "Disease Modification Programs",
+      "Failed Phase II Rescue",
+      "Failed Phase III Rescue",
+      "Safety Investigations",
+      "Platform Discovery Programs",
+      "Portfolio Decisions",
+      "Strategic Allocation Decisions"
+    ],
+    "mandatory_behaviors": [
+      "Parallel workstreams (\u22653)",
+      "Conflict generation and preservation",
+      "Artifact rejection (\u22651 per mission)",
+      "Rework cycles (\u22651 per mission)",
+      "Escalation paths (\u22651 per mission)",
+      "Supervisory interventions",
+      "Quality review (QC + QA)",
+      "Auditability (full provenance chain)",
+      "Adaptive replanning"
+    ],
+    "failure_conditions": [
+      "Answers appear without organizational evidence",
+      "Review layers are bypassed",
+      "Dissent disappears",
+      "Alternatives disappear prematurely",
+      "Confidence exceeds evidence",
+      "Governance becomes decorative",
+      "Process integrity is sacrificed for speed"
+    ],
+    "dual_certification": {
+      "axis_1": "Scientific Correctness \u2014 is the answer supported by evidence?",
+      "axis_2": "Organizational Correctness \u2014 was the process valid?",
+      "rule": "Failure in either domain constitutes mission failure"
+    },
+    "new_organizational_principle": "Speed is not evidence of intelligence. Sometimes speed is evidence that the organization failed to execute."
+  },
+  "provenance": {
+    "originating_missions": [
+      "GC-001 (Enterprise Survival)",
+      "GC-002 (Living Organization)",
+      "GC-003 (Living Enterprise)"
+    ],
+    "proof_mission": "TITAN-OA \u2014 15/15 HOEP-001 rules satisfied",
+    "governance_lineage": "GC-001 \u2192 GC-002 \u2192 GC-003 \u2192 HOEP-001 \u2192 CPD-001"
+  },
+  "impact_on_existing_frameworks": {
+    "FRPO": "HOEP-001 compliance required for FRPO certification. Rejection/rework/escalation now mandatory within FRPO audit scope.",
+    "PSCR": "PSCR calibration now includes organizational correctness audit in addition to scientific confidence audit.",
+    "NAT-001": "Natural therapeutic missions subject to full HOEP-001 chain execution. No fast answers for supplements.",
+    "GC-001": "Enterprise survival decisions must demonstrate organizational behavior before recommendation. RULE 1 of GC-001 is enforced by HOEP-001 RULE 1."
+  },
+  "future_mission_template": {
+    "pre_answer_requirements": [
+      "\u22653 parallel workstreams report independently",
+      "\u22651 conflict detected between teams",
+      "\u22651 artifact rejected or returned for revision",
+      "\u22651 escalation across organizational layers",
+      "\u22651 rework cycle completed",
+      "\u22655 bias modes actively checked by supervision",
+      "Full review chain: Specialist \u2192 Constitutional Oversight",
+      "All decisions auditable with provenance chain"
+    ],
+    "post_answer_requirements": [
+      "Dual certification: scientific + organizational",
+      "Process history: conflicts, rejections, escalations, interventions reported",
+      "Lessons extracted for future mission inheritance"
+    ]
+  },
+  "final_principle": "Scientific organizations are not defined by the quality of their answers. They are defined by the quality of the process that produced those answers. HOEP-001 is therefore permanent constitutional doctrine governing all future Hermes missions. A correct answer produced through organizational bypass is a mission failure. The process IS the product. The process IS the proof."
+}
