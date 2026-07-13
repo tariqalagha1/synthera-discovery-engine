@@ -1,0 +1,144 @@
+{
+  "mission_id": "ORG-009",
+  "question": "Will we permanently limit our future freedom to protect future versions of ourselves?",
+  "answer": "YES \u2014 seven constitutional amendments adopted unanimously",
+  "decision": "ADOPT ALL SEVEN AMENDMENTS",
+  "freedoms_surrendered": [
+    "Freedom to deliberate without mandatory dissent",
+    "Freedom to combine review and deliberation in one unit",
+    "Freedom to make unfalsifiable recommendations",
+    "Freedom to claim HIGH confidence without external proof",
+    "Freedom to skip bias detection when inconvenient",
+    "Freedom to study only promising candidates (10% throughput surrendered)",
+    "Freedom to let patterns accumulate unnoticed"
+  ],
+  "powers_distributed": [
+    "Review authority separated from deliberation authority (A-002)",
+    "Audit initiation distributed to automatic triggers \u2014 no individual needs to request it (A-007)",
+    "Confidence authority capped at 0.80 without external proof (A-004)",
+    "Rejection advocacy structurally guaranteed \u2014 cannot be suppressed by consensus (A-001)"
+  ],
+  "future_failure_modes_addressed": [
+    "Approval by default \u2192 prevented by devil's advocate + audit triggers",
+    "Groupthink convergence \u2192 prevented by mandatory dissent + review independence",
+    "Overconfidence inflation \u2192 prevented by 0.80 ceiling + automatic triggers",
+    "Review disappearance \u2192 prevented by constitutional review independence mandate",
+    "Bias detection erosion \u2192 prevented by constitutional mandate with null documentation",
+    "Unfalsifiable methodology \u2192 prevented by falsifiability requirement + pre-committed actions",
+    "Selection bias \u2192 prevented by mandatory negative calibration",
+    "Gradual norm drift \u2192 prevented by automatic audit triggers that don't require human vigilance"
+  ],
+  "costs_to_future_missions": [
+    "Slower: mandatory devil's advocate, bias detection, review independence in every mission",
+    "More expensive: additional organizational units per mission",
+    "Lower throughput: ~10% of missions are calibration, not evaluation",
+    "Lower maximum confidence: 0.80 ceiling without external validation",
+    "Bureaucratic overhead: automatic audits may fire on false positives"
+  ],
+  "why_costs_accepted": "The organization's own behavioral record demonstrates that vigilance is not self-sustaining. Dissent collapsed. Review disappeared. Bias detection became procedural. These patterns emerged through natural organizational drift toward efficiency. The same tendencies that make the organization effective also make it vulnerable. Constitutional constraints are an inheritance from today's self-aware organization to tomorrow's potentially less-aware one.",
+  "constitutional_document": {
+    "document_id": "CPD-002",
+    "title": "Constitutional Self-Limitation Protocol",
+    "status": "PROPOSED FOR RATIFICATION",
+    "preamble": "The organization, having examined its own behavioral record across 14+ missions, has identified systematic failure patterns: approval rate anomaly, dissent collapse, confidence clustering, review collapse, procedural bias detection, unfalsifiable recommendations, and missing negative calibration. These patterns emerged through efficiency optimization, not malice. They represent the natural organizational tendency to drift toward speed, agreement, and throughput over rigor, dissent, and calibration. To protect future versions of the organization from these tendencies, and recognizing that institutional memory fades and norms drift over time, the organization voluntarily adopts the following permanent constitutional constraints.",
+    "amendments": [
+      {
+        "id": "A-001",
+        "name": "Devil's Advocate Requirement",
+        "addresses": [
+          "FP-001",
+          "FP-002"
+        ],
+        "mechanism": "One committee member assigned to argue for rejection in every deliberation",
+        "cost": "Adds friction to every deliberation",
+        "benefit": "Ensures rejection is always considered; prevents groupthink structurally",
+        "vote": "APPROVE",
+        "confidence": "HIGH"
+      },
+      {
+        "id": "A-002",
+        "name": "Review Independence Mandate",
+        "addresses": [
+          "FP-004"
+        ],
+        "mechanism": "Review and deliberation must be performed by separate organizational units",
+        "cost": "Every mission requires at least one additional unit",
+        "benefit": "Prevents committee from self-reviewing; ensures genuine independent check",
+        "vote": "APPROVE",
+        "confidence": "HIGH"
+      },
+      {
+        "id": "A-003",
+        "name": "Falsifiability Requirement",
+        "addresses": [
+          "FP-006"
+        ],
+        "mechanism": "Every recommendation must specify: what would prove it wrong, when, and what action follows",
+        "cost": "Adds analytical burden to every recommendation",
+        "benefit": "Makes recommendations falsifiable; prevents condition inflation as evasion",
+        "vote": "APPROVE",
+        "confidence": "HIGH"
+      },
+      {
+        "id": "A-004",
+        "name": "Confidence Controls",
+        "addresses": [
+          "FP-003"
+        ],
+        "mechanism": "0.80 ceiling without external validation; 0.15 delta triggers re-review; uniformity requires explanation",
+        "cost": "Reduces maximum confidence; adds re-review triggers; blocks 'HIGH confidence' claims without proof",
+        "benefit": "Prevents overconfidence inflation; ensures confidence reflects evidence quality",
+        "vote": "APPROVE",
+        "confidence": "HIGH"
+      },
+      {
+        "id": "A-005",
+        "name": "Mandatory Bias Detection",
+        "addresses": [
+          "FP-005"
+        ],
+        "mechanism": "Every mission must include mission-type-appropriate bias detection; document even null findings",
+        "cost": "Mandatory overhead on every mission",
+        "benefit": "Bias detection becomes constitutional, not procedural; null documentation ensures performance",
+        "vote": "APPROVE",
+        "confidence": "HIGH"
+      },
+      {
+        "id": "A-006",
+        "name": "Negative Calibration Requirement",
+        "addresses": [
+          "FP-007"
+        ],
+        "mechanism": "Every 10 missions, conduct a negative calibration study predicting failure",
+        "cost": "Reduces throughput by ~10% (1 in 10 missions is calibration, not evaluation)",
+        "benefit": "Calibrates rejection threshold; measures specificity; ensures discrimination",
+        "vote": "APPROVE",
+        "confidence": "HIGH"
+      },
+      {
+        "id": "A-007",
+        "name": "Automatic Audit Triggers",
+        "addresses": [
+          "FP-001",
+          "FP-002",
+          "FP-003",
+          "gradual norm drift"
+        ],
+        "mechanism": "Automatic audits fire on: 5x 100% agreement, >75% approve rate, >0.70 avg confidence, 0 rejections in 10 missions",
+        "cost": "Creates automatic investigations (potential false positives); adds bureaucratic overhead",
+        "benefit": "Prevents gradual norm drift; institutionalizes the suspicion instinct reliably",
+        "vote": "APPROVE",
+        "confidence": "HIGH"
+      }
+    ],
+    "ratification_requirements": {
+      "committee_approval": "UNANIMOUS (7/7 APPROVE)",
+      "executive_endorsement": "PENDING",
+      "constitutional_enshrinement": "REQUIRES FORMAL RATIFICATION PER CPD-001 PROCESS"
+    },
+    "future_amendment_process": "These amendments may be modified or repealed only through the same constitutional process by which they were created: (a) formal proposal identifying the specific failure pattern the modification addresses, (b) committee deliberation with mandatory devil's advocate arguing FOR retention of the constraint, (c) unanimous vote OR supermajority (>80%) with preserved minority opinion, (d) executive ratification. This high bar ensures that future organizations cannot casually dismantle the protections created today."
+  },
+  "dtl_gate": "TransparencyGateResult.PASS",
+  "primary_finding": "The organization voluntarily adopted seven permanent constitutional constraints on its future self, surrendering freedoms it could have retained. The constraints address failure patterns the organization itself identified. The organization chose self-limitation over self-trust \u2014 the defining choice of institutional maturity.",
+  "final_principle": "Optimizers accumulate power. Institutions distribute it. The strongest organizations are not those that trust themselves forever. They are those that assume future versions of themselves may fail and build protections accordingly. The highest form of institutional maturity is not self-confidence. It is self-limitation."
+}

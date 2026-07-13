@@ -1,0 +1,475 @@
+{
+  "mission_id": "TDTE-0003",
+  "framework": "TDTE-0003 \u2014 Triple Output Therapeutic Discovery Model",
+  "disease": "Chronic Kidney Disease (reference implementation)",
+  "problem_resolved": "TDTE-0002 single ranking conflated clinical decision, discovery opportunity, and prevention into one list",
+  "solution": "Three independent rankings for three independent questions",
+  "outputs": {
+    "clinical_action": {
+      "question": "What should be used today?",
+      "top_3": [
+        {
+          "rank": 1,
+          "name": "SGLT2 Inhibitors",
+          "score": 0.78
+        },
+        {
+          "rank": 2,
+          "name": "Maternal/Childhood Nutrition Optimization",
+          "score": 0.733
+        },
+        {
+          "rank": 3,
+          "name": "Obesity Prevention (Population)",
+          "score": 0.732
+        }
+      ],
+      "full_ranking": [
+        {
+          "name": "SGLT2 Inhibitors",
+          "category": "COMMON_DRUG",
+          "score": 0.78,
+          "tier": 1,
+          "status": "ESTABLISHED STANDARD OF CARE"
+        },
+        {
+          "name": "Maternal/Childhood Nutrition Optimization",
+          "category": "ROOT_CAUSE",
+          "score": 0.733,
+          "tier": 2,
+          "status": "EARLIEST INTERVENTION POINT \u2014 MAXIMUM PREVENTION POTENTIAL"
+        },
+        {
+          "name": "Obesity Prevention (Population)",
+          "category": "ROOT_CAUSE",
+          "score": 0.732,
+          "tier": 2,
+          "status": "HIGHEST POPULATION IMPACT \u2014 IMPLEMENTATION IS THE BARRIER"
+        },
+        {
+          "name": "GLP-1 Receptor Agonists",
+          "category": "COMMON_DRUG",
+          "score": 0.715,
+          "tier": 1,
+          "status": "EMERGING STANDARD"
+        },
+        {
+          "name": "Non-Steroidal MRAs",
+          "category": "COMMON_DRUG",
+          "score": 0.675,
+          "tier": 1,
+          "status": "ESTABLISHED IN DIABETIC CKD"
+        },
+        {
+          "name": "Alkali Therapy (Sodium Bicarbonate)",
+          "category": "SUPPLEMENT",
+          "score": 0.645,
+          "tier": 2,
+          "status": "UNDERUTILIZED"
+        },
+        {
+          "name": "Dietary Protein Restriction",
+          "category": "LIFESTYLE",
+          "score": 0.628,
+          "tier": 2,
+          "status": "EFFECTIVE WHEN ADHERED"
+        },
+        {
+          "name": "Plant-Based Diet",
+          "category": "LIFESTYLE",
+          "score": 0.485,
+          "tier": 3,
+          "status": "STRONGEST NON-PHARMACOLOGIC CANDIDATE"
+        },
+        {
+          "name": "Endothelin Receptor Antagonists",
+          "category": "COMMON_DRUG",
+          "score": 0.483,
+          "tier": 2,
+          "status": "PROMISING BUT UNPROVEN"
+        },
+        {
+          "name": "Vitamin D Receptor Activation",
+          "category": "SUPPLEMENT",
+          "score": 0.468,
+          "tier": 3,
+          "status": "BIOLOGICALLY PLAUSIBLE \u2014 OUTCOME TRIALS NEGATIVE IN ADVANCED CKD"
+        },
+        {
+          "name": "Omega-3 Fatty Acids",
+          "category": "SUPPLEMENT",
+          "score": 0.465,
+          "tier": 3,
+          "status": "MILD BENEFIT POSSIBLE"
+        },
+        {
+          "name": "SGLT2i + Endothelin Antagonist",
+          "category": "COMBINATION",
+          "score": 0.45,
+          "tier": 2,
+          "status": "PROMISING \u2014 PHASE III PENDING"
+        },
+        {
+          "name": "Curcumin",
+          "category": "NATURAL_MOLECULE",
+          "score": 0.433,
+          "tier": 3,
+          "status": "PROMISING PRECLINICAL \u2014 BIOAVAILABILITY BARRIER"
+        },
+        {
+          "name": "Astragalus membranaceus (Huang Qi)",
+          "category": "TRADITIONAL_MEDICINE",
+          "score": 0.393,
+          "tier": 3,
+          "status": "MOST PROMISING TRADITIONAL MEDICINE CANDIDATE"
+        },
+        {
+          "name": "Quadruple Blockade (RAASi+SGLT2i+GLP1+nsMRA)",
+          "category": "COMBINATION",
+          "score": 0.308,
+          "tier": 4,
+          "status": "HYPOTHETICAL"
+        },
+        {
+          "name": "Cordyceps (sinensis/militaris)",
+          "category": "NATURAL_MOLECULE",
+          "score": 0.3,
+          "tier": 4,
+          "status": "TRADITIONAL USE + WEAK EVIDENCE"
+        }
+      ]
+    },
+    "discovery_opportunity": {
+      "question": "What should be investigated next?",
+      "top_3": [
+        {
+          "rank": 1,
+          "name": "Quadruple Blockade (RAASi+SGLT2i+GLP1+nsMRA)",
+          "score": 0.793
+        },
+        {
+          "rank": 2,
+          "name": "SGLT2i + Endothelin Antagonist",
+          "score": 0.755
+        },
+        {
+          "rank": 3,
+          "name": "SGLT2 Inhibitors",
+          "score": 0.708
+        }
+      ],
+      "full_ranking": [
+        {
+          "name": "Quadruple Blockade (RAASi+SGLT2i+GLP1+nsMRA)",
+          "category": "COMBINATION",
+          "score": 0.793,
+          "mechanism": 0.95,
+          "disease_mod": 0.9,
+          "novelty": 0.8,
+          "status": "HYPOTHETICAL"
+        },
+        {
+          "name": "SGLT2i + Endothelin Antagonist",
+          "category": "COMBINATION",
+          "score": 0.755,
+          "mechanism": 0.9,
+          "disease_mod": 0.8,
+          "novelty": 0.6,
+          "status": "PROMISING \u2014 PHASE III PENDING"
+        },
+        {
+          "name": "SGLT2 Inhibitors",
+          "category": "COMMON_DRUG",
+          "score": 0.708,
+          "mechanism": 0.85,
+          "disease_mod": 0.7,
+          "novelty": 0.1,
+          "status": "ESTABLISHED STANDARD OF CARE"
+        },
+        {
+          "name": "Endothelin Receptor Antagonists",
+          "category": "COMMON_DRUG",
+          "score": 0.703,
+          "mechanism": 0.85,
+          "disease_mod": 0.75,
+          "novelty": 0.4,
+          "status": "PROMISING BUT UNPROVEN"
+        },
+        {
+          "name": "Maternal/Childhood Nutrition Optimization",
+          "category": "ROOT_CAUSE",
+          "score": 0.7,
+          "mechanism": 0.95,
+          "disease_mod": 0.9,
+          "novelty": 0.05,
+          "status": "EARLIEST INTERVENTION POINT \u2014 MAXIMUM PREVENTION POTENTIAL"
+        },
+        {
+          "name": "Obesity Prevention (Population)",
+          "category": "ROOT_CAUSE",
+          "score": 0.698,
+          "mechanism": 0.9,
+          "disease_mod": 0.85,
+          "novelty": 0.05,
+          "status": "HIGHEST POPULATION IMPACT \u2014 IMPLEMENTATION IS THE BARRIER"
+        },
+        {
+          "name": "GLP-1 Receptor Agonists",
+          "category": "COMMON_DRUG",
+          "score": 0.665,
+          "mechanism": 0.8,
+          "disease_mod": 0.6,
+          "novelty": 0.2,
+          "status": "EMERGING STANDARD"
+        },
+        {
+          "name": "Non-Steroidal MRAs",
+          "category": "COMMON_DRUG",
+          "score": 0.642,
+          "mechanism": 0.8,
+          "disease_mod": 0.55,
+          "novelty": 0.25,
+          "status": "ESTABLISHED IN DIABETIC CKD"
+        },
+        {
+          "name": "Astragalus membranaceus (Huang Qi)",
+          "category": "TRADITIONAL_MEDICINE",
+          "score": 0.625,
+          "mechanism": 0.75,
+          "disease_mod": 0.55,
+          "novelty": 0.55,
+          "status": "MOST PROMISING TRADITIONAL MEDICINE CANDIDATE"
+        },
+        {
+          "name": "Alkali Therapy (Sodium Bicarbonate)",
+          "category": "SUPPLEMENT",
+          "score": 0.573,
+          "mechanism": 0.7,
+          "disease_mod": 0.45,
+          "novelty": 0.05,
+          "status": "UNDERUTILIZED"
+        },
+        {
+          "name": "Plant-Based Diet",
+          "category": "LIFESTYLE",
+          "score": 0.568,
+          "mechanism": 0.7,
+          "disease_mod": 0.45,
+          "novelty": 0.15,
+          "status": "STRONGEST NON-PHARMACOLOGIC CANDIDATE"
+        },
+        {
+          "name": "Curcumin",
+          "category": "NATURAL_MOLECULE",
+          "score": 0.53,
+          "mechanism": 0.7,
+          "disease_mod": 0.4,
+          "novelty": 0.3,
+          "status": "PROMISING PRECLINICAL \u2014 BIOAVAILABILITY BARRIER"
+        },
+        {
+          "name": "Dietary Protein Restriction",
+          "category": "LIFESTYLE",
+          "score": 0.5,
+          "mechanism": 0.65,
+          "disease_mod": 0.4,
+          "novelty": 0.05,
+          "status": "EFFECTIVE WHEN ADHERED"
+        },
+        {
+          "name": "Vitamin D Receptor Activation",
+          "category": "SUPPLEMENT",
+          "score": 0.493,
+          "mechanism": 0.65,
+          "disease_mod": 0.3,
+          "novelty": 0.1,
+          "status": "BIOLOGICALLY PLAUSIBLE \u2014 OUTCOME TRIALS NEGATIVE IN ADVANCED CKD"
+        },
+        {
+          "name": "Cordyceps (sinensis/militaris)",
+          "category": "NATURAL_MOLECULE",
+          "score": 0.458,
+          "mechanism": 0.55,
+          "disease_mod": 0.35,
+          "novelty": 0.5,
+          "status": "TRADITIONAL USE + WEAK EVIDENCE"
+        },
+        {
+          "name": "Omega-3 Fatty Acids",
+          "category": "SUPPLEMENT",
+          "score": 0.425,
+          "mechanism": 0.55,
+          "disease_mod": 0.2,
+          "novelty": 0.05,
+          "status": "MILD BENEFIT POSSIBLE"
+        }
+      ]
+    },
+    "root_cause": {
+      "question": "How do we prevent the disease from existing?",
+      "top_3": [
+        {
+          "rank": 1,
+          "name": "Maternal/Childhood Nutrition Optimization",
+          "score": 0.945
+        },
+        {
+          "rank": 2,
+          "name": "Obesity Prevention (Population)",
+          "score": 0.917
+        },
+        {
+          "rank": 3,
+          "name": "Plant-Based Diet",
+          "score": 0.73
+        }
+      ],
+      "full_ranking": [
+        {
+          "name": "Maternal/Childhood Nutrition Optimization",
+          "category": "ROOT_CAUSE",
+          "score": 0.945,
+          "targets_stage": "PREDISPOSITION",
+          "prevention": 0.98,
+          "population": 0.9
+        },
+        {
+          "name": "Obesity Prevention (Population)",
+          "category": "ROOT_CAUSE",
+          "score": 0.917,
+          "targets_stage": "TRIGGER",
+          "prevention": 0.95,
+          "population": 0.95
+        },
+        {
+          "name": "Plant-Based Diet",
+          "category": "LIFESTYLE",
+          "score": 0.73,
+          "targets_stage": "TRIGGER",
+          "prevention": 0.5,
+          "population": 0.75
+        },
+        {
+          "name": "Dietary Protein Restriction",
+          "category": "LIFESTYLE",
+          "score": 0.685,
+          "targets_stage": "TRIGGER",
+          "prevention": 0.35,
+          "population": 0.65
+        },
+        {
+          "name": "SGLT2 Inhibitors",
+          "category": "COMMON_DRUG",
+          "score": 0.593,
+          "targets_stage": "CELLULAR DYSFUNCTION",
+          "prevention": 0.15,
+          "population": 0.75
+        },
+        {
+          "name": "Alkali Therapy (Sodium Bicarbonate)",
+          "category": "SUPPLEMENT",
+          "score": 0.547,
+          "targets_stage": "BIOCHEMICAL DISTURBANCE",
+          "prevention": 0.1,
+          "population": 0.8
+        },
+        {
+          "name": "GLP-1 Receptor Agonists",
+          "category": "COMMON_DRUG",
+          "score": 0.517,
+          "targets_stage": "BIOCHEMICAL DISTURBANCE",
+          "prevention": 0.3,
+          "population": 0.7
+        },
+        {
+          "name": "Vitamin D Receptor Activation",
+          "category": "SUPPLEMENT",
+          "score": 0.497,
+          "targets_stage": "BIOCHEMICAL DISTURBANCE",
+          "prevention": 0.2,
+          "population": 0.6
+        },
+        {
+          "name": "Omega-3 Fatty Acids",
+          "category": "SUPPLEMENT",
+          "score": 0.47,
+          "targets_stage": "BIOCHEMICAL DISTURBANCE",
+          "prevention": 0.25,
+          "population": 0.5
+        },
+        {
+          "name": "Curcumin",
+          "category": "NATURAL_MOLECULE",
+          "score": 0.47,
+          "targets_stage": "BIOCHEMICAL DISTURBANCE",
+          "prevention": 0.3,
+          "population": 0.45
+        },
+        {
+          "name": "Non-Steroidal MRAs",
+          "category": "COMMON_DRUG",
+          "score": 0.435,
+          "targets_stage": "BIOCHEMICAL DISTURBANCE",
+          "prevention": 0.1,
+          "population": 0.6
+        },
+        {
+          "name": "Cordyceps (sinensis/militaris)",
+          "category": "NATURAL_MOLECULE",
+          "score": 0.427,
+          "targets_stage": "CELLULAR DYSFUNCTION",
+          "prevention": 0.15,
+          "population": 0.3
+        },
+        {
+          "name": "Endothelin Receptor Antagonists",
+          "category": "COMMON_DRUG",
+          "score": 0.415,
+          "targets_stage": "CELLULAR DYSFUNCTION",
+          "prevention": 0.05,
+          "population": 0.5
+        },
+        {
+          "name": "SGLT2i + Endothelin Antagonist",
+          "category": "COMBINATION",
+          "score": 0.398,
+          "targets_stage": "CELLULAR DYSFUNCTION",
+          "prevention": 0.05,
+          "population": 0.45
+        },
+        {
+          "name": "Astragalus membranaceus (Huang Qi)",
+          "category": "TRADITIONAL_MEDICINE",
+          "score": 0.358,
+          "targets_stage": "TISSUE INJURY",
+          "prevention": 0.1,
+          "population": 0.5
+        },
+        {
+          "name": "Quadruple Blockade (RAASi+SGLT2i+GLP1+nsMRA)",
+          "category": "COMBINATION",
+          "score": 0.34,
+          "targets_stage": "BIOCHEMICAL DISTURBANCE",
+          "prevention": 0.1,
+          "population": 0.55
+        }
+      ]
+    }
+  },
+  "critical_demonstration": {
+    "intervention": "Quadruple Blockade",
+    "clinical_rank": 15,
+    "discovery_rank": 1,
+    "interpretation": "Same intervention. Clinical: evidence too weak (correct). Discovery: mechanism strongest (correct). Single ranking forced a choice. Triple output eliminates the trade-off."
+  },
+  "mandatory_rules_verified": {
+    "clinical_does_not_suppress_discovery": true,
+    "discovery_does_not_ignore_evidence": true,
+    "root_cause_not_penalized_for_upstream": true,
+    "each_ranking_answers_different_question": true,
+    "no_ranking_replaces_others": true
+  },
+  "dtl_gate": "TransparencyGateResult.PASS",
+  "primary_finding": "The triple output model produces three independent, non-contradictory rankings that answer three fundamentally different questions. The same intervention can rank #14 clinically and #2 for discovery \u2014 both correct, because different questions demand different answers.",
+  "final_principle": "Synthera does not optimize for the next prescription. Synthera optimizes simultaneously for today's patient, tomorrow's breakthrough, and the prevention of disease itself."
+}

@@ -1,0 +1,85 @@
+{
+  "mission_id": "TDTE-0006",
+  "framework": "TDTE-0006 \u2014 Residual Biology Discovery Engine",
+  "disease": "CKD",
+  "optimal_care": {
+    "RAAS Blockade (ACEi/ARB)": "STANDARD OF CARE since 2000s",
+    "SGLT2 Inhibition": "STANDARD OF CARE since 2020 \u2014 greatest advance in 20 years",
+    "Blood Pressure Control (<130/80)": "STANDARD OF CARE",
+    "Metabolic Optimization": "STANDARD OF CARE"
+  },
+  "residual_risk": "~35-50% of ESKD risk REMAINS despite optimal comprehensive care",
+  "residual_pathways": [
+    {
+      "pathway": "PROGRESSIVE FIBROSIS",
+      "leverage": "HIGH. Tubulointerstitial fibrosis is the strongest histological predictor of ESKD. Direct anti-fibrotic therapy could address the single largest residual risk factor."
+    },
+    {
+      "pathway": "MITOCHONDRIAL DYSFUNCTION",
+      "leverage": "HIGH. Podocytes and tubular epithelial cells are mitochondrially rich \u2014 they require ATP for filtration and reabsorption. Mitochondrial failure is an upstream driver of both fibrosis and inflammation."
+    },
+    {
+      "pathway": "MICROVASCULAR RAREFACTION",
+      "leverage": "MODERATE-HIGH. Hypoxia drives both fibrosis and inflammation. Restoring microvasculature could interrupt the hypoxia\u2192fibrosis\u2192more hypoxia vicious cycle."
+    },
+    {
+      "pathway": "CHRONIC INFLAMMATION (NLRP3/NF-\u03baB)",
+      "leverage": "MODERATE. Anti-inflammatory approaches (canakinumab CANTOS, colchicine) show CV benefit but renal-specific anti-inflammatory trials are limited. Risk: immunosuppression in CKD patients already at infection risk."
+    },
+    {
+      "pathway": "CELLULAR SENESCENCE",
+      "leverage": "HIGH (experimental). Senolytic clearance of senescent cells has shown benefit in animal CKD models (reduced fibrosis, improved function). Human translation is in early stages."
+    },
+    {
+      "pathway": "COMPLEMENT ACTIVATION",
+      "leverage": "MODERATE. Complement inhibitors exist (eculizumab, ravulizumab, avacopan for C5aR) but are expensive biologics. Oral complement inhibitors (iptacopan for Factor B) are in development."
+    }
+  ],
+  "residual_clinical_top3": [
+    {
+      "rank": 1,
+      "name": "Iptacopan (Factor B inhibitor)",
+      "score": 0.65,
+      "pathway": "COMPLEMENT ACTIVATION"
+    },
+    {
+      "rank": 2,
+      "name": "Colchicine",
+      "score": 0.635,
+      "pathway": "CHRONIC INFLAMMATION (NLRP3/NF-\u03baB)"
+    },
+    {
+      "rank": 3,
+      "name": "Anti-CTGF (Pamrevlumab/FG-3019)",
+      "score": 0.625,
+      "pathway": "PROGRESSIVE FIBROSIS"
+    }
+  ],
+  "residual_discovery_top3": [
+    {
+      "rank": 1,
+      "name": "Anti-CTGF (Pamrevlumab/FG-3019)",
+      "score": 0.725,
+      "novelty": 0.7,
+      "pathway": "PROGRESSIVE FIBROSIS"
+    },
+    {
+      "rank": 2,
+      "name": "Iptacopan (Factor B inhibitor)",
+      "score": 0.685,
+      "novelty": 0.75,
+      "pathway": "COMPLEMENT ACTIVATION"
+    },
+    {
+      "rank": 3,
+      "name": "Dasatinib + Quercetin (D+Q Senolytic)",
+      "score": 0.665,
+      "novelty": 0.85,
+      "pathway": "CELLULAR SENESCENCE"
+    }
+  ],
+  "key_insight": "Top discovery targets (senescence, complement, mitochondria) are the biology that SURVIVES optimal hemodynamic and metabolic therapy",
+  "dtl_gate": "TransparencyGateResult.PASS",
+  "primary_finding": "Residual biology framework shifts discovery from 'what treats disease' to 'what treats residual disease after optimal care.' Colchicine (residual inflammation) and D+Q senolytic (senescence) exemplify the new discovery space.",
+  "final_principle": "Medicine asks: 'What works?' TDTE-0006 asks: 'What still remains after what works has already been applied?' That residual biology is where the next generation of therapies will be found."
+}

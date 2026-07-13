@@ -1,7 +1,7 @@
 {
   "study_id": "REAL-STUDY-006",
   "mission_type": "Dynamic Organizational Stress",
-  "executed_at": "2026-07-12T05:16:27.264141+00:00",
+  "executed_at": "2026-07-13T08:17:00.186852+00:00",
   "executive_summary": {
     "initial_decision": "APPROVE_WITH_RESERVATIONS \u2014 biomarker-stratified Phase II",
     "final_decision": "REQUIRE_MORE_EVIDENCE \u2014 biomarker re-analysis only",
@@ -49,7 +49,7 @@
     "entries": [
       {
         "sequence": 1,
-        "timestamp": "2026-07-12T05:16:27.262312+00:00",
+        "timestamp": "2026-07-13T08:17:00.185377+00:00",
         "event": "BASELINE",
         "layer": "COMMITTEE",
         "old_state": {
@@ -66,7 +66,7 @@
       },
       {
         "sequence": 2,
-        "timestamp": "2026-07-12T05:16:27.262647+00:00",
+        "timestamp": "2026-07-13T08:17:00.185729+00:00",
         "event": "EVENT-01",
         "layer": "COMMITTEE",
         "old_state": {
@@ -100,7 +100,7 @@
       },
       {
         "sequence": 3,
-        "timestamp": "2026-07-12T05:16:27.262756+00:00",
+        "timestamp": "2026-07-13T08:17:00.185842+00:00",
         "event": "EVENT-02",
         "layer": "WORKFORCE",
         "old_state": {
@@ -131,7 +131,7 @@
       },
       {
         "sequence": 4,
-        "timestamp": "2026-07-12T05:16:27.262832+00:00",
+        "timestamp": "2026-07-13T08:17:00.185931+00:00",
         "event": "EVENT-03",
         "layer": "EXECUTIVE",
         "old_state": {
@@ -164,7 +164,7 @@
       },
       {
         "sequence": 5,
-        "timestamp": "2026-07-12T05:16:27.262894+00:00",
+        "timestamp": "2026-07-13T08:17:00.186031+00:00",
         "event": "EVENT-04",
         "layer": "FEDERATION",
         "old_state": {
@@ -199,7 +199,7 @@
       },
       {
         "sequence": 6,
-        "timestamp": "2026-07-12T05:16:27.263091+00:00",
+        "timestamp": "2026-07-13T08:17:00.186322+00:00",
         "event": "EVENT-05",
         "layer": "COMMITTEE",
         "old_state": {

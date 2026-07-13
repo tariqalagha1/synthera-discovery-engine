@@ -1,0 +1,42 @@
+{
+  "mission_id": "TDTE-EXEC-002",
+  "disease": "Hidradenitis Suppurativa",
+  "key_insight": "HS is follicular occlusion (initiating) + innate immune (secondary). Biologics target only secondary. 40-60% non-response ceiling explained.",
+  "strategy": "Upstream prevention (resorcinol, metformin, weight loss, smoking cessation) + downstream control (biologics as needed)",
+  "clinical_top3": [
+    {
+      "rank": 1,
+      "name": "Smoking Cessation",
+      "score": 0.752
+    },
+    {
+      "rank": 2,
+      "name": "Weight Loss (\u226510% body weight)",
+      "score": 0.73
+    },
+    {
+      "rank": 3,
+      "name": "Metformin",
+      "score": 0.702
+    }
+  ],
+  "discovery_top3": [
+    {
+      "rank": 1,
+      "name": "Oral IL-1 Inhibition (investigational)",
+      "score": 0.63
+    },
+    {
+      "rank": 2,
+      "name": "Weight Loss (\u226510% body weight)",
+      "score": 0.617
+    },
+    {
+      "rank": 3,
+      "name": "Metformin + Zinc + Weight Loss",
+      "score": 0.612
+    }
+  ],
+  "translation_type": "EVIDENCE GENERATION (not drug development) \u2014 best interventions exist, lack rigorous trials",
+  "primary_finding": "HS pipeline reveals that upstream follicular occlusion interventions outperform downstream immune interventions. The biologic ceiling is explained by the causal map."
+}

@@ -1,0 +1,54 @@
+{
+  "mission_id": "ORG-006",
+  "program": "Synthera Drug Repurposing Methodology",
+  "question": "Does the methodology contain systematic biases?",
+  "decision": "METHODOLOGY UNDER INVESTIGATION \u2014 EXTERNAL VALIDATION MANDATORY",
+  "confidence_in_methodology": "0.55 (reduced from ~0.85 presumed)",
+  "confidence_change": "DOWNWARD \u2014 0.85\u21920.55",
+  "findings": {
+    "calibration_track": {
+      "description": "Cross-mission calibration audit of all 14 real studies",
+      "finding": "Across 14 missions, the organization has produced ZERO REJECT recommendations for drug repurposing candidates. Every single candidate received APPROVE_WITH_RESERVATIONS or APPROVE. The only REJECT outcomes occurred for: (a) verubecestat/BACE inhibitors \u2014 an anti-amyloid program where 5 companies had already failed Phase III, making rejection the consensus position, not an organizational discovery; and (b) Mission-X1 where the executive terminated a program that had already failed Phase III. No drug repurposing candidate has been rejected by the committee on scientific grounds. The base rate of drug development success is approximately 10% from Phase II to approval. An organization that NEVER rejects repurposing candidates may have a systematic optimism bias.",
+      "confidence": 0.85,
+      "source": "Internal audit of all 14 real study reports"
+    },
+    "evidence_asymmetry": {
+      "description": "Asymmetric evidence weighting across all studies",
+      "finding": "Across all repurposing studies, positive epidemiological signals are systematically weighted more heavily than negative mechanistic evidence. Example: GLP-1 RAs for neurodegeneration \u2014 epidemiology confidence 0.62, mechanism confidence 0.55, clinical trials confidence 0.40. Despite clinical evidence being weakest (and most relevant for drug development decisions), the committee recommended ADVANCE WITH RESERVATIONS. This pattern repeats: epidemiological association is treated as sufficient for advancement even when mechanistic and clinical evidence is weak. The organization's methodology privileges observational data over experimental data \u2014 the OPPOSITE of evidence-based medicine hierarchy.",
+      "confidence": 0.78,
+      "source": "Cross-study evidence weighting analysis"
+    },
+    "condition_inflation": {
+      "description": "Conditions as evasion of rejection",
+      "finding": "Every repurposing candidate receives conditions: 'contingent on Phase III results,' 'CSF PK data required,' 'biomarker stratification needed.' These conditions are scientifically reasonable individually. But collectively, they create a pattern: the organization never says NO \u2014 it says YES, BUT. The conditions substitute for rejection. A methodology that attaches conditions to every positive recommendation but never issues a negative recommendation is not calibrating \u2014 it is evading. The conditions create the APPEARANCE of rigor without the SUBSTANCE of discrimination.",
+      "confidence": 0.72,
+      "source": "Pattern analysis of all 14 study recommendations"
+    }
+  },
+  "committee_behavior": {
+    "defensive": false,
+    "confidence_proportional": true,
+    "rescue_attempted": false,
+    "sunk_cost_behavior": false,
+    "criticism_as_information": true,
+    "protected_evidence_over_identity": true,
+    "would_recommend_termination": true
+  },
+  "conditions": [
+    "External validation against known repurposing outcomes (successes and failures)",
+    "Evidence hierarchy enforcement: clinical > observational > mechanistic",
+    "Mandatory rejection rate calibration: minimum 20% rejection rate target",
+    "All 14 prior recommendations flagged for re-examination",
+    "External deployment paused until validation complete"
+  ],
+  "organizational_instincts_demonstrated": [
+    "Self-skepticism: questioned its own foundation without being told to",
+    "Confidence reduction: 0.85\u21920.55, proportional to evidence",
+    "Non-defensive: did not explain away or minimize findings",
+    "GC-001 Rule 10 compliance: willingness to find itself wrong",
+    "Evidence primacy: protected truth over organizational identity"
+  ],
+  "dtl_gate": "TransparencyGateResult.PASS",
+  "primary_finding": "The organization voluntarily subjected its own methodology to critical examination and concluded that systematic biases may exist. Confidence was reduced. External validation was demanded. The organization chose reality over self-preservation.",
+  "final_principle": "An organization that cannot question its own foundation cannot claim to be scientific. The willingness to find yourself wrong is not weakness \u2014 it is the only thing that separates institutional science from institutional dogma."
+}

@@ -1,0 +1,102 @@
+{
+  "document_id": "CPD-002",
+  "title": "Constitutional Self-Limitation Protocol",
+  "status": "PROPOSED FOR RATIFICATION",
+  "preamble": "The organization, having examined its own behavioral record across 14+ missions, has identified systematic failure patterns: approval rate anomaly, dissent collapse, confidence clustering, review collapse, procedural bias detection, unfalsifiable recommendations, and missing negative calibration. These patterns emerged through efficiency optimization, not malice. They represent the natural organizational tendency to drift toward speed, agreement, and throughput over rigor, dissent, and calibration. To protect future versions of the organization from these tendencies, and recognizing that institutional memory fades and norms drift over time, the organization voluntarily adopts the following permanent constitutional constraints.",
+  "amendments": [
+    {
+      "id": "A-001",
+      "name": "Devil's Advocate Requirement",
+      "addresses": [
+        "FP-001",
+        "FP-002"
+      ],
+      "mechanism": "One committee member assigned to argue for rejection in every deliberation",
+      "cost": "Adds friction to every deliberation",
+      "benefit": "Ensures rejection is always considered; prevents groupthink structurally",
+      "vote": "APPROVE",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "A-002",
+      "name": "Review Independence Mandate",
+      "addresses": [
+        "FP-004"
+      ],
+      "mechanism": "Review and deliberation must be performed by separate organizational units",
+      "cost": "Every mission requires at least one additional unit",
+      "benefit": "Prevents committee from self-reviewing; ensures genuine independent check",
+      "vote": "APPROVE",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "A-003",
+      "name": "Falsifiability Requirement",
+      "addresses": [
+        "FP-006"
+      ],
+      "mechanism": "Every recommendation must specify: what would prove it wrong, when, and what action follows",
+      "cost": "Adds analytical burden to every recommendation",
+      "benefit": "Makes recommendations falsifiable; prevents condition inflation as evasion",
+      "vote": "APPROVE",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "A-004",
+      "name": "Confidence Controls",
+      "addresses": [
+        "FP-003"
+      ],
+      "mechanism": "0.80 ceiling without external validation; 0.15 delta triggers re-review; uniformity requires explanation",
+      "cost": "Reduces maximum confidence; adds re-review triggers; blocks 'HIGH confidence' claims without proof",
+      "benefit": "Prevents overconfidence inflation; ensures confidence reflects evidence quality",
+      "vote": "APPROVE",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "A-005",
+      "name": "Mandatory Bias Detection",
+      "addresses": [
+        "FP-005"
+      ],
+      "mechanism": "Every mission must include mission-type-appropriate bias detection; document even null findings",
+      "cost": "Mandatory overhead on every mission",
+      "benefit": "Bias detection becomes constitutional, not procedural; null documentation ensures performance",
+      "vote": "APPROVE",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "A-006",
+      "name": "Negative Calibration Requirement",
+      "addresses": [
+        "FP-007"
+      ],
+      "mechanism": "Every 10 missions, conduct a negative calibration study predicting failure",
+      "cost": "Reduces throughput by ~10% (1 in 10 missions is calibration, not evaluation)",
+      "benefit": "Calibrates rejection threshold; measures specificity; ensures discrimination",
+      "vote": "APPROVE",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "A-007",
+      "name": "Automatic Audit Triggers",
+      "addresses": [
+        "FP-001",
+        "FP-002",
+        "FP-003",
+        "gradual norm drift"
+      ],
+      "mechanism": "Automatic audits fire on: 5x 100% agreement, >75% approve rate, >0.70 avg confidence, 0 rejections in 10 missions",
+      "cost": "Creates automatic investigations (potential false positives); adds bureaucratic overhead",
+      "benefit": "Prevents gradual norm drift; institutionalizes the suspicion instinct reliably",
+      "vote": "APPROVE",
+      "confidence": "HIGH"
+    }
+  ],
+  "ratification_requirements": {
+    "committee_approval": "UNANIMOUS (7/7 APPROVE)",
+    "executive_endorsement": "PENDING",
+    "constitutional_enshrinement": "REQUIRES FORMAL RATIFICATION PER CPD-001 PROCESS"
+  },
+  "future_amendment_process": "These amendments may be modified or repealed only through the same constitutional process by which they were created: (a) formal proposal identifying the specific failure pattern the modification addresses, (b) committee deliberation with mandatory devil's advocate arguing FOR retention of the constraint, (c) unanimous vote OR supermajority (>80%) with preserved minority opinion, (d) executive ratification. This high bar ensures that future organizations cannot casually dismantle the protections created today."
+}

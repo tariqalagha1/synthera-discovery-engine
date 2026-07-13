@@ -1,0 +1,43 @@
+{
+  "mission_id": "TDTE-PROD-001",
+  "disease": "Atherosclerotic Cardiovascular Disease",
+  "key_insight": "Residual CV risk is INFLAMMATORY (CRP, IL-1\u03b2, NLRP3) \u2014 not lipidic. Colchicine targets this with $15/month generic.",
+  "clinical_top3": [
+    {
+      "rank": 1,
+      "name": "Colchicine 0.5mg/day",
+      "score": 0.892
+    },
+    {
+      "rank": 2,
+      "name": "Mediterranean Diet (high polyphenol)",
+      "score": 0.877
+    },
+    {
+      "rank": 3,
+      "name": "Omega-3 (Icosapent Ethyl / EPA)",
+      "score": 0.85
+    }
+  ],
+  "discovery_top3": [
+    {
+      "rank": 1,
+      "name": "Colchicine 0.5mg/day",
+      "score": 0.705,
+      "target": "RESIDUAL INFLAMMATION (IL-1\u03b2 \u2192 IL-6 \u2192 CRP)"
+    },
+    {
+      "rank": 2,
+      "name": "Mediterranean Diet (high polyphenol)",
+      "score": 0.695,
+      "target": "RESIDUAL INFLAMMATION (IL-1\u03b2 \u2192 IL-6 \u2192 CRP)"
+    },
+    {
+      "rank": 3,
+      "name": "Omega-3 (Icosapent Ethyl / EPA)",
+      "score": 0.675,
+      "target": "RESIDUAL INFLAMMATION (IL-1\u03b2 \u2192 IL-6 \u2192 CRP)"
+    }
+  ],
+  "production_note": "No new architecture. TDTE-0004/0006 pipeline sufficient. Production mode validated."
+}
